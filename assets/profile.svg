@@ -2,6 +2,29 @@
   <title id="name">Пи из Lies of P и голубая бабочка</title>
   <desc id="description">Чёрно-белый силуэт Пи проявляется из символов. Из силуэта вылетает бабочка и подсвечивает активные дни в публичном календаре GitHub с 2025-11-30 по 2026-12-05. Активных дней: 2. Под календарём сменяются заметки из Крата.</desc>
   <defs>
+    <linearGradient id="velvet" gradientUnits="userSpaceOnUse" x1="25" x2="172" y1="0" y2="0">
+      <stop stop-color="#151820"/>
+      <stop offset=".18" stop-color="#2a2d37"/>
+      <stop offset=".38" stop-color="#181a22"/>
+      <stop offset=".62" stop-color="#31333c"/>
+      <stop offset=".81" stop-color="#22252e"/>
+      <stop offset="1" stop-color="#10121a"/>
+    </linearGradient>
+    <linearGradient id="velvet-falloff" gradientUnits="userSpaceOnUse" x1="0" x2="0" y1="25" y2="459">
+      <stop stop-color="#fff" stop-opacity=".87"/>
+      <stop offset=".63" stop-color="#fff" stop-opacity=".76"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <mask id="velvet-mask" maskUnits="userSpaceOnUse" x="20" y="24" width="172" height="435">
+      <rect x="20" y="24" width="172" height="435" fill="url(#velvet-falloff)"/>
+    </mask>
+    <g id="curtain-cloth" mask="url(#velvet-mask)">
+      <path d="M25 25H173C164 102 132 182 74 245C80 299 110 359 135 428C112 438 90 439 67 429C52 433 38 437 25 434Z" fill="url(#velvet)"/>
+      <path d="M40 25C55 113 45 191 53 239C48 299 46 364 50 434M69 25C81 111 79 175 62 242C64 292 69 373 77 434M105 25C109 108 95 179 69 244C76 297 97 362 110 432M143 25C133 117 114 183 75 244C91 306 113 358 134 428" fill="none" stroke="#0a0c12" stroke-opacity=".64" stroke-width="8"/>
+      <path d="M37 25C47 123 37 190 44 237C38 307 37 370 38 433M64 25C74 110 72 184 58 242C59 309 63 370 68 431M96 25C104 106 88 180 66 242C74 301 88 371 94 435M130 25C124 113 109 183 73 243C86 304 106 371 119 430" fill="none" stroke="#727783" stroke-opacity=".22" stroke-width="2.1"/>
+      <path d="M171 34C159 116 127 191 74 244" fill="none" stroke="#848a98" stroke-opacity=".23"/>
+      <path d="M25 237Q47 251 74 243M25 241Q49 255 74 247" fill="none" stroke="#85838d" stroke-opacity=".43" stroke-width="1.25"/>
+    </g>
     <g id="wing">
       <path d="M.6.1C4.6-.3 9.2.3 12.2 3.2C14.3 5.2 14.1 7.8 12.5 9.4C10.8 11 8.2 11.6 5.7 10.2C2.9 8.5 1.5 4.7.6.1Z" fill="#2666d8" stroke="#143565" stroke-width=".8"/>
       <path d="M.5.6C2.5-5.3 8.4-11.8 14.9-14.2C18.1-15.4 19.5-13.6 18.9-10.7C18.1-6.3 14.8-2 11.2.1C7.2 2.4 3.9 2.5.5.6Z" fill="#388fff" stroke="#16418a" stroke-width=".86"/>
@@ -17,11 +40,16 @@
       .calendar-note { fill: #c1ccd6; font-size: 10px; }
       .calendar-frame { fill: none; stroke: #30363d; }
       .still { display: none; }
+      @media (prefers-reduced-motion: no-preference) {
+        .stage-curtain { animation: curtain-open 1.15s cubic-bezier(.27,.69,.32,1) both; }
+      }
+      @keyframes curtain-open { from { transform: translateX(21px); } to { transform: translateX(0); } }
       @media (prefers-color-scheme: light) {
         .empty { fill: #e8edf2; }
         .calendar-label { fill: #57606a; }
         .calendar-note { fill: #24292f; }
         .calendar-frame { stroke: #d0d7de; }
+        #stage-curtains { opacity: .24; }
       }
       @media (prefers-reduced-motion: reduce) {
         .animated { display: none; }
@@ -29,6 +57,12 @@
       }
     </style>
   </defs>
+  <g id="stage-curtains" aria-hidden="true">
+    <use class="stage-curtain" href="#curtain-cloth"/>
+    <g transform="translate(762 0) scale(-1 1)">
+      <use class="stage-curtain" href="#curtain-cloth"/>
+    </g>
+  </g>
   <svg id="portrait" x="121" y="0" xmlns="http://www.w3.org/2000/svg" width="520" height="488" viewBox="330 62 466 437.3" role="img" aria-labelledby="poster-title poster-desc">
   <title id="poster-title">Пи из Lies of P</title>
   <desc id="poster-desc">Чёрно-белый силуэт Пи из Lies of P проявляется строками символов.</desc>
@@ -558,7 +592,7 @@
     <text id="note-hotel" class="calendar-note animated" x="42.25" y="636" opacity="1">Отель «Крат» · ночной журнал
     <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.28529;0.2934;1" dur="14.79209s" repeatCount="indefinite"/>
   </text>
-    <text id="note-stargazer" class="calendar-note animated" x="42.25" y="636" opacity="0">Старгейзер зажжён
+    <text id="note-stargazer" class="calendar-note animated" x="42.25" y="636" opacity="0">Stargazer
     <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.2934;0.30151;0.77496;0.78307;1" dur="14.79209s" repeatCount="indefinite"/>
   </text>
     <text id="note-ergo" class="calendar-note animated" x="42.25" y="636" opacity="0">Бабочка нашла эрго
