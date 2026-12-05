@@ -153,25 +153,15 @@ function cell(day, flight) {
   const landing = flight.landings.get(day.date);
   if (landing === undefined) return empty;
 
-  const phase = landing / flight.seconds;
-  const pre = format(phase - 0.075 / flight.seconds);
-  const peak = format(phase);
-  const fade = format(Math.min(0.99999, phase + 0.36 / flight.seconds));
-  const collected = format(phase + 0.17 / flight.seconds);
+  const hit = format(landing / flight.seconds);
   const length = format(flight.seconds);
-  const times = `0;${pre};${peak};${fade};1`;
   return `<g id="day-${day.date}">
     ${empty}
     <rect class="still" ${square} fill="${fill}"/>
     <g class="animated">
       <rect class="contribution-ink" ${square} fill="${fill}">
-        <animate attributeName="fill" values="${fill};${fill};#d6f4ff;#d6f4ff" keyTimes="0;${pre};${peak};1" dur="${length}s" repeatCount="indefinite"/>
-        <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;${peak};${collected};1" dur="${length}s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="1;0;0" keyTimes="0;${hit};1" calcMode="discrete" dur="${length}s" repeatCount="indefinite"/>
       </rect>
-      <circle cx="${day.x}" cy="${day.y}" r="5" fill="none" stroke="#a8e8f4" opacity="0">
-        <animate attributeName="opacity" values="0;0;0.92;0;0" keyTimes="${times}" dur="${length}s" repeatCount="indefinite"/>
-        <animate attributeName="r" values="5;5;5;13;13" keyTimes="${times}" dur="${length}s" repeatCount="indefinite"/>
-      </circle>
     </g>
   </g>`;
 }

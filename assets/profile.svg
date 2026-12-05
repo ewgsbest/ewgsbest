@@ -677,13 +677,8 @@
     <rect class="still" x="705.25" y="602.25" width="9.5" height="9.5" rx="2.1" fill="#68b8ff"/>
     <g class="animated">
       <rect class="contribution-ink" x="705.25" y="602.25" width="9.5" height="9.5" rx="2.1" fill="#68b8ff">
-        <animate attributeName="fill" values="#68b8ff;#68b8ff;#d6f4ff;#d6f4ff" keyTimes="0;0.778;0.78307;1" dur="14.79209s" repeatCount="indefinite"/>
-        <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.78307;0.79456;1" dur="14.79209s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="1;0;0" keyTimes="0;0.78307;1" calcMode="discrete" dur="14.79209s" repeatCount="indefinite"/>
       </rect>
-      <circle cx="710" cy="607" r="5" fill="none" stroke="#a8e8f4" opacity="0">
-        <animate attributeName="opacity" values="0;0;0.92;0;0" keyTimes="0;0.778;0.78307;0.80741;1" dur="14.79209s" repeatCount="indefinite"/>
-        <animate attributeName="r" values="5;5;5;13;13" keyTimes="0;0.778;0.78307;0.80741;1" dur="14.79209s" repeatCount="indefinite"/>
-      </circle>
     </g>
   </g></g>
     <g class="calendar-column" style="--paint-delay:1698ms"><rect class="empty" x="718.25" y="524.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
@@ -697,13 +692,8 @@
     <rect class="still" x="718.25" y="602.25" width="9.5" height="9.5" rx="2.1" fill="#68b8ff"/>
     <g class="animated">
       <rect class="contribution-ink" x="718.25" y="602.25" width="9.5" height="9.5" rx="2.1" fill="#68b8ff">
-        <animate attributeName="fill" values="#68b8ff;#68b8ff;#d6f4ff;#d6f4ff" keyTimes="0;0.81333;0.81841;1" dur="14.79209s" repeatCount="indefinite"/>
-        <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.81841;0.8299;1" dur="14.79209s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="1;0;0" keyTimes="0;0.81841;1" calcMode="discrete" dur="14.79209s" repeatCount="indefinite"/>
       </rect>
-      <circle cx="723" cy="607" r="5" fill="none" stroke="#a8e8f4" opacity="0">
-        <animate attributeName="opacity" values="0;0;0.92;0;0" keyTimes="0;0.81333;0.81841;0.84274;1" dur="14.79209s" repeatCount="indefinite"/>
-        <animate attributeName="r" values="5;5;5;13;13" keyTimes="0;0.81333;0.81841;0.84274;1" dur="14.79209s" repeatCount="indefinite"/>
-      </circle>
     </g>
   </g></g>
     <g id="activity-legend" class="calendar-key">
