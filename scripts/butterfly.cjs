@@ -3,13 +3,15 @@ const path = require('node:path');
 
 const DAY = 86_400_000;
 const WIDTH = 762;
-const HEIGHT = 616;
 const PORTRAIT_HEIGHT = 488;
-const GRID_X = 32;
-const GRID_Y = PORTRAIT_HEIGHT + 26;
+const CALENDAR_TOP = PORTRAIT_HEIGHT + 5;
+const HEIGHT = CALENDAR_TOP + 158;
+const GRID_X = 47;
+const GRID_Y = CALENDAR_TOP + 36;
 const STEP = 13;
-const CELL = 9;
-const COLD = ['#1a2028', '#39688a', '#528cae', '#79bfdc', '#a8e8f4'];
+const CELL = 9.5;
+const LEVEL_COLORS = ['#191f27', '#132f48', '#1d5485', '#2b7cca', '#68b8ff'];
+const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
 const ASSETS = path.resolve(__dirname, '../assets');
 const ORIGIN = { x: 345, y: 409 };
 const EMERGE_AT = 1.68;
@@ -65,6 +67,7 @@ function makeFlight(days) {
   fly({ x: 152, y: 504 }, 0.61);
   fly({ x: 64, y: 527 }, 0.54);
   fly({ x: 24, y: 553 }, 0.35);
+  const gridAt = frames.at(-1).time;
 
   for (const waypoint of waypoints) {
     fly(waypoint);
@@ -75,7 +78,10 @@ function makeFlight(days) {
     }
   }
   fly({ x: 746, y: GRID_Y + 19 });
-  return { frames, landings, seconds: frames.at(-1).time };
+  const departure = frames.at(-1).time;
+  const seconds = departure + 1.65;
+  frames.push({ ...frames.at(-1), time: seconds });
+  return { frames, landings, gridAt, departure, seconds };
 }
 
 function format(number) {
@@ -135,12 +141,13 @@ function flightBank(flight, samples) {
 function flightOpacity(flight) {
   const appear = format((EMERGE_AT - 0.08) / flight.seconds);
   const visible = format((EMERGE_AT + 0.21) / flight.seconds);
-  const exit = format(1 - 0.23 / flight.seconds);
-  return `<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;${appear};${visible};${exit};1" dur="${format(flight.seconds)}s" repeatCount="indefinite"/>`;
+  const exit = format((flight.departure - 0.23) / flight.seconds);
+  const gone = format(flight.departure / flight.seconds);
+  return `<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;${appear};${visible};${exit};${gone};1" dur="${format(flight.seconds)}s" repeatCount="indefinite"/>`;
 }
 
 function cell(day, flight) {
-  const fill = COLD[day.level];
+  const fill = LEVEL_COLORS[day.level];
   const square = `x="${day.x - CELL / 2}" y="${day.y - CELL / 2}" width="${CELL}" height="${CELL}" rx="2.1"`;
   const landing = flight.landings.get(day.date);
   if (landing === undefined) return `<rect class="empty" ${square} fill="${fill}"/>`;
@@ -155,7 +162,7 @@ function cell(day, flight) {
     <rect ${square} fill="${fill}"/>
     <g class="animated">
       <rect ${square} fill="${fill}">
-        <animate attributeName="fill" values="${fill};${fill};#d6f4ff;#39688a;#39688a" keyTimes="${times}" dur="${length}s" repeatCount="indefinite"/>
+        <animate attributeName="fill" values="${fill};${fill};#d6f4ff;${fill};${fill}" keyTimes="${times}" dur="${length}s" repeatCount="indefinite"/>
       </rect>
       <circle cx="${day.x}" cy="${day.y}" r="5" fill="none" stroke="#a8e8f4" opacity="0">
         <animate attributeName="opacity" values="0;0;0.92;0;0" keyTimes="${times}" dur="${length}s" repeatCount="indefinite"/>
@@ -226,6 +233,59 @@ function wingAnimation(flight) {
   return `<g>${animateTransform('translate', lift)}${wing(true)}${wing(false)}<use href="#body"/></g>`;
 }
 
+function axisLabels(days) {
+  const starts = days.filter(({ date }, index) => index === 0 || date.slice(0, 7) !== days[index - 1].date.slice(0, 7));
+  const labels = [];
+  let next = Infinity;
+  for (const { date, x } of starts.reverse()) {
+    if (next - x < 30) continue;
+    const month = MONTHS[Number(date.slice(5, 7)) - 1];
+    labels.unshift(`<text x="${x - CELL / 2}" y="${GRID_Y - 15}">${month}</text>`);
+    next = x;
+  }
+  for (const [weekday, label] of [[1, 'Mon'], [3, 'Wed'], [5, 'Fri']]) {
+    labels.push(`<text x="12" y="${GRID_Y + weekday * STEP + 3.2}">${label}</text>`);
+  }
+  return `<g class="calendar-label">${labels.join('')}</g>`;
+}
+
+function activityLegend() {
+  const squares = LEVEL_COLORS.map((fill, index) =>
+    `<rect class="${index === 0 ? 'empty' : 'level'}" x="${636 + index * 13}" y="${HEIGHT - 23}" width="${CELL}" height="${CELL}" rx="2.1" fill="${fill}"/>`
+  ).join('');
+  return `<g id="activity-legend">
+    <text class="calendar-label" x="606" y="${HEIGHT - 15}">Less</text>
+    ${squares}
+    <text class="calendar-label" x="704" y="${HEIGHT - 15}">More</text>
+  </g>`;
+}
+
+function caption(flight, name, text, start, end) {
+  const fade = 0.12;
+  const frames = start === 0 ? [[0, 1]] : [[0, 0], [start, 0], [start + fade, 1]];
+  frames.push([end - fade, 1], [end, 0]);
+  if (end < flight.seconds) frames.push([flight.seconds, 0]);
+  const times = frames.map(([time]) => format(time / flight.seconds)).join(';');
+  const values = frames.map(([, opacity]) => opacity).join(';');
+  return `<text id="note-${name}" class="calendar-note animated" x="${GRID_X - CELL / 2}" y="${HEIGHT - 15}" opacity="${frames[0][1]}">${text}
+    <animate attributeName="opacity" values="${values}" keyTimes="${times}" dur="${format(flight.seconds)}s" repeatCount="indefinite"/>
+  </text>`;
+}
+
+function footnotes(flight) {
+  const firstLanding = [...flight.landings.values()][0];
+  const musicAt = flight.departure + 0.04;
+  const ergoAt = firstLanding === undefined ? musicAt : Math.max(flight.gridAt + 1, firstLanding);
+  const intro = 'Отель «Крат» · ночной журнал';
+  return `<g id="calendar-notes">
+    <text class="calendar-note still" x="${GRID_X - CELL / 2}" y="${HEIGHT - 15}">${intro}</text>
+    ${caption(flight, 'hotel', intro, 0, flight.gridAt)}
+    ${caption(flight, 'stargazer', 'Старгейзер зажжён', flight.gridAt, ergoAt)}
+    ${firstLanding === undefined ? '' : caption(flight, 'ergo', 'Бабочка нашла эрго', ergoAt, musicAt)}
+    ${caption(flight, 'record', 'На граммофоне: Feel', musicAt, flight.seconds)}
+  </g>`;
+}
+
 function renderScene(days, portraitSvg) {
   const portrait = portraitSvg.trim().replace(/^<svg(?=\s)/, `<svg id="portrait" x="121" y="0"`);
   if (!portrait.startsWith('<svg id="portrait"')) throw new Error('Expected the portrait SVG');
@@ -236,7 +296,7 @@ function renderScene(days, portraitSvg) {
   const grid = days.map((day) => cell(day, flight)).join('\n    ');
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${WIDTH}" height="${HEIGHT}" viewBox="0 0 ${WIDTH} ${HEIGHT}" role="img" aria-labelledby="name description">
   <title id="name">Пи из Lies of P и голубая бабочка</title>
-  <desc id="description">Чёрно-белый силуэт Пи проявляется из символов. Из силуэта вылетает бабочка и подсвечивает активные дни в публичном календаре GitHub с ${days[0].date} по ${days.at(-1).date}. Активных дней: ${activity.length}.</desc>
+  <desc id="description">Чёрно-белый силуэт Пи проявляется из символов. Из силуэта вылетает бабочка и подсвечивает активные дни в публичном календаре GitHub с ${days[0].date} по ${days.at(-1).date}. Активных дней: ${activity.length}. Под календарём сменяются заметки из Крата.</desc>
   <defs>
     <g id="wing">
       <path d="M.6.1C4.6-.3 9.2.3 12.2 3.2C14.3 5.2 14.1 7.8 12.5 9.4C10.8 11 8.2 11.6 5.7 10.2C2.9 8.5 1.5 4.7.6.1Z" fill="#2666d8" stroke="#143565" stroke-width=".8"/>
@@ -248,9 +308,16 @@ function renderScene(days, portraitSvg) {
       <path d="M0-2.7Q-1.2-5.3-3-6.2M0-2.7Q1.2-5.3 3-6.2" fill="none" stroke="#80c7fa" stroke-width=".53" stroke-linecap="round"/>
     </g>
     <style>
+      .calendar-label, .calendar-note { font-family: ui-monospace, SFMono-Regular, Consolas, monospace; }
+      .calendar-label { fill: #8d98a5; font-size: 9px; }
+      .calendar-note { fill: #c1ccd6; font-size: 10px; }
+      .calendar-frame { fill: none; stroke: #30363d; }
       .still { display: none; }
       @media (prefers-color-scheme: light) {
         .empty { fill: #e8edf2; }
+        .calendar-label { fill: #57606a; }
+        .calendar-note { fill: #24292f; }
+        .calendar-frame { stroke: #d0d7de; }
       }
       @media (prefers-reduced-motion: reduce) {
         .animated { display: none; }
@@ -260,7 +327,11 @@ function renderScene(days, portraitSvg) {
   </defs>
   ${portrait}
   <g id="calendar">
+    <rect class="calendar-frame" x=".5" y="${CALENDAR_TOP + 0.5}" width="${WIDTH - 1}" height="${HEIGHT - CALENDAR_TOP - 1}" rx="7"/>
+    ${axisLabels(days)}
     ${grid}
+    ${activityLegend()}
+    ${footnotes(flight)}
   </g>
   <g class="animated">
     <g id="flying-butterfly" opacity="0">
