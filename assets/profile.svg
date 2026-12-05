@@ -3,12 +3,12 @@
   <desc id="description">Чёрно-белый силуэт Пи проявляется из символов. Из силуэта вылетает бабочка и подсвечивает активные дни в публичном календаре GitHub с 2025-11-30 по 2026-12-05. Активных дней: 2. Под календарём сменяются заметки из Крата.</desc>
   <defs>
     <linearGradient id="velvet" gradientUnits="userSpaceOnUse" x1="25" x2="172" y1="0" y2="0">
-      <stop stop-color="#151820"/>
-      <stop offset=".18" stop-color="#2a2d37"/>
-      <stop offset=".38" stop-color="#181a22"/>
-      <stop offset=".62" stop-color="#31333c"/>
-      <stop offset=".81" stop-color="#22252e"/>
-      <stop offset="1" stop-color="#10121a"/>
+      <stop stop-color="#484848"/>
+      <stop offset=".18" stop-color="#979797"/>
+      <stop offset=".38" stop-color="#565656"/>
+      <stop offset=".62" stop-color="#a3a3a3"/>
+      <stop offset=".81" stop-color="#747474"/>
+      <stop offset="1" stop-color="#393939"/>
     </linearGradient>
     <linearGradient id="velvet-falloff" gradientUnits="userSpaceOnUse" x1="0" x2="0" y1="25" y2="459">
       <stop stop-color="#fff" stop-opacity=".87"/>
@@ -18,12 +18,126 @@
     <mask id="velvet-mask" maskUnits="userSpaceOnUse" x="20" y="24" width="172" height="435">
       <rect x="20" y="24" width="172" height="435" fill="url(#velvet-falloff)"/>
     </mask>
+    <mask id="curtain-ink" maskUnits="userSpaceOnUse" x="0" y="0" width="762" height="488">
+      <g fill="#fff" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="9.3" font-weight="700">
+        <text x="18" y="30" textLength="190" lengthAdjust="spacingAndGlyphs">;:+@*;+:@x*+@+*;#+@..X@Xx;#+X;.@XX.*X#:;x:+#;</text>
+      <text x="18" y="37.92" textLength="190" lengthAdjust="spacingAndGlyphs">:*;;X:%.xX+*.x::.**::%;;:@%%.##*%.+:%.*+#;;x:</text>
+      <text x="18" y="45.84" textLength="190" lengthAdjust="spacingAndGlyphs">.+:#%%#@+*%#+@..+@:%.@:Xxx+X:*%X++;x:@#.*@X:.</text>
+      <text x="18" y="53.76" textLength="190" lengthAdjust="spacingAndGlyphs">Xx;x@+;;.+:x;%X:x*;X#***+Xx%x#+*..#+**.:@*%*+</text>
+      <text x="18" y="61.68" textLength="190" lengthAdjust="spacingAndGlyphs">;#::%;::@%.::+;.XX+;%++X%%##@x*XX@%x#+#x.@@X;</text>
+      <text x="18" y="69.6" textLength="190" lengthAdjust="spacingAndGlyphs">@xx;++%.x#X%x.#:;..XX%x;#:%**@+;..#:;%%#:..;#</text>
+      <text x="18" y="77.52" textLength="190" lengthAdjust="spacingAndGlyphs">#%x.@#%xxX+%x;X+xx*:#x;*@+.;%+@*x*@@%;x+#...+</text>
+      <text x="18" y="85.44" textLength="190" lengthAdjust="spacingAndGlyphs">xX++;%#@:.;:+@*%:X:;*@@X;x:@@x;@@:;.@++;;:+@;</text>
+      <text x="18" y="93.36" textLength="190" lengthAdjust="spacingAndGlyphs">:*xx#@.;*X+.%*X+...+@;%*@:;.;:X*%;:+x;x+X%%*#</text>
+      <text x="18" y="101.28" textLength="190" lengthAdjust="spacingAndGlyphs">;@:#*.@@#;;X#Xx%@X+%xX+:xx#X@x.#++;x:#+x*::@.</text>
+      <text x="18" y="109.2" textLength="190" lengthAdjust="spacingAndGlyphs">+%;%#Xxx*:@%%*+@.x.@@xx.#+*x*#+;%*XX%.;:#x*.:</text>
+      <text x="18" y="117.12" textLength="190" lengthAdjust="spacingAndGlyphs">%#:+%x:+:.x:#:x;X+#x%+@#%xX:#%.XX@x*X@X;.XX:x</text>
+      <text x="18" y="125.04" textLength="190" lengthAdjust="spacingAndGlyphs">:x*.@#;*.@+.x*X:.%.X@;x.+@..*::*%;X#;;*@+*..+</text>
+      <text x="18" y="132.96" textLength="190" lengthAdjust="spacingAndGlyphs">.#XXxx@XXx;:X@;;+@Xx%##@;*+##*x++@*.+##;x@#:%</text>
+      <text x="18" y="140.88" textLength="190" lengthAdjust="spacingAndGlyphs">Xx.;:@;..##**;:#**x:#%.x:+%%x+X;*%@+%.;+:.*%:</text>
+      <text x="18" y="148.8" textLength="190" lengthAdjust="spacingAndGlyphs">*@@@%;X:#x;+#@*;::X;*##@*;@@:;x@X#.;+@:%.X:@%</text>
+      <text x="18" y="156.72" textLength="190" lengthAdjust="spacingAndGlyphs">;@X#**#:#%x::#xx#+@;x#@+xx#X#*;##X;.#:#xx:+@*</text>
+      <text x="18" y="164.64" textLength="190" lengthAdjust="spacingAndGlyphs">#*x.#:xx;:Xxxx#@%.xX+x;x#+%*x@:x%;XX.x;:+xx%:</text>
+      <text x="18" y="172.56" textLength="190" lengthAdjust="spacingAndGlyphs">%:::%;::X*x###.x+@X.*+@:x;::+%%#:#..#X:*;@+@.</text>
+      <text x="18" y="180.48" textLength="190" lengthAdjust="spacingAndGlyphs">+;%;:+;x%#:%*%XX%*%:+;.*+#*x%:+%%x@:;x;XX.;*:</text>
+      <text x="18" y="188.4" textLength="190" lengthAdjust="spacingAndGlyphs">;@@:xx@#+*%@X:.;+:+%%:X+..#X:x*:##;*X::.x#+@x</text>
+      <text x="18" y="196.32" textLength="190" lengthAdjust="spacingAndGlyphs">:x;;+Xx..X:%%%::x.%:+%;%::*.;#:%%;##;x.##*%.#</text>
+      <text x="18" y="204.24" textLength="190" lengthAdjust="spacingAndGlyphs">x:@:x%+#@.*#@@;x:X@..++#xx:X:*.X::*;@X+;x::@x</text>
+      <text x="18" y="212.16" textLength="190" lengthAdjust="spacingAndGlyphs">+*x%@#x*.@X*.;@X%**::**.:@x%.:@*;.:@***##;%x#</text>
+      <text x="18" y="220.08" textLength="190" lengthAdjust="spacingAndGlyphs">x:++**X@:x*:@#x%@@@%%+##;.+@:xx#XXx.#X@x*:+X.</text>
+      <text x="18" y="228" textLength="190" lengthAdjust="spacingAndGlyphs">+x*.#+*.;X#;.x@:%xx#@*.*##*x;:#*xx++x*.:@;%%X</text>
+      <text x="18" y="235.92" textLength="190" lengthAdjust="spacingAndGlyphs">x++:;*+:#%;#@@*.#@:x;+:+;.@X@*%++:.%XX+;x@+#*</text>
+      <text x="18" y="243.84" textLength="190" lengthAdjust="spacingAndGlyphs">.X#+xxX@+x%@@X;x#+X**@:X;.XX+.%@::;x++Xx%@#+;</text>
+      <text x="18" y="251.76" textLength="190" lengthAdjust="spacingAndGlyphs">:.;;X@*%.@X.;%X:%.*+#;;;X:.*%#X%x.+#*xx#X%%x+</text>
+      <text x="18" y="259.68" textLength="190" lengthAdjust="spacingAndGlyphs">*++:%xX##x.XX+x*+#+xxX@#.%@@+;.:@X;*+@:;.#@X.</text>
+      <text x="18" y="267.6" textLength="190" lengthAdjust="spacingAndGlyphs">X.;.@:xx%#+%;.@@***+#.%;X:;*.#+%%.#@.;x+@**;+</text>
+      <text x="18" y="275.52" textLength="190" lengthAdjust="spacingAndGlyphs">.:::x;+##;.+@+%.:#+.x:#+;.::@xx+:X%*XX:%%X##.</text>
+      <text x="18" y="283.44" textLength="190" lengthAdjust="spacingAndGlyphs">:x%xX@xx%#+;;*:X%%*X:;**+X*x*:@xx.++%;x::..%+</text>
+      <text x="18" y="291.36" textLength="190" lengthAdjust="spacingAndGlyphs">%+:#%;+X:xx:@Xx.::+*.@#X;.+#X.;::#x.@#@%;+X+;</text>
+      <text x="18" y="299.28" textLength="190" lengthAdjust="spacingAndGlyphs">#.%*++%%%XX;x%+#.%%@#**.@+.%x#+x*;X:%%*#@%*.#</text>
+      <text x="18" y="307.2" textLength="190" lengthAdjust="spacingAndGlyphs">*@+@%*:@X.%XX+.%+@#*x##@*%X#@;;::+x*@X:*x+++.</text>
+      <text x="18" y="315.12" textLength="190" lengthAdjust="spacingAndGlyphs">#;x*XX*%x@@%%.#:%x.X:x**:X;%.@:**x@:*x;+#*%;:</text>
+      <text x="18" y="323.04" textLength="190" lengthAdjust="spacingAndGlyphs">@;x.@X*;*:@%;*X:;;.:@xxx+:;.x@@%.*:#%;%@Xx%;#</text>
+      <text x="18" y="330.96" textLength="190" lengthAdjust="spacingAndGlyphs">;:+@%;+@#*x:#@%%X@:*.+X+%.@@:.x+:#;%:X:*;+#Xx</text>
+      <text x="18" y="338.88" textLength="190" lengthAdjust="spacingAndGlyphs">X%x*+@x%;+:x;x@+%%.#X;**@:%.%XX..*+X;;%#:x*;:</text>
+      <text x="18" y="346.8" textLength="190" lengthAdjust="spacingAndGlyphs">%@@#.xX@#..@X@;.:@X;;+:@x.@##.%:#X;%@X+%*@:+x</text>
+      <text x="18" y="354.72" textLength="190" lengthAdjust="spacingAndGlyphs">:**%+X%*x@+*x*++;x*:X.x;X#x*x#:%..+X...#:x;.@</text>
+      <text x="18" y="362.64" textLength="190" lengthAdjust="spacingAndGlyphs">.XX#;%#@Xx;@+X*.+#X.*@X+**#+X*xX+#%.+X#;;#@:x</text>
+      <text x="18" y="370.56" textLength="190" lengthAdjust="spacingAndGlyphs">#;*xXX;%*#@.*%X@%x;X#x%x#@;;*+:*;*+:x.*:+**%#</text>
+      <text x="18" y="378.48" textLength="190" lengthAdjust="spacingAndGlyphs">*#@#..#:#.xX@@%x:X+x%++#%%+@:%%###;;:@:;x:#+%</text>
+      <text x="18" y="386.4" textLength="190" lengthAdjust="spacingAndGlyphs">+%x;@+x.xXX;%x@:x*;@X%;x@@.*;+:**.+@x;*X#**;X</text>
+      <text x="18" y="394.32" textLength="190" lengthAdjust="spacingAndGlyphs">*+XX;*#::*.X:X.%#X:x*@#@*x##@%.@+:**X:+.*:XX*</text>
+      <text x="18" y="402.24" textLength="190" lengthAdjust="spacingAndGlyphs">%+++%*:##%;X::%x:##x;#@+*;#X#*;XX:x.+##*;X#X%</text>
+      <text x="18" y="410.16" textLength="190" lengthAdjust="spacingAndGlyphs">X*xxX:**%#@;.%@@;x;@#*%x@+%**:@.%;#X**x++;..+</text>
+      <text x="18" y="418.08" textLength="190" lengthAdjust="spacingAndGlyphs">x:@#;%:@@x.:#+*;X#:x*XX#x*@:@.xXX#x.#@@%.+:+;</text>
+      <text x="18" y="426" textLength="190" lengthAdjust="spacingAndGlyphs">#%;;@:;*.#@%;.XX*%;@+**x:#.;.+:;x;:#;;x@@*;*+</text>
+      <text x="18" y="433.92" textLength="190" lengthAdjust="spacingAndGlyphs">%X#:;*:@+*.:X:%;+X+*x@+:;;:+X*%@##%*@X+.;#+@%</text>
+      <text x="18" y="441.84" textLength="190" lengthAdjust="spacingAndGlyphs">@..*@:*;%+:xx;:#%x.XX***+@;**X+%*x##%.*+:;x.+</text>
+      <text x="18" y="449.76" textLength="190" lengthAdjust="spacingAndGlyphs">;#@+;x@X+%x@+:.*@+X.x:X:;.@XX;%:+@.%X+@;*+##;</text>
+      <text x="18" y="457.68" textLength="190" lengthAdjust="spacingAndGlyphs">X.%*XX.%%X@x%*#X*.*:#%x*@:;;.:#**%X+*;x++;.*#</text>
+      <text x="554" y="30" textLength="190" lengthAdjust="spacingAndGlyphs">+%;x@+;x;:@%.*@@.%x@X...@@.*;#@*.x+#x*%+#;.%+</text>
+      <text x="554" y="37.92" textLength="190" lengthAdjust="spacingAndGlyphs">X*;.+@x%.@#..*@+;%*X+.x;@X;*.#+;**@:x;*XX.*;+</text>
+      <text x="554" y="45.84" textLength="190" lengthAdjust="spacingAndGlyphs">*#X+xx#+@*.XX:.;X@#;x+#@**#:@*x#:+*.#:X;*#X+x</text>
+      <text x="554" y="53.76" textLength="190" lengthAdjust="spacingAndGlyphs">:;*x#:;.%@+%%;X#;*.#:..%#Xx*xX:;*%@X%.;#+**.@</text>
+      <text x="554" y="61.68" textLength="190" lengthAdjust="spacingAndGlyphs">%X@:;*+#X%*+:X%*#++;%#@:x;:+#x.::#;%+@@x%#++%</text>
+      <text x="554" y="69.6" textLength="190" lengthAdjust="spacingAndGlyphs">X..*#X.;;@:**x@#.;;:+*;*:+.%;#Xx..:+%..::x%xX</text>
+      <text x="554" y="77.52" textLength="190" lengthAdjust="spacingAndGlyphs">%X#@*;#@+.*:+:%x+X#%.X:#*.:++;%@X#.x##@;x@#:;</text>
+      <text x="554" y="85.44" textLength="190" lengthAdjust="spacingAndGlyphs">@*;.:@x%%+#.x%X+*x*:X*.x+:.*%#@;;x@:..%:+.;.:</text>
+      <text x="554" y="93.36" textLength="190" lengthAdjust="spacingAndGlyphs">.:X#x%##@;*X@+xxX@:%.##@;;+:+.;X#@*.@+#x%::#x</text>
+      <text x="554" y="101.28" textLength="190" lengthAdjust="spacingAndGlyphs">@;x*:X.*%X#%xx:+xxx@#*x%XXx.%:#x;.:X%.x@:.xx@</text>
+      <text x="554" y="109.2" textLength="190" lengthAdjust="spacingAndGlyphs">;#::*;@X+;.:+@%x@#@%%:@#;*+@+;.X++*.@X#*;+@X%</text>
+      <text x="554" y="117.12" textLength="190" lengthAdjust="spacingAndGlyphs">X;*%:#x**X#..%X@x*;+X;x.#:;.%:@;%.:X***#X*%x:</text>
+      <text x="554" y="125.04" textLength="190" lengthAdjust="spacingAndGlyphs">:xxx#+%x.#@.;;@X*%;:+;%%+#.*x+#;;%XXx;*+Xxxx@</text>
+      <text x="554" y="132.96" textLength="190" lengthAdjust="spacingAndGlyphs">;#@#%;+#:%.@X#%%@@+*;@@#x.X@:*.++@;.:X@x;+:X%</text>
+      <text x="554" y="140.88" textLength="190" lengthAdjust="spacingAndGlyphs">@%.*X#*x%##**;+X.xx@+.%;@:...@+.*%:@%%%:Xx*x#</text>
+      <text x="554" y="148.8" textLength="190" lengthAdjust="spacingAndGlyphs">x#++x;#X@.;++XxxX@#.x::@*%X+#**#@#x;@+X%%+::%</text>
+      <text x="554" y="156.72" textLength="190" lengthAdjust="spacingAndGlyphs">@%**@@%%;X#..%X:%xxX#;;.X:.x.@X.*;##*x*X#;*;X</text>
+      <text x="554" y="164.64" textLength="190" lengthAdjust="spacingAndGlyphs">.@+@;x:+:%x+:#%*+:+%*:+:%;+++%;X#+*%@+:**@:+.</text>
+      <text x="554" y="172.56" textLength="190" lengthAdjust="spacingAndGlyphs">+x;;:+%%x#:..x#@.;x::*.xXX*..::;.x+X%;*@#x.;#</text>
+      <text x="554" y="180.48" textLength="190" lengthAdjust="spacingAndGlyphs">x@##.*X#@%*@##;;:#@x*:#+x*##X%xX##%*#X:;.:+@x</text>
+      <text x="554" y="188.4" textLength="190" lengthAdjust="spacingAndGlyphs">@%%xX#;;*:#%;*+:x*%#@%*.@@xxx++**.X@%;%:X%*;:</text>
+      <text x="554" y="196.32" textLength="190" lengthAdjust="spacingAndGlyphs">*#++*%:@+*%:+:xxX+#x%+#X*%#+X%*##X.%#:#x.:@:.</text>
+      <text x="554" y="204.24" textLength="190" lengthAdjust="spacingAndGlyphs">x##X;*::X*x:@+..:#:*%XX:x;+#+%%:::*%X@#.;#@:%</text>
+      <text x="554" y="212.16" textLength="190" lengthAdjust="spacingAndGlyphs">@%%;@@%**@Xx;;@X*%xXX*x.+Xx;xX#..x@:xx.X+**x:</text>
+      <text x="554" y="220.08" textLength="190" lengthAdjust="spacingAndGlyphs">*@#X.%++@;.X#@*x+++xx+@:;xX:+;;#@X*%@+#%*+#@%</text>
+      <text x="554" y="228" textLength="190" lengthAdjust="spacingAndGlyphs">#*xx:#.x*+@x%*#+%*x#@.x*@:*%x@#.*;#@x.;#:%*;#</text>
+      <text x="554" y="235.92" textLength="190" lengthAdjust="spacingAndGlyphs">.#XX.%@@X;.@#:*x@#X;.@@+;x::X%%@@X;x:#@.x@@@*</text>
+      <text x="554" y="243.84" textLength="190" lengthAdjust="spacingAndGlyphs">#**x#@%.*XX%.xX@..;X#x%x@:*x*+:.;;:+%.*@@%x*X</text>
+      <text x="554" y="251.76" textLength="190" lengthAdjust="spacingAndGlyphs">x+@:;;@+X*%++#.x#:@..X:@**@XX;.+++%;+X#;x++#*</text>
+      <text x="554" y="259.68" textLength="190" lengthAdjust="spacingAndGlyphs">#xxxXX.*.::x.*:+;**#:x.*:X..*#@%;;@@*%%+@*x.X</text>
+      <text x="554" y="267.6" textLength="190" lengthAdjust="spacingAndGlyphs">xXX:;;:+:%x#@#*.@:+.;@:+;.X##%;##Xx*:+Xxx:X:%</text>
+      <text x="554" y="275.52" textLength="190" lengthAdjust="spacingAndGlyphs">+**%++x..@X%*.@:x;%#+*xx@+%x%X+*;x#@.%.:+**;#</text>
+      <text x="554" y="283.44" textLength="190" lengthAdjust="spacingAndGlyphs">:.%*++*.*+#*%.X@.*x##xx%+:x.%:@%%.+@x%*XXx*.X</text>
+      <text x="554" y="291.36" textLength="190" lengthAdjust="spacingAndGlyphs">;@:@%%X@X%;X+X*;+X@%*@#@;;@#@%.XXX;;+@#.;#++x</text>
+      <text x="554" y="299.28" textLength="190" lengthAdjust="spacingAndGlyphs">#.;.@#%*%@:x%xX:%.*XX.%*#+;;;+:*%*XX%**#X**%+</text>
+      <text x="554" y="307.2" textLength="190" lengthAdjust="spacingAndGlyphs">*#++x%@#X;*:@+*.###*.+@:;*X@+x;:##*%++#;x+:@*</text>
+      <text x="554" y="315.12" textLength="190" lengthAdjust="spacingAndGlyphs">X;x.X#%%x:X*%;@@.*%@@*.*@:.x%#@xx%:Xxx%@:x%*:</text>
+      <text x="554" y="323.04" textLength="190" lengthAdjust="spacingAndGlyphs">xXX@%*X#@*x@+@.*:@+..X+@;%::X%x:+X%.@#X;*++#.</text>
+      <text x="554" y="330.96" textLength="190" lengthAdjust="spacingAndGlyphs">#..x@Xx*xX@%x.:@x;.XXx%%+:.%;X#;.*+@**.#:x;%+</text>
+      <text x="554" y="338.88" textLength="190" lengthAdjust="spacingAndGlyphs">;##+x;#@:;*@XX*.@++%x#X#%;X@:%%@#+x%X#X;x+@X;</text>
+      <text x="554" y="346.8" textLength="190" lengthAdjust="spacingAndGlyphs">#;;.+#xx;+X*x*@#.%*@+..x@X*;x@+.x%#@.%;+X.xx@</text>
+      <text x="554" y="354.72" textLength="190" lengthAdjust="spacingAndGlyphs">x#:+%*@##*;X++;;#:+.;+:@xx@X@*.X+@.*:+@..+@@.</text>
+      <text x="554" y="362.64" textLength="190" lengthAdjust="spacingAndGlyphs">:.x;++.%;+@;xx@:*%*@#;;xX@xx*:@xx%#:%%*@+;*%+</text>
+      <text x="554" y="370.56" textLength="190" lengthAdjust="spacingAndGlyphs">:%x.@#x*.++...X#.*.+@*%.++x;*:+**.+#*;.@:%x%:</text>
+      <text x="554" y="378.48" textLength="190" lengthAdjust="spacingAndGlyphs">;:::*.@X#xx:::x;+:#%*+@#x;++X**@++%%#@#x;#X:;</text>
+      <text x="554" y="386.4" textLength="190" lengthAdjust="spacingAndGlyphs">+;*;#:*x*++..*X+x..#+x%x@+%;.XXx%x+#%.;X@*x;X</text>
+      <text x="554" y="394.32" textLength="190" lengthAdjust="spacingAndGlyphs">.@:@.;@:@x;::@.%#:@.*::#%%#:+.x@##xx##+*;#X@;</text>
+      <text x="554" y="402.24" textLength="190" lengthAdjust="spacingAndGlyphs">#*xx#+%;%X+**.X#.*%@@*xx+:.;x##%%;@+x.*:@*%*+</text>
+      <text x="554" y="410.16" textLength="190" lengthAdjust="spacingAndGlyphs">%XX+x.@X:x;@@@*.:+X*%X:Xx%@:+**:X@%xX#:.;X::.</text>
+      <text x="554" y="418.08" textLength="190" lengthAdjust="spacingAndGlyphs">X%xx++.;;#:*%xX@%%x:#.%.@:%;.@:x.*:@..xX:*%%#</text>
+      <text x="554" y="426" textLength="190" lengthAdjust="spacingAndGlyphs">.::X..X@@x.X++;*+#X.;+X+.%:@Xx;X:X*.+::.x@X@;</text>
+      <text x="554" y="433.92" textLength="190" lengthAdjust="spacingAndGlyphs">#*;;X:..%+X*x.:X*;%X+%;*##x%;++;%%++.;*#:%;*X</text>
+      <text x="554" y="441.84" textLength="190" lengthAdjust="spacingAndGlyphs">%#@X%.#+X%;X@+x%#X+;;#X+**:+:.x:+:*.#@:*;@+X%</text>
+      <text x="554" y="449.76" textLength="190" lengthAdjust="spacingAndGlyphs">%+::%x+#X.;@:X**@X:;;@+:%xX:+x%@@#xxX#X..:+#x</text>
+      <text x="554" y="457.68" textLength="190" lengthAdjust="spacingAndGlyphs">:%%.:+%%.:X.*.:@.;xXX%;.++%*x:+%*x#X;xxX+%%.@</text>
+      </g>
+    </mask>
     <g id="curtain-cloth" mask="url(#velvet-mask)">
       <path d="M25 25H173C164 102 132 182 74 245C80 299 110 359 135 428C112 438 90 439 67 429C52 433 38 437 25 434Z" fill="url(#velvet)"/>
-      <path d="M40 25C55 113 45 191 53 239C48 299 46 364 50 434M69 25C81 111 79 175 62 242C64 292 69 373 77 434M105 25C109 108 95 179 69 244C76 297 97 362 110 432M143 25C133 117 114 183 75 244C91 306 113 358 134 428" fill="none" stroke="#0a0c12" stroke-opacity=".64" stroke-width="8"/>
-      <path d="M37 25C47 123 37 190 44 237C38 307 37 370 38 433M64 25C74 110 72 184 58 242C59 309 63 370 68 431M96 25C104 106 88 180 66 242C74 301 88 371 94 435M130 25C124 113 109 183 73 243C86 304 106 371 119 430" fill="none" stroke="#727783" stroke-opacity=".22" stroke-width="2.1"/>
-      <path d="M171 34C159 116 127 191 74 244" fill="none" stroke="#848a98" stroke-opacity=".23"/>
-      <path d="M25 237Q47 251 74 243M25 241Q49 255 74 247" fill="none" stroke="#85838d" stroke-opacity=".43" stroke-width="1.25"/>
+      <path d="M40 25C55 113 45 191 53 239C48 299 46 364 50 434M69 25C81 111 79 175 62 242C64 292 69 373 77 434M105 25C109 108 95 179 69 244C76 297 97 362 110 432M143 25C133 117 114 183 75 244C91 306 113 358 134 428" fill="none" stroke="#2b2b2b" stroke-opacity=".7" stroke-width="8"/>
+      <path d="M37 25C47 123 37 190 44 237C38 307 37 370 38 433M64 25C74 110 72 184 58 242C59 309 63 370 68 431M96 25C104 106 88 180 66 242C74 301 88 371 94 435M130 25C124 113 109 183 73 243C86 304 106 371 119 430" fill="none" stroke="#c6c6c6" stroke-opacity=".54" stroke-width="2.4"/>
+      <path d="M171 34C159 116 127 191 74 244" fill="none" stroke="#b9b9b9" stroke-opacity=".53"/>
+      <path d="M25 237Q47 251 74 243M25 241Q49 255 74 247" fill="none" stroke="#cecece" stroke-opacity=".65" stroke-width="2"/>
     </g>
     <g id="wing">
       <path d="M.6.1C4.6-.3 9.2.3 12.2 3.2C14.3 5.2 14.1 7.8 12.5 9.4C10.8 11 8.2 11.6 5.7 10.2C2.9 8.5 1.5 4.7.6.1Z" fill="#2666d8" stroke="#143565" stroke-width=".8"/>
@@ -57,7 +171,7 @@
       }
     </style>
   </defs>
-  <g id="stage-curtains" aria-hidden="true">
+  <g id="stage-curtains" aria-hidden="true" mask="url(#curtain-ink)">
     <use class="stage-curtain" href="#curtain-cloth"/>
     <g transform="translate(762 0) scale(-1 1)">
       <use class="stage-curtain" href="#curtain-cloth"/>

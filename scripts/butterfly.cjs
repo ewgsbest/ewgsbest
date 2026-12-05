@@ -286,6 +286,26 @@ function footnotes(flight) {
   </g>`;
 }
 
+function glyphLine(row, columns) {
+  const alphabet = '.:;+xX*#%@';
+  return Array.from({ length: columns }, (_, column) => {
+    const grain = Math.imul(row + 5, 0x45d9f3b) ^ Math.imul(column + 2, 0x27d4eb2d);
+    const offset = ((grain ^ (grain >>> 11)) >>> 0) % alphabet.length;
+    return alphabet[offset];
+  }).join('');
+}
+
+function curtainInk() {
+  const width = 190;
+  const left = 18;
+  return [left, WIDTH - left - width].map((x, side) =>
+    Array.from({ length: 55 }, (_, row) => {
+      const y = format(30 + row * 7.92);
+      return `<text x="${x}" y="${y}" textLength="${width}" lengthAdjust="spacingAndGlyphs">${glyphLine(row + side * 67, 45)}</text>`;
+    }).join('\n      ')
+  ).join('\n      ');
+}
+
 function renderScene(days, portraitSvg) {
   const portrait = portraitSvg.trim().replace(/^<svg(?=\s)/, `<svg id="portrait" x="121" y="0"`);
   if (!portrait.startsWith('<svg id="portrait"')) throw new Error('Expected the portrait SVG');
@@ -299,12 +319,12 @@ function renderScene(days, portraitSvg) {
   <desc id="description">Чёрно-белый силуэт Пи проявляется из символов. Из силуэта вылетает бабочка и подсвечивает активные дни в публичном календаре GitHub с ${days[0].date} по ${days.at(-1).date}. Активных дней: ${activity.length}. Под календарём сменяются заметки из Крата.</desc>
   <defs>
     <linearGradient id="velvet" gradientUnits="userSpaceOnUse" x1="25" x2="172" y1="0" y2="0">
-      <stop stop-color="#151820"/>
-      <stop offset=".18" stop-color="#2a2d37"/>
-      <stop offset=".38" stop-color="#181a22"/>
-      <stop offset=".62" stop-color="#31333c"/>
-      <stop offset=".81" stop-color="#22252e"/>
-      <stop offset="1" stop-color="#10121a"/>
+      <stop stop-color="#484848"/>
+      <stop offset=".18" stop-color="#979797"/>
+      <stop offset=".38" stop-color="#565656"/>
+      <stop offset=".62" stop-color="#a3a3a3"/>
+      <stop offset=".81" stop-color="#747474"/>
+      <stop offset="1" stop-color="#393939"/>
     </linearGradient>
     <linearGradient id="velvet-falloff" gradientUnits="userSpaceOnUse" x1="0" x2="0" y1="25" y2="459">
       <stop stop-color="#fff" stop-opacity=".87"/>
@@ -314,12 +334,17 @@ function renderScene(days, portraitSvg) {
     <mask id="velvet-mask" maskUnits="userSpaceOnUse" x="20" y="24" width="172" height="435">
       <rect x="20" y="24" width="172" height="435" fill="url(#velvet-falloff)"/>
     </mask>
+    <mask id="curtain-ink" maskUnits="userSpaceOnUse" x="0" y="0" width="${WIDTH}" height="${PORTRAIT_HEIGHT}">
+      <g fill="#fff" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="9.3" font-weight="700">
+        ${curtainInk()}
+      </g>
+    </mask>
     <g id="curtain-cloth" mask="url(#velvet-mask)">
       <path d="M25 25H173C164 102 132 182 74 245C80 299 110 359 135 428C112 438 90 439 67 429C52 433 38 437 25 434Z" fill="url(#velvet)"/>
-      <path d="M40 25C55 113 45 191 53 239C48 299 46 364 50 434M69 25C81 111 79 175 62 242C64 292 69 373 77 434M105 25C109 108 95 179 69 244C76 297 97 362 110 432M143 25C133 117 114 183 75 244C91 306 113 358 134 428" fill="none" stroke="#0a0c12" stroke-opacity=".64" stroke-width="8"/>
-      <path d="M37 25C47 123 37 190 44 237C38 307 37 370 38 433M64 25C74 110 72 184 58 242C59 309 63 370 68 431M96 25C104 106 88 180 66 242C74 301 88 371 94 435M130 25C124 113 109 183 73 243C86 304 106 371 119 430" fill="none" stroke="#727783" stroke-opacity=".22" stroke-width="2.1"/>
-      <path d="M171 34C159 116 127 191 74 244" fill="none" stroke="#848a98" stroke-opacity=".23"/>
-      <path d="M25 237Q47 251 74 243M25 241Q49 255 74 247" fill="none" stroke="#85838d" stroke-opacity=".43" stroke-width="1.25"/>
+      <path d="M40 25C55 113 45 191 53 239C48 299 46 364 50 434M69 25C81 111 79 175 62 242C64 292 69 373 77 434M105 25C109 108 95 179 69 244C76 297 97 362 110 432M143 25C133 117 114 183 75 244C91 306 113 358 134 428" fill="none" stroke="#2b2b2b" stroke-opacity=".7" stroke-width="8"/>
+      <path d="M37 25C47 123 37 190 44 237C38 307 37 370 38 433M64 25C74 110 72 184 58 242C59 309 63 370 68 431M96 25C104 106 88 180 66 242C74 301 88 371 94 435M130 25C124 113 109 183 73 243C86 304 106 371 119 430" fill="none" stroke="#c6c6c6" stroke-opacity=".54" stroke-width="2.4"/>
+      <path d="M171 34C159 116 127 191 74 244" fill="none" stroke="#b9b9b9" stroke-opacity=".53"/>
+      <path d="M25 237Q47 251 74 243M25 241Q49 255 74 247" fill="none" stroke="#cecece" stroke-opacity=".65" stroke-width="2"/>
     </g>
     <g id="wing">
       <path d="M.6.1C4.6-.3 9.2.3 12.2 3.2C14.3 5.2 14.1 7.8 12.5 9.4C10.8 11 8.2 11.6 5.7 10.2C2.9 8.5 1.5 4.7.6.1Z" fill="#2666d8" stroke="#143565" stroke-width=".8"/>
@@ -353,7 +378,7 @@ function renderScene(days, portraitSvg) {
       }
     </style>
   </defs>
-  <g id="stage-curtains" aria-hidden="true">
+  <g id="stage-curtains" aria-hidden="true" mask="url(#curtain-ink)">
     <use class="stage-curtain" href="#curtain-cloth"/>
     <g transform="translate(${WIDTH} 0) scale(-1 1)">
       <use class="stage-curtain" href="#curtain-cloth"/>
@@ -413,7 +438,7 @@ async function main() {
   console.log(`Rendered ${days.length} days, ${flight.landings.size} active, ${format(flight.seconds)}s loop`);
 }
 
-module.exports = { parseCalendar, makeFlight, renderScene, PORTRAIT_HEIGHT };
+module.exports = { parseCalendar, makeFlight, renderScene, glyphLine, PORTRAIT_HEIGHT };
 
 if (require.main === module) {
   main().catch((error) => {
