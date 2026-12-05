@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="762" height="651" viewBox="0 0 762 651" role="img" aria-labelledby="name description">
   <title id="name">Пи из Lies of P и голубая бабочка</title>
-  <desc id="description">Чёрно-белый силуэт Пи проявляется из символов. Из силуэта вылетает бабочка и подсвечивает активные дни в публичном календаре GitHub с 2025-11-30 по 2026-12-05. Активных дней: 2. Под календарём сменяются заметки из Крата.</desc>
+  <desc id="description">Занавес и силуэт Пи проявляются из символов, следом рисуется календарь. Бабочка вылетает из силуэта и собирает синие клетки в публичном календаре GitHub с 2025-11-30 по 2026-12-05. Активных дней: 2. Под календарём сменяются заметки из Крата.</desc>
   <defs>
     <linearGradient id="velvet" gradientUnits="userSpaceOnUse" x1="25" x2="172" y1="0" y2="0">
       <stop stop-color="#484848"/>
@@ -20,116 +20,116 @@
     </mask>
     <mask id="curtain-ink" maskUnits="userSpaceOnUse" x="0" y="0" width="762" height="488">
       <g fill="#fff" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="9.3" font-weight="700">
-        <text x="18" y="30" textLength="190" lengthAdjust="spacingAndGlyphs">;:+@*;+:@x*+@+*;#+@..X@Xx;#+X;.@XX.*X#:;x:+#;</text>
-      <text x="18" y="37.92" textLength="190" lengthAdjust="spacingAndGlyphs">:*;;X:%.xX+*.x::.**::%;;:@%%.##*%.+:%.*+#;;x:</text>
-      <text x="18" y="45.84" textLength="190" lengthAdjust="spacingAndGlyphs">.+:#%%#@+*%#+@..+@:%.@:Xxx+X:*%X++;x:@#.*@X:.</text>
-      <text x="18" y="53.76" textLength="190" lengthAdjust="spacingAndGlyphs">Xx;x@+;;.+:x;%X:x*;X#***+Xx%x#+*..#+**.:@*%*+</text>
-      <text x="18" y="61.68" textLength="190" lengthAdjust="spacingAndGlyphs">;#::%;::@%.::+;.XX+;%++X%%##@x*XX@%x#+#x.@@X;</text>
-      <text x="18" y="69.6" textLength="190" lengthAdjust="spacingAndGlyphs">@xx;++%.x#X%x.#:;..XX%x;#:%**@+;..#:;%%#:..;#</text>
-      <text x="18" y="77.52" textLength="190" lengthAdjust="spacingAndGlyphs">#%x.@#%xxX+%x;X+xx*:#x;*@+.;%+@*x*@@%;x+#...+</text>
-      <text x="18" y="85.44" textLength="190" lengthAdjust="spacingAndGlyphs">xX++;%#@:.;:+@*%:X:;*@@X;x:@@x;@@:;.@++;;:+@;</text>
-      <text x="18" y="93.36" textLength="190" lengthAdjust="spacingAndGlyphs">:*xx#@.;*X+.%*X+...+@;%*@:;.;:X*%;:+x;x+X%%*#</text>
-      <text x="18" y="101.28" textLength="190" lengthAdjust="spacingAndGlyphs">;@:#*.@@#;;X#Xx%@X+%xX+:xx#X@x.#++;x:#+x*::@.</text>
-      <text x="18" y="109.2" textLength="190" lengthAdjust="spacingAndGlyphs">+%;%#Xxx*:@%%*+@.x.@@xx.#+*x*#+;%*XX%.;:#x*.:</text>
-      <text x="18" y="117.12" textLength="190" lengthAdjust="spacingAndGlyphs">%#:+%x:+:.x:#:x;X+#x%+@#%xX:#%.XX@x*X@X;.XX:x</text>
-      <text x="18" y="125.04" textLength="190" lengthAdjust="spacingAndGlyphs">:x*.@#;*.@+.x*X:.%.X@;x.+@..*::*%;X#;;*@+*..+</text>
-      <text x="18" y="132.96" textLength="190" lengthAdjust="spacingAndGlyphs">.#XXxx@XXx;:X@;;+@Xx%##@;*+##*x++@*.+##;x@#:%</text>
-      <text x="18" y="140.88" textLength="190" lengthAdjust="spacingAndGlyphs">Xx.;:@;..##**;:#**x:#%.x:+%%x+X;*%@+%.;+:.*%:</text>
-      <text x="18" y="148.8" textLength="190" lengthAdjust="spacingAndGlyphs">*@@@%;X:#x;+#@*;::X;*##@*;@@:;x@X#.;+@:%.X:@%</text>
-      <text x="18" y="156.72" textLength="190" lengthAdjust="spacingAndGlyphs">;@X#**#:#%x::#xx#+@;x#@+xx#X#*;##X;.#:#xx:+@*</text>
-      <text x="18" y="164.64" textLength="190" lengthAdjust="spacingAndGlyphs">#*x.#:xx;:Xxxx#@%.xX+x;x#+%*x@:x%;XX.x;:+xx%:</text>
-      <text x="18" y="172.56" textLength="190" lengthAdjust="spacingAndGlyphs">%:::%;::X*x###.x+@X.*+@:x;::+%%#:#..#X:*;@+@.</text>
-      <text x="18" y="180.48" textLength="190" lengthAdjust="spacingAndGlyphs">+;%;:+;x%#:%*%XX%*%:+;.*+#*x%:+%%x@:;x;XX.;*:</text>
-      <text x="18" y="188.4" textLength="190" lengthAdjust="spacingAndGlyphs">;@@:xx@#+*%@X:.;+:+%%:X+..#X:x*:##;*X::.x#+@x</text>
-      <text x="18" y="196.32" textLength="190" lengthAdjust="spacingAndGlyphs">:x;;+Xx..X:%%%::x.%:+%;%::*.;#:%%;##;x.##*%.#</text>
-      <text x="18" y="204.24" textLength="190" lengthAdjust="spacingAndGlyphs">x:@:x%+#@.*#@@;x:X@..++#xx:X:*.X::*;@X+;x::@x</text>
-      <text x="18" y="212.16" textLength="190" lengthAdjust="spacingAndGlyphs">+*x%@#x*.@X*.;@X%**::**.:@x%.:@*;.:@***##;%x#</text>
-      <text x="18" y="220.08" textLength="190" lengthAdjust="spacingAndGlyphs">x:++**X@:x*:@#x%@@@%%+##;.+@:xx#XXx.#X@x*:+X.</text>
-      <text x="18" y="228" textLength="190" lengthAdjust="spacingAndGlyphs">+x*.#+*.;X#;.x@:%xx#@*.*##*x;:#*xx++x*.:@;%%X</text>
-      <text x="18" y="235.92" textLength="190" lengthAdjust="spacingAndGlyphs">x++:;*+:#%;#@@*.#@:x;+:+;.@X@*%++:.%XX+;x@+#*</text>
-      <text x="18" y="243.84" textLength="190" lengthAdjust="spacingAndGlyphs">.X#+xxX@+x%@@X;x#+X**@:X;.XX+.%@::;x++Xx%@#+;</text>
-      <text x="18" y="251.76" textLength="190" lengthAdjust="spacingAndGlyphs">:.;;X@*%.@X.;%X:%.*+#;;;X:.*%#X%x.+#*xx#X%%x+</text>
-      <text x="18" y="259.68" textLength="190" lengthAdjust="spacingAndGlyphs">*++:%xX##x.XX+x*+#+xxX@#.%@@+;.:@X;*+@:;.#@X.</text>
-      <text x="18" y="267.6" textLength="190" lengthAdjust="spacingAndGlyphs">X.;.@:xx%#+%;.@@***+#.%;X:;*.#+%%.#@.;x+@**;+</text>
-      <text x="18" y="275.52" textLength="190" lengthAdjust="spacingAndGlyphs">.:::x;+##;.+@+%.:#+.x:#+;.::@xx+:X%*XX:%%X##.</text>
-      <text x="18" y="283.44" textLength="190" lengthAdjust="spacingAndGlyphs">:x%xX@xx%#+;;*:X%%*X:;**+X*x*:@xx.++%;x::..%+</text>
-      <text x="18" y="291.36" textLength="190" lengthAdjust="spacingAndGlyphs">%+:#%;+X:xx:@Xx.::+*.@#X;.+#X.;::#x.@#@%;+X+;</text>
-      <text x="18" y="299.28" textLength="190" lengthAdjust="spacingAndGlyphs">#.%*++%%%XX;x%+#.%%@#**.@+.%x#+x*;X:%%*#@%*.#</text>
-      <text x="18" y="307.2" textLength="190" lengthAdjust="spacingAndGlyphs">*@+@%*:@X.%XX+.%+@#*x##@*%X#@;;::+x*@X:*x+++.</text>
-      <text x="18" y="315.12" textLength="190" lengthAdjust="spacingAndGlyphs">#;x*XX*%x@@%%.#:%x.X:x**:X;%.@:**x@:*x;+#*%;:</text>
-      <text x="18" y="323.04" textLength="190" lengthAdjust="spacingAndGlyphs">@;x.@X*;*:@%;*X:;;.:@xxx+:;.x@@%.*:#%;%@Xx%;#</text>
-      <text x="18" y="330.96" textLength="190" lengthAdjust="spacingAndGlyphs">;:+@%;+@#*x:#@%%X@:*.+X+%.@@:.x+:#;%:X:*;+#Xx</text>
-      <text x="18" y="338.88" textLength="190" lengthAdjust="spacingAndGlyphs">X%x*+@x%;+:x;x@+%%.#X;**@:%.%XX..*+X;;%#:x*;:</text>
-      <text x="18" y="346.8" textLength="190" lengthAdjust="spacingAndGlyphs">%@@#.xX@#..@X@;.:@X;;+:@x.@##.%:#X;%@X+%*@:+x</text>
-      <text x="18" y="354.72" textLength="190" lengthAdjust="spacingAndGlyphs">:**%+X%*x@+*x*++;x*:X.x;X#x*x#:%..+X...#:x;.@</text>
-      <text x="18" y="362.64" textLength="190" lengthAdjust="spacingAndGlyphs">.XX#;%#@Xx;@+X*.+#X.*@X+**#+X*xX+#%.+X#;;#@:x</text>
-      <text x="18" y="370.56" textLength="190" lengthAdjust="spacingAndGlyphs">#;*xXX;%*#@.*%X@%x;X#x%x#@;;*+:*;*+:x.*:+**%#</text>
-      <text x="18" y="378.48" textLength="190" lengthAdjust="spacingAndGlyphs">*#@#..#:#.xX@@%x:X+x%++#%%+@:%%###;;:@:;x:#+%</text>
-      <text x="18" y="386.4" textLength="190" lengthAdjust="spacingAndGlyphs">+%x;@+x.xXX;%x@:x*;@X%;x@@.*;+:**.+@x;*X#**;X</text>
-      <text x="18" y="394.32" textLength="190" lengthAdjust="spacingAndGlyphs">*+XX;*#::*.X:X.%#X:x*@#@*x##@%.@+:**X:+.*:XX*</text>
-      <text x="18" y="402.24" textLength="190" lengthAdjust="spacingAndGlyphs">%+++%*:##%;X::%x:##x;#@+*;#X#*;XX:x.+##*;X#X%</text>
-      <text x="18" y="410.16" textLength="190" lengthAdjust="spacingAndGlyphs">X*xxX:**%#@;.%@@;x;@#*%x@+%**:@.%;#X**x++;..+</text>
-      <text x="18" y="418.08" textLength="190" lengthAdjust="spacingAndGlyphs">x:@#;%:@@x.:#+*;X#:x*XX#x*@:@.xXX#x.#@@%.+:+;</text>
-      <text x="18" y="426" textLength="190" lengthAdjust="spacingAndGlyphs">#%;;@:;*.#@%;.XX*%;@+**x:#.;.+:;x;:#;;x@@*;*+</text>
-      <text x="18" y="433.92" textLength="190" lengthAdjust="spacingAndGlyphs">%X#:;*:@+*.:X:%;+X+*x@+:;;:+X*%@##%*@X+.;#+@%</text>
-      <text x="18" y="441.84" textLength="190" lengthAdjust="spacingAndGlyphs">@..*@:*;%+:xx;:#%x.XX***+@;**X+%*x##%.*+:;x.+</text>
-      <text x="18" y="449.76" textLength="190" lengthAdjust="spacingAndGlyphs">;#@+;x@X+%x@+:.*@+X.x:X:;.@XX;%:+@.%X+@;*+##;</text>
-      <text x="18" y="457.68" textLength="190" lengthAdjust="spacingAndGlyphs">X.%*XX.%%X@x%*#X*.*:#%x*@:;;.:#**%X+*;x++;.*#</text>
-      <text x="554" y="30" textLength="190" lengthAdjust="spacingAndGlyphs">+%;x@+;x;:@%.*@@.%x@X...@@.*;#@*.x+#x*%+#;.%+</text>
-      <text x="554" y="37.92" textLength="190" lengthAdjust="spacingAndGlyphs">X*;.+@x%.@#..*@+;%*X+.x;@X;*.#+;**@:x;*XX.*;+</text>
-      <text x="554" y="45.84" textLength="190" lengthAdjust="spacingAndGlyphs">*#X+xx#+@*.XX:.;X@#;x+#@**#:@*x#:+*.#:X;*#X+x</text>
-      <text x="554" y="53.76" textLength="190" lengthAdjust="spacingAndGlyphs">:;*x#:;.%@+%%;X#;*.#:..%#Xx*xX:;*%@X%.;#+**.@</text>
-      <text x="554" y="61.68" textLength="190" lengthAdjust="spacingAndGlyphs">%X@:;*+#X%*+:X%*#++;%#@:x;:+#x.::#;%+@@x%#++%</text>
-      <text x="554" y="69.6" textLength="190" lengthAdjust="spacingAndGlyphs">X..*#X.;;@:**x@#.;;:+*;*:+.%;#Xx..:+%..::x%xX</text>
-      <text x="554" y="77.52" textLength="190" lengthAdjust="spacingAndGlyphs">%X#@*;#@+.*:+:%x+X#%.X:#*.:++;%@X#.x##@;x@#:;</text>
-      <text x="554" y="85.44" textLength="190" lengthAdjust="spacingAndGlyphs">@*;.:@x%%+#.x%X+*x*:X*.x+:.*%#@;;x@:..%:+.;.:</text>
-      <text x="554" y="93.36" textLength="190" lengthAdjust="spacingAndGlyphs">.:X#x%##@;*X@+xxX@:%.##@;;+:+.;X#@*.@+#x%::#x</text>
-      <text x="554" y="101.28" textLength="190" lengthAdjust="spacingAndGlyphs">@;x*:X.*%X#%xx:+xxx@#*x%XXx.%:#x;.:X%.x@:.xx@</text>
-      <text x="554" y="109.2" textLength="190" lengthAdjust="spacingAndGlyphs">;#::*;@X+;.:+@%x@#@%%:@#;*+@+;.X++*.@X#*;+@X%</text>
-      <text x="554" y="117.12" textLength="190" lengthAdjust="spacingAndGlyphs">X;*%:#x**X#..%X@x*;+X;x.#:;.%:@;%.:X***#X*%x:</text>
-      <text x="554" y="125.04" textLength="190" lengthAdjust="spacingAndGlyphs">:xxx#+%x.#@.;;@X*%;:+;%%+#.*x+#;;%XXx;*+Xxxx@</text>
-      <text x="554" y="132.96" textLength="190" lengthAdjust="spacingAndGlyphs">;#@#%;+#:%.@X#%%@@+*;@@#x.X@:*.++@;.:X@x;+:X%</text>
-      <text x="554" y="140.88" textLength="190" lengthAdjust="spacingAndGlyphs">@%.*X#*x%##**;+X.xx@+.%;@:...@+.*%:@%%%:Xx*x#</text>
-      <text x="554" y="148.8" textLength="190" lengthAdjust="spacingAndGlyphs">x#++x;#X@.;++XxxX@#.x::@*%X+#**#@#x;@+X%%+::%</text>
-      <text x="554" y="156.72" textLength="190" lengthAdjust="spacingAndGlyphs">@%**@@%%;X#..%X:%xxX#;;.X:.x.@X.*;##*x*X#;*;X</text>
-      <text x="554" y="164.64" textLength="190" lengthAdjust="spacingAndGlyphs">.@+@;x:+:%x+:#%*+:+%*:+:%;+++%;X#+*%@+:**@:+.</text>
-      <text x="554" y="172.56" textLength="190" lengthAdjust="spacingAndGlyphs">+x;;:+%%x#:..x#@.;x::*.xXX*..::;.x+X%;*@#x.;#</text>
-      <text x="554" y="180.48" textLength="190" lengthAdjust="spacingAndGlyphs">x@##.*X#@%*@##;;:#@x*:#+x*##X%xX##%*#X:;.:+@x</text>
-      <text x="554" y="188.4" textLength="190" lengthAdjust="spacingAndGlyphs">@%%xX#;;*:#%;*+:x*%#@%*.@@xxx++**.X@%;%:X%*;:</text>
-      <text x="554" y="196.32" textLength="190" lengthAdjust="spacingAndGlyphs">*#++*%:@+*%:+:xxX+#x%+#X*%#+X%*##X.%#:#x.:@:.</text>
-      <text x="554" y="204.24" textLength="190" lengthAdjust="spacingAndGlyphs">x##X;*::X*x:@+..:#:*%XX:x;+#+%%:::*%X@#.;#@:%</text>
-      <text x="554" y="212.16" textLength="190" lengthAdjust="spacingAndGlyphs">@%%;@@%**@Xx;;@X*%xXX*x.+Xx;xX#..x@:xx.X+**x:</text>
-      <text x="554" y="220.08" textLength="190" lengthAdjust="spacingAndGlyphs">*@#X.%++@;.X#@*x+++xx+@:;xX:+;;#@X*%@+#%*+#@%</text>
-      <text x="554" y="228" textLength="190" lengthAdjust="spacingAndGlyphs">#*xx:#.x*+@x%*#+%*x#@.x*@:*%x@#.*;#@x.;#:%*;#</text>
-      <text x="554" y="235.92" textLength="190" lengthAdjust="spacingAndGlyphs">.#XX.%@@X;.@#:*x@#X;.@@+;x::X%%@@X;x:#@.x@@@*</text>
-      <text x="554" y="243.84" textLength="190" lengthAdjust="spacingAndGlyphs">#**x#@%.*XX%.xX@..;X#x%x@:*x*+:.;;:+%.*@@%x*X</text>
-      <text x="554" y="251.76" textLength="190" lengthAdjust="spacingAndGlyphs">x+@:;;@+X*%++#.x#:@..X:@**@XX;.+++%;+X#;x++#*</text>
-      <text x="554" y="259.68" textLength="190" lengthAdjust="spacingAndGlyphs">#xxxXX.*.::x.*:+;**#:x.*:X..*#@%;;@@*%%+@*x.X</text>
-      <text x="554" y="267.6" textLength="190" lengthAdjust="spacingAndGlyphs">xXX:;;:+:%x#@#*.@:+.;@:+;.X##%;##Xx*:+Xxx:X:%</text>
-      <text x="554" y="275.52" textLength="190" lengthAdjust="spacingAndGlyphs">+**%++x..@X%*.@:x;%#+*xx@+%x%X+*;x#@.%.:+**;#</text>
-      <text x="554" y="283.44" textLength="190" lengthAdjust="spacingAndGlyphs">:.%*++*.*+#*%.X@.*x##xx%+:x.%:@%%.+@x%*XXx*.X</text>
-      <text x="554" y="291.36" textLength="190" lengthAdjust="spacingAndGlyphs">;@:@%%X@X%;X+X*;+X@%*@#@;;@#@%.XXX;;+@#.;#++x</text>
-      <text x="554" y="299.28" textLength="190" lengthAdjust="spacingAndGlyphs">#.;.@#%*%@:x%xX:%.*XX.%*#+;;;+:*%*XX%**#X**%+</text>
-      <text x="554" y="307.2" textLength="190" lengthAdjust="spacingAndGlyphs">*#++x%@#X;*:@+*.###*.+@:;*X@+x;:##*%++#;x+:@*</text>
-      <text x="554" y="315.12" textLength="190" lengthAdjust="spacingAndGlyphs">X;x.X#%%x:X*%;@@.*%@@*.*@:.x%#@xx%:Xxx%@:x%*:</text>
-      <text x="554" y="323.04" textLength="190" lengthAdjust="spacingAndGlyphs">xXX@%*X#@*x@+@.*:@+..X+@;%::X%x:+X%.@#X;*++#.</text>
-      <text x="554" y="330.96" textLength="190" lengthAdjust="spacingAndGlyphs">#..x@Xx*xX@%x.:@x;.XXx%%+:.%;X#;.*+@**.#:x;%+</text>
-      <text x="554" y="338.88" textLength="190" lengthAdjust="spacingAndGlyphs">;##+x;#@:;*@XX*.@++%x#X#%;X@:%%@#+x%X#X;x+@X;</text>
-      <text x="554" y="346.8" textLength="190" lengthAdjust="spacingAndGlyphs">#;;.+#xx;+X*x*@#.%*@+..x@X*;x@+.x%#@.%;+X.xx@</text>
-      <text x="554" y="354.72" textLength="190" lengthAdjust="spacingAndGlyphs">x#:+%*@##*;X++;;#:+.;+:@xx@X@*.X+@.*:+@..+@@.</text>
-      <text x="554" y="362.64" textLength="190" lengthAdjust="spacingAndGlyphs">:.x;++.%;+@;xx@:*%*@#;;xX@xx*:@xx%#:%%*@+;*%+</text>
-      <text x="554" y="370.56" textLength="190" lengthAdjust="spacingAndGlyphs">:%x.@#x*.++...X#.*.+@*%.++x;*:+**.+#*;.@:%x%:</text>
-      <text x="554" y="378.48" textLength="190" lengthAdjust="spacingAndGlyphs">;:::*.@X#xx:::x;+:#%*+@#x;++X**@++%%#@#x;#X:;</text>
-      <text x="554" y="386.4" textLength="190" lengthAdjust="spacingAndGlyphs">+;*;#:*x*++..*X+x..#+x%x@+%;.XXx%x+#%.;X@*x;X</text>
-      <text x="554" y="394.32" textLength="190" lengthAdjust="spacingAndGlyphs">.@:@.;@:@x;::@.%#:@.*::#%%#:+.x@##xx##+*;#X@;</text>
-      <text x="554" y="402.24" textLength="190" lengthAdjust="spacingAndGlyphs">#*xx#+%;%X+**.X#.*%@@*xx+:.;x##%%;@+x.*:@*%*+</text>
-      <text x="554" y="410.16" textLength="190" lengthAdjust="spacingAndGlyphs">%XX+x.@X:x;@@@*.:+X*%X:Xx%@:+**:X@%xX#:.;X::.</text>
-      <text x="554" y="418.08" textLength="190" lengthAdjust="spacingAndGlyphs">X%xx++.;;#:*%xX@%%x:#.%.@:%;.@:x.*:@..xX:*%%#</text>
-      <text x="554" y="426" textLength="190" lengthAdjust="spacingAndGlyphs">.::X..X@@x.X++;*+#X.;+X+.%:@Xx;X:X*.+::.x@X@;</text>
-      <text x="554" y="433.92" textLength="190" lengthAdjust="spacingAndGlyphs">#*;;X:..%+X*x.:X*;%X+%;*##x%;++;%%++.;*#:%;*X</text>
-      <text x="554" y="441.84" textLength="190" lengthAdjust="spacingAndGlyphs">%#@X%.#+X%;X@+x%#X+;;#X+**:+:.x:+:*.#@:*;@+X%</text>
-      <text x="554" y="449.76" textLength="190" lengthAdjust="spacingAndGlyphs">%+::%x+#X.;@:X**@X:;;@+:%xX:+x%@@#xxX#X..:+#x</text>
-      <text x="554" y="457.68" textLength="190" lengthAdjust="spacingAndGlyphs">:%%.:+%%.:X.*.:@.;xXX%;.++%*x:+%*x#X;xxX+%%.@</text>
+        <text class="curtain-glyph" style="--paint-delay:52ms" x="18" y="30" textLength="190" lengthAdjust="spacingAndGlyphs">;:+@*;+:@x*+@+*;#+@..X@Xx;#+X;.@XX.*X#:;x:+#;</text>
+      <text class="curtain-glyph" style="--paint-delay:79ms" x="18" y="37.92" textLength="190" lengthAdjust="spacingAndGlyphs">:*;;X:%.xX+*.x::.**::%;;:@%%.##*%.+:%.*+#;;x:</text>
+      <text class="curtain-glyph" style="--paint-delay:106ms" x="18" y="45.84" textLength="190" lengthAdjust="spacingAndGlyphs">.+:#%%#@+*%#+@..+@:%.@:Xxx+X:*%X++;x:@#.*@X:.</text>
+      <text class="curtain-glyph" style="--paint-delay:133ms" x="18" y="53.76" textLength="190" lengthAdjust="spacingAndGlyphs">Xx;x@+;;.+:x;%X:x*;X#***+Xx%x#+*..#+**.:@*%*+</text>
+      <text class="curtain-glyph" style="--paint-delay:160ms" x="18" y="61.68" textLength="190" lengthAdjust="spacingAndGlyphs">;#::%;::@%.::+;.XX+;%++X%%##@x*XX@%x#+#x.@@X;</text>
+      <text class="curtain-glyph" style="--paint-delay:187ms" x="18" y="69.6" textLength="190" lengthAdjust="spacingAndGlyphs">@xx;++%.x#X%x.#:;..XX%x;#:%**@+;..#:;%%#:..;#</text>
+      <text class="curtain-glyph" style="--paint-delay:214ms" x="18" y="77.52" textLength="190" lengthAdjust="spacingAndGlyphs">#%x.@#%xxX+%x;X+xx*:#x;*@+.;%+@*x*@@%;x+#...+</text>
+      <text class="curtain-glyph" style="--paint-delay:241ms" x="18" y="85.44" textLength="190" lengthAdjust="spacingAndGlyphs">xX++;%#@:.;:+@*%:X:;*@@X;x:@@x;@@:;.@++;;:+@;</text>
+      <text class="curtain-glyph" style="--paint-delay:268ms" x="18" y="93.36" textLength="190" lengthAdjust="spacingAndGlyphs">:*xx#@.;*X+.%*X+...+@;%*@:;.;:X*%;:+x;x+X%%*#</text>
+      <text class="curtain-glyph" style="--paint-delay:295ms" x="18" y="101.28" textLength="190" lengthAdjust="spacingAndGlyphs">;@:#*.@@#;;X#Xx%@X+%xX+:xx#X@x.#++;x:#+x*::@.</text>
+      <text class="curtain-glyph" style="--paint-delay:322ms" x="18" y="109.2" textLength="190" lengthAdjust="spacingAndGlyphs">+%;%#Xxx*:@%%*+@.x.@@xx.#+*x*#+;%*XX%.;:#x*.:</text>
+      <text class="curtain-glyph" style="--paint-delay:349ms" x="18" y="117.12" textLength="190" lengthAdjust="spacingAndGlyphs">%#:+%x:+:.x:#:x;X+#x%+@#%xX:#%.XX@x*X@X;.XX:x</text>
+      <text class="curtain-glyph" style="--paint-delay:376ms" x="18" y="125.04" textLength="190" lengthAdjust="spacingAndGlyphs">:x*.@#;*.@+.x*X:.%.X@;x.+@..*::*%;X#;;*@+*..+</text>
+      <text class="curtain-glyph" style="--paint-delay:403ms" x="18" y="132.96" textLength="190" lengthAdjust="spacingAndGlyphs">.#XXxx@XXx;:X@;;+@Xx%##@;*+##*x++@*.+##;x@#:%</text>
+      <text class="curtain-glyph" style="--paint-delay:430ms" x="18" y="140.88" textLength="190" lengthAdjust="spacingAndGlyphs">Xx.;:@;..##**;:#**x:#%.x:+%%x+X;*%@+%.;+:.*%:</text>
+      <text class="curtain-glyph" style="--paint-delay:457ms" x="18" y="148.8" textLength="190" lengthAdjust="spacingAndGlyphs">*@@@%;X:#x;+#@*;::X;*##@*;@@:;x@X#.;+@:%.X:@%</text>
+      <text class="curtain-glyph" style="--paint-delay:484ms" x="18" y="156.72" textLength="190" lengthAdjust="spacingAndGlyphs">;@X#**#:#%x::#xx#+@;x#@+xx#X#*;##X;.#:#xx:+@*</text>
+      <text class="curtain-glyph" style="--paint-delay:511ms" x="18" y="164.64" textLength="190" lengthAdjust="spacingAndGlyphs">#*x.#:xx;:Xxxx#@%.xX+x;x#+%*x@:x%;XX.x;:+xx%:</text>
+      <text class="curtain-glyph" style="--paint-delay:538ms" x="18" y="172.56" textLength="190" lengthAdjust="spacingAndGlyphs">%:::%;::X*x###.x+@X.*+@:x;::+%%#:#..#X:*;@+@.</text>
+      <text class="curtain-glyph" style="--paint-delay:565ms" x="18" y="180.48" textLength="190" lengthAdjust="spacingAndGlyphs">+;%;:+;x%#:%*%XX%*%:+;.*+#*x%:+%%x@:;x;XX.;*:</text>
+      <text class="curtain-glyph" style="--paint-delay:592ms" x="18" y="188.4" textLength="190" lengthAdjust="spacingAndGlyphs">;@@:xx@#+*%@X:.;+:+%%:X+..#X:x*:##;*X::.x#+@x</text>
+      <text class="curtain-glyph" style="--paint-delay:619ms" x="18" y="196.32" textLength="190" lengthAdjust="spacingAndGlyphs">:x;;+Xx..X:%%%::x.%:+%;%::*.;#:%%;##;x.##*%.#</text>
+      <text class="curtain-glyph" style="--paint-delay:646ms" x="18" y="204.24" textLength="190" lengthAdjust="spacingAndGlyphs">x:@:x%+#@.*#@@;x:X@..++#xx:X:*.X::*;@X+;x::@x</text>
+      <text class="curtain-glyph" style="--paint-delay:673ms" x="18" y="212.16" textLength="190" lengthAdjust="spacingAndGlyphs">+*x%@#x*.@X*.;@X%**::**.:@x%.:@*;.:@***##;%x#</text>
+      <text class="curtain-glyph" style="--paint-delay:700ms" x="18" y="220.08" textLength="190" lengthAdjust="spacingAndGlyphs">x:++**X@:x*:@#x%@@@%%+##;.+@:xx#XXx.#X@x*:+X.</text>
+      <text class="curtain-glyph" style="--paint-delay:727ms" x="18" y="228" textLength="190" lengthAdjust="spacingAndGlyphs">+x*.#+*.;X#;.x@:%xx#@*.*##*x;:#*xx++x*.:@;%%X</text>
+      <text class="curtain-glyph" style="--paint-delay:754ms" x="18" y="235.92" textLength="190" lengthAdjust="spacingAndGlyphs">x++:;*+:#%;#@@*.#@:x;+:+;.@X@*%++:.%XX+;x@+#*</text>
+      <text class="curtain-glyph" style="--paint-delay:781ms" x="18" y="243.84" textLength="190" lengthAdjust="spacingAndGlyphs">.X#+xxX@+x%@@X;x#+X**@:X;.XX+.%@::;x++Xx%@#+;</text>
+      <text class="curtain-glyph" style="--paint-delay:808ms" x="18" y="251.76" textLength="190" lengthAdjust="spacingAndGlyphs">:.;;X@*%.@X.;%X:%.*+#;;;X:.*%#X%x.+#*xx#X%%x+</text>
+      <text class="curtain-glyph" style="--paint-delay:835ms" x="18" y="259.68" textLength="190" lengthAdjust="spacingAndGlyphs">*++:%xX##x.XX+x*+#+xxX@#.%@@+;.:@X;*+@:;.#@X.</text>
+      <text class="curtain-glyph" style="--paint-delay:862ms" x="18" y="267.6" textLength="190" lengthAdjust="spacingAndGlyphs">X.;.@:xx%#+%;.@@***+#.%;X:;*.#+%%.#@.;x+@**;+</text>
+      <text class="curtain-glyph" style="--paint-delay:889ms" x="18" y="275.52" textLength="190" lengthAdjust="spacingAndGlyphs">.:::x;+##;.+@+%.:#+.x:#+;.::@xx+:X%*XX:%%X##.</text>
+      <text class="curtain-glyph" style="--paint-delay:916ms" x="18" y="283.44" textLength="190" lengthAdjust="spacingAndGlyphs">:x%xX@xx%#+;;*:X%%*X:;**+X*x*:@xx.++%;x::..%+</text>
+      <text class="curtain-glyph" style="--paint-delay:943ms" x="18" y="291.36" textLength="190" lengthAdjust="spacingAndGlyphs">%+:#%;+X:xx:@Xx.::+*.@#X;.+#X.;::#x.@#@%;+X+;</text>
+      <text class="curtain-glyph" style="--paint-delay:970ms" x="18" y="299.28" textLength="190" lengthAdjust="spacingAndGlyphs">#.%*++%%%XX;x%+#.%%@#**.@+.%x#+x*;X:%%*#@%*.#</text>
+      <text class="curtain-glyph" style="--paint-delay:997ms" x="18" y="307.2" textLength="190" lengthAdjust="spacingAndGlyphs">*@+@%*:@X.%XX+.%+@#*x##@*%X#@;;::+x*@X:*x+++.</text>
+      <text class="curtain-glyph" style="--paint-delay:1024ms" x="18" y="315.12" textLength="190" lengthAdjust="spacingAndGlyphs">#;x*XX*%x@@%%.#:%x.X:x**:X;%.@:**x@:*x;+#*%;:</text>
+      <text class="curtain-glyph" style="--paint-delay:1051ms" x="18" y="323.04" textLength="190" lengthAdjust="spacingAndGlyphs">@;x.@X*;*:@%;*X:;;.:@xxx+:;.x@@%.*:#%;%@Xx%;#</text>
+      <text class="curtain-glyph" style="--paint-delay:1078ms" x="18" y="330.96" textLength="190" lengthAdjust="spacingAndGlyphs">;:+@%;+@#*x:#@%%X@:*.+X+%.@@:.x+:#;%:X:*;+#Xx</text>
+      <text class="curtain-glyph" style="--paint-delay:1105ms" x="18" y="338.88" textLength="190" lengthAdjust="spacingAndGlyphs">X%x*+@x%;+:x;x@+%%.#X;**@:%.%XX..*+X;;%#:x*;:</text>
+      <text class="curtain-glyph" style="--paint-delay:1132ms" x="18" y="346.8" textLength="190" lengthAdjust="spacingAndGlyphs">%@@#.xX@#..@X@;.:@X;;+:@x.@##.%:#X;%@X+%*@:+x</text>
+      <text class="curtain-glyph" style="--paint-delay:1159ms" x="18" y="354.72" textLength="190" lengthAdjust="spacingAndGlyphs">:**%+X%*x@+*x*++;x*:X.x;X#x*x#:%..+X...#:x;.@</text>
+      <text class="curtain-glyph" style="--paint-delay:1186ms" x="18" y="362.64" textLength="190" lengthAdjust="spacingAndGlyphs">.XX#;%#@Xx;@+X*.+#X.*@X+**#+X*xX+#%.+X#;;#@:x</text>
+      <text class="curtain-glyph" style="--paint-delay:1213ms" x="18" y="370.56" textLength="190" lengthAdjust="spacingAndGlyphs">#;*xXX;%*#@.*%X@%x;X#x%x#@;;*+:*;*+:x.*:+**%#</text>
+      <text class="curtain-glyph" style="--paint-delay:1240ms" x="18" y="378.48" textLength="190" lengthAdjust="spacingAndGlyphs">*#@#..#:#.xX@@%x:X+x%++#%%+@:%%###;;:@:;x:#+%</text>
+      <text class="curtain-glyph" style="--paint-delay:1267ms" x="18" y="386.4" textLength="190" lengthAdjust="spacingAndGlyphs">+%x;@+x.xXX;%x@:x*;@X%;x@@.*;+:**.+@x;*X#**;X</text>
+      <text class="curtain-glyph" style="--paint-delay:1294ms" x="18" y="394.32" textLength="190" lengthAdjust="spacingAndGlyphs">*+XX;*#::*.X:X.%#X:x*@#@*x##@%.@+:**X:+.*:XX*</text>
+      <text class="curtain-glyph" style="--paint-delay:1321ms" x="18" y="402.24" textLength="190" lengthAdjust="spacingAndGlyphs">%+++%*:##%;X::%x:##x;#@+*;#X#*;XX:x.+##*;X#X%</text>
+      <text class="curtain-glyph" style="--paint-delay:1348ms" x="18" y="410.16" textLength="190" lengthAdjust="spacingAndGlyphs">X*xxX:**%#@;.%@@;x;@#*%x@+%**:@.%;#X**x++;..+</text>
+      <text class="curtain-glyph" style="--paint-delay:1375ms" x="18" y="418.08" textLength="190" lengthAdjust="spacingAndGlyphs">x:@#;%:@@x.:#+*;X#:x*XX#x*@:@.xXX#x.#@@%.+:+;</text>
+      <text class="curtain-glyph" style="--paint-delay:1402ms" x="18" y="426" textLength="190" lengthAdjust="spacingAndGlyphs">#%;;@:;*.#@%;.XX*%;@+**x:#.;.+:;x;:#;;x@@*;*+</text>
+      <text class="curtain-glyph" style="--paint-delay:1429ms" x="18" y="433.92" textLength="190" lengthAdjust="spacingAndGlyphs">%X#:;*:@+*.:X:%;+X+*x@+:;;:+X*%@##%*@X+.;#+@%</text>
+      <text class="curtain-glyph" style="--paint-delay:1456ms" x="18" y="441.84" textLength="190" lengthAdjust="spacingAndGlyphs">@..*@:*;%+:xx;:#%x.XX***+@;**X+%*x##%.*+:;x.+</text>
+      <text class="curtain-glyph" style="--paint-delay:1483ms" x="18" y="449.76" textLength="190" lengthAdjust="spacingAndGlyphs">;#@+;x@X+%x@+:.*@+X.x:X:;.@XX;%:+@.%X+@;*+##;</text>
+      <text class="curtain-glyph" style="--paint-delay:1510ms" x="18" y="457.68" textLength="190" lengthAdjust="spacingAndGlyphs">X.%*XX.%%X@x%*#X*.*:#%x*@:;;.:#**%X+*;x++;.*#</text>
+      <text class="curtain-glyph" style="--paint-delay:80ms" x="554" y="30" textLength="190" lengthAdjust="spacingAndGlyphs">+%;x@+;x;:@%.*@@.%x@X...@@.*;#@*.x+#x*%+#;.%+</text>
+      <text class="curtain-glyph" style="--paint-delay:107ms" x="554" y="37.92" textLength="190" lengthAdjust="spacingAndGlyphs">X*;.+@x%.@#..*@+;%*X+.x;@X;*.#+;**@:x;*XX.*;+</text>
+      <text class="curtain-glyph" style="--paint-delay:134ms" x="554" y="45.84" textLength="190" lengthAdjust="spacingAndGlyphs">*#X+xx#+@*.XX:.;X@#;x+#@**#:@*x#:+*.#:X;*#X+x</text>
+      <text class="curtain-glyph" style="--paint-delay:161ms" x="554" y="53.76" textLength="190" lengthAdjust="spacingAndGlyphs">:;*x#:;.%@+%%;X#;*.#:..%#Xx*xX:;*%@X%.;#+**.@</text>
+      <text class="curtain-glyph" style="--paint-delay:188ms" x="554" y="61.68" textLength="190" lengthAdjust="spacingAndGlyphs">%X@:;*+#X%*+:X%*#++;%#@:x;:+#x.::#;%+@@x%#++%</text>
+      <text class="curtain-glyph" style="--paint-delay:215ms" x="554" y="69.6" textLength="190" lengthAdjust="spacingAndGlyphs">X..*#X.;;@:**x@#.;;:+*;*:+.%;#Xx..:+%..::x%xX</text>
+      <text class="curtain-glyph" style="--paint-delay:242ms" x="554" y="77.52" textLength="190" lengthAdjust="spacingAndGlyphs">%X#@*;#@+.*:+:%x+X#%.X:#*.:++;%@X#.x##@;x@#:;</text>
+      <text class="curtain-glyph" style="--paint-delay:269ms" x="554" y="85.44" textLength="190" lengthAdjust="spacingAndGlyphs">@*;.:@x%%+#.x%X+*x*:X*.x+:.*%#@;;x@:..%:+.;.:</text>
+      <text class="curtain-glyph" style="--paint-delay:296ms" x="554" y="93.36" textLength="190" lengthAdjust="spacingAndGlyphs">.:X#x%##@;*X@+xxX@:%.##@;;+:+.;X#@*.@+#x%::#x</text>
+      <text class="curtain-glyph" style="--paint-delay:323ms" x="554" y="101.28" textLength="190" lengthAdjust="spacingAndGlyphs">@;x*:X.*%X#%xx:+xxx@#*x%XXx.%:#x;.:X%.x@:.xx@</text>
+      <text class="curtain-glyph" style="--paint-delay:350ms" x="554" y="109.2" textLength="190" lengthAdjust="spacingAndGlyphs">;#::*;@X+;.:+@%x@#@%%:@#;*+@+;.X++*.@X#*;+@X%</text>
+      <text class="curtain-glyph" style="--paint-delay:377ms" x="554" y="117.12" textLength="190" lengthAdjust="spacingAndGlyphs">X;*%:#x**X#..%X@x*;+X;x.#:;.%:@;%.:X***#X*%x:</text>
+      <text class="curtain-glyph" style="--paint-delay:404ms" x="554" y="125.04" textLength="190" lengthAdjust="spacingAndGlyphs">:xxx#+%x.#@.;;@X*%;:+;%%+#.*x+#;;%XXx;*+Xxxx@</text>
+      <text class="curtain-glyph" style="--paint-delay:431ms" x="554" y="132.96" textLength="190" lengthAdjust="spacingAndGlyphs">;#@#%;+#:%.@X#%%@@+*;@@#x.X@:*.++@;.:X@x;+:X%</text>
+      <text class="curtain-glyph" style="--paint-delay:458ms" x="554" y="140.88" textLength="190" lengthAdjust="spacingAndGlyphs">@%.*X#*x%##**;+X.xx@+.%;@:...@+.*%:@%%%:Xx*x#</text>
+      <text class="curtain-glyph" style="--paint-delay:485ms" x="554" y="148.8" textLength="190" lengthAdjust="spacingAndGlyphs">x#++x;#X@.;++XxxX@#.x::@*%X+#**#@#x;@+X%%+::%</text>
+      <text class="curtain-glyph" style="--paint-delay:512ms" x="554" y="156.72" textLength="190" lengthAdjust="spacingAndGlyphs">@%**@@%%;X#..%X:%xxX#;;.X:.x.@X.*;##*x*X#;*;X</text>
+      <text class="curtain-glyph" style="--paint-delay:539ms" x="554" y="164.64" textLength="190" lengthAdjust="spacingAndGlyphs">.@+@;x:+:%x+:#%*+:+%*:+:%;+++%;X#+*%@+:**@:+.</text>
+      <text class="curtain-glyph" style="--paint-delay:566ms" x="554" y="172.56" textLength="190" lengthAdjust="spacingAndGlyphs">+x;;:+%%x#:..x#@.;x::*.xXX*..::;.x+X%;*@#x.;#</text>
+      <text class="curtain-glyph" style="--paint-delay:593ms" x="554" y="180.48" textLength="190" lengthAdjust="spacingAndGlyphs">x@##.*X#@%*@##;;:#@x*:#+x*##X%xX##%*#X:;.:+@x</text>
+      <text class="curtain-glyph" style="--paint-delay:620ms" x="554" y="188.4" textLength="190" lengthAdjust="spacingAndGlyphs">@%%xX#;;*:#%;*+:x*%#@%*.@@xxx++**.X@%;%:X%*;:</text>
+      <text class="curtain-glyph" style="--paint-delay:647ms" x="554" y="196.32" textLength="190" lengthAdjust="spacingAndGlyphs">*#++*%:@+*%:+:xxX+#x%+#X*%#+X%*##X.%#:#x.:@:.</text>
+      <text class="curtain-glyph" style="--paint-delay:674ms" x="554" y="204.24" textLength="190" lengthAdjust="spacingAndGlyphs">x##X;*::X*x:@+..:#:*%XX:x;+#+%%:::*%X@#.;#@:%</text>
+      <text class="curtain-glyph" style="--paint-delay:701ms" x="554" y="212.16" textLength="190" lengthAdjust="spacingAndGlyphs">@%%;@@%**@Xx;;@X*%xXX*x.+Xx;xX#..x@:xx.X+**x:</text>
+      <text class="curtain-glyph" style="--paint-delay:728ms" x="554" y="220.08" textLength="190" lengthAdjust="spacingAndGlyphs">*@#X.%++@;.X#@*x+++xx+@:;xX:+;;#@X*%@+#%*+#@%</text>
+      <text class="curtain-glyph" style="--paint-delay:755ms" x="554" y="228" textLength="190" lengthAdjust="spacingAndGlyphs">#*xx:#.x*+@x%*#+%*x#@.x*@:*%x@#.*;#@x.;#:%*;#</text>
+      <text class="curtain-glyph" style="--paint-delay:782ms" x="554" y="235.92" textLength="190" lengthAdjust="spacingAndGlyphs">.#XX.%@@X;.@#:*x@#X;.@@+;x::X%%@@X;x:#@.x@@@*</text>
+      <text class="curtain-glyph" style="--paint-delay:809ms" x="554" y="243.84" textLength="190" lengthAdjust="spacingAndGlyphs">#**x#@%.*XX%.xX@..;X#x%x@:*x*+:.;;:+%.*@@%x*X</text>
+      <text class="curtain-glyph" style="--paint-delay:836ms" x="554" y="251.76" textLength="190" lengthAdjust="spacingAndGlyphs">x+@:;;@+X*%++#.x#:@..X:@**@XX;.+++%;+X#;x++#*</text>
+      <text class="curtain-glyph" style="--paint-delay:863ms" x="554" y="259.68" textLength="190" lengthAdjust="spacingAndGlyphs">#xxxXX.*.::x.*:+;**#:x.*:X..*#@%;;@@*%%+@*x.X</text>
+      <text class="curtain-glyph" style="--paint-delay:890ms" x="554" y="267.6" textLength="190" lengthAdjust="spacingAndGlyphs">xXX:;;:+:%x#@#*.@:+.;@:+;.X##%;##Xx*:+Xxx:X:%</text>
+      <text class="curtain-glyph" style="--paint-delay:917ms" x="554" y="275.52" textLength="190" lengthAdjust="spacingAndGlyphs">+**%++x..@X%*.@:x;%#+*xx@+%x%X+*;x#@.%.:+**;#</text>
+      <text class="curtain-glyph" style="--paint-delay:944ms" x="554" y="283.44" textLength="190" lengthAdjust="spacingAndGlyphs">:.%*++*.*+#*%.X@.*x##xx%+:x.%:@%%.+@x%*XXx*.X</text>
+      <text class="curtain-glyph" style="--paint-delay:971ms" x="554" y="291.36" textLength="190" lengthAdjust="spacingAndGlyphs">;@:@%%X@X%;X+X*;+X@%*@#@;;@#@%.XXX;;+@#.;#++x</text>
+      <text class="curtain-glyph" style="--paint-delay:998ms" x="554" y="299.28" textLength="190" lengthAdjust="spacingAndGlyphs">#.;.@#%*%@:x%xX:%.*XX.%*#+;;;+:*%*XX%**#X**%+</text>
+      <text class="curtain-glyph" style="--paint-delay:1025ms" x="554" y="307.2" textLength="190" lengthAdjust="spacingAndGlyphs">*#++x%@#X;*:@+*.###*.+@:;*X@+x;:##*%++#;x+:@*</text>
+      <text class="curtain-glyph" style="--paint-delay:1052ms" x="554" y="315.12" textLength="190" lengthAdjust="spacingAndGlyphs">X;x.X#%%x:X*%;@@.*%@@*.*@:.x%#@xx%:Xxx%@:x%*:</text>
+      <text class="curtain-glyph" style="--paint-delay:1079ms" x="554" y="323.04" textLength="190" lengthAdjust="spacingAndGlyphs">xXX@%*X#@*x@+@.*:@+..X+@;%::X%x:+X%.@#X;*++#.</text>
+      <text class="curtain-glyph" style="--paint-delay:1106ms" x="554" y="330.96" textLength="190" lengthAdjust="spacingAndGlyphs">#..x@Xx*xX@%x.:@x;.XXx%%+:.%;X#;.*+@**.#:x;%+</text>
+      <text class="curtain-glyph" style="--paint-delay:1133ms" x="554" y="338.88" textLength="190" lengthAdjust="spacingAndGlyphs">;##+x;#@:;*@XX*.@++%x#X#%;X@:%%@#+x%X#X;x+@X;</text>
+      <text class="curtain-glyph" style="--paint-delay:1160ms" x="554" y="346.8" textLength="190" lengthAdjust="spacingAndGlyphs">#;;.+#xx;+X*x*@#.%*@+..x@X*;x@+.x%#@.%;+X.xx@</text>
+      <text class="curtain-glyph" style="--paint-delay:1187ms" x="554" y="354.72" textLength="190" lengthAdjust="spacingAndGlyphs">x#:+%*@##*;X++;;#:+.;+:@xx@X@*.X+@.*:+@..+@@.</text>
+      <text class="curtain-glyph" style="--paint-delay:1214ms" x="554" y="362.64" textLength="190" lengthAdjust="spacingAndGlyphs">:.x;++.%;+@;xx@:*%*@#;;xX@xx*:@xx%#:%%*@+;*%+</text>
+      <text class="curtain-glyph" style="--paint-delay:1241ms" x="554" y="370.56" textLength="190" lengthAdjust="spacingAndGlyphs">:%x.@#x*.++...X#.*.+@*%.++x;*:+**.+#*;.@:%x%:</text>
+      <text class="curtain-glyph" style="--paint-delay:1268ms" x="554" y="378.48" textLength="190" lengthAdjust="spacingAndGlyphs">;:::*.@X#xx:::x;+:#%*+@#x;++X**@++%%#@#x;#X:;</text>
+      <text class="curtain-glyph" style="--paint-delay:1295ms" x="554" y="386.4" textLength="190" lengthAdjust="spacingAndGlyphs">+;*;#:*x*++..*X+x..#+x%x@+%;.XXx%x+#%.;X@*x;X</text>
+      <text class="curtain-glyph" style="--paint-delay:1322ms" x="554" y="394.32" textLength="190" lengthAdjust="spacingAndGlyphs">.@:@.;@:@x;::@.%#:@.*::#%%#:+.x@##xx##+*;#X@;</text>
+      <text class="curtain-glyph" style="--paint-delay:1349ms" x="554" y="402.24" textLength="190" lengthAdjust="spacingAndGlyphs">#*xx#+%;%X+**.X#.*%@@*xx+:.;x##%%;@+x.*:@*%*+</text>
+      <text class="curtain-glyph" style="--paint-delay:1376ms" x="554" y="410.16" textLength="190" lengthAdjust="spacingAndGlyphs">%XX+x.@X:x;@@@*.:+X*%X:Xx%@:+**:X@%xX#:.;X::.</text>
+      <text class="curtain-glyph" style="--paint-delay:1403ms" x="554" y="418.08" textLength="190" lengthAdjust="spacingAndGlyphs">X%xx++.;;#:*%xX@%%x:#.%.@:%;.@:x.*:@..xX:*%%#</text>
+      <text class="curtain-glyph" style="--paint-delay:1430ms" x="554" y="426" textLength="190" lengthAdjust="spacingAndGlyphs">.::X..X@@x.X++;*+#X.;+X+.%:@Xx;X:X*.+::.x@X@;</text>
+      <text class="curtain-glyph" style="--paint-delay:1457ms" x="554" y="433.92" textLength="190" lengthAdjust="spacingAndGlyphs">#*;;X:..%+X*x.:X*;%X+%;*##x%;++;%%++.;*#:%;*X</text>
+      <text class="curtain-glyph" style="--paint-delay:1484ms" x="554" y="441.84" textLength="190" lengthAdjust="spacingAndGlyphs">%#@X%.#+X%;X@+x%#X+;;#X+**:+:.x:+:*.#@:*;@+X%</text>
+      <text class="curtain-glyph" style="--paint-delay:1511ms" x="554" y="449.76" textLength="190" lengthAdjust="spacingAndGlyphs">%+::%x+#X.;@:X**@X:;;@+:%xX:+x%@@#xxX#X..:+#x</text>
+      <text class="curtain-glyph" style="--paint-delay:1538ms" x="554" y="457.68" textLength="190" lengthAdjust="spacingAndGlyphs">:%%.:+%%.:X.*.:@.;xXX%;.++%*x:+%*x#X;xxX+%%.@</text>
       </g>
     </mask>
     <g id="curtain-cloth" mask="url(#velvet-mask)">
@@ -156,8 +156,14 @@
       .still { display: none; }
       @media (prefers-reduced-motion: no-preference) {
         .stage-curtain { animation: curtain-open 1.15s cubic-bezier(.27,.69,.32,1) both; }
+        .curtain-glyph { animation: stage-paint 155ms var(--paint-delay) steps(3, end) both; }
+        .calendar-column { animation: stage-paint 185ms var(--paint-delay) ease-out both; }
+        .calendar-key { animation: stage-paint 360ms 920ms ease-out both; }
+        .calendar-frame { stroke-dasharray: 1; animation: trace-frame 1.05s 390ms ease-out both; }
       }
       @keyframes curtain-open { from { transform: translateX(21px); } to { transform: translateX(0); } }
+      @keyframes stage-paint { from { opacity: 0; } to { opacity: 1; } }
+      @keyframes trace-frame { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
       @media (prefers-color-scheme: light) {
         .empty { fill: #e8edf2; }
         .calendar-label { fill: #57606a; }
@@ -184,68 +190,68 @@
   <defs>
     <mask id="print" x="330" y="62" width="466" height="438" maskUnits="userSpaceOnUse">
       <g fill="white" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="8.3" font-weight="700">
-      <text class="ink" style="--delay:72ms" x="334" y="69.00" textLength="458" lengthAdjust="spacingAndGlyphs">;:+@*;+:@x*+@+*;#+@..X@Xx;#+X;.@XX.*X#:;x:+#;*@X+.x#+:x;++X.x:#:x..#:%x*++.%%+:x;%+@..x#@**x@@x;%++.*.#+;.%:+*</text>
-      <text class="ink" style="--delay:105ms" x="334" y="76.10" textLength="458" lengthAdjust="spacingAndGlyphs">:*;;X:%.xX+*.x::.**::%;;:@%%.##*%.+:%.*+#;;x:@;.*@+*.%::%;.++.;x@X@%*XX:*x+X+**+X#*;+@+;%+X@.*X:#x.+@#xx#@+;.X</text>
-      <text class="ink" style="--delay:138ms" x="334" y="83.20" textLength="458" lengthAdjust="spacingAndGlyphs">.+:#%%#@+*%#+@..+@:%.@:Xxx+X:*%X++;x:@#.*@X:..++X*.:@Xxx#:+%;#X@%;x@+;x.#X;*%@:%%;X:*x;#+.%*++;%%@@..;#X.%x#X%</text>
-      <text class="ink" style="--delay:171ms" x="334" y="90.30" textLength="458" lengthAdjust="spacingAndGlyphs">Xx;x@+;;.+:x;%X:x*;X#***+Xx%x#+*..#+**.:@*%*++.;;+Xx;%X#;*.@X*%.#+@x*##:.*X@@x.:#:.xXXX;x#X+*;#@#x;#:X;%X#@*.#</text>
-      <text class="ink" style="--delay:204ms" x="334" y="97.40" textLength="458" lengthAdjust="spacingAndGlyphs">;#::%;::@%.::+;.XX+;%++X%%##@x*XX@%x#+#x.@@X;;X##**:+:.;#:@x.++:*x*X+.;*+@*;*:+.;%@#;x;+@;**::;x.#:;*;++;**+@;</text>
-      <text class="ink" style="--delay:237ms" x="334" y="104.50" textLength="458" lengthAdjust="spacingAndGlyphs">@xx;++%.x#X%x.#:;..XX%x;#:%**@+;..#:;%%#:..;#:.%*@@%x.X@%x;#:.;.@+:x.@+:%.+#X*;#XXx;@+@.x:X:;x@##%%@#X%%X##;xX</text>
-      <text class="ink" style="--delay:270ms" x="334" y="111.60" textLength="458" lengthAdjust="spacingAndGlyphs">#%x.@#%xxX+%x;X+xx*:#x;*@+.;%+@*x*@@%;x+#...++%..XX%;%##;.%@#*..X::*;XX@;*X#X;%+X#%%#@X*;:##%*#X@*;:X+.x+X@;%+</text>
-      <text class="ink" style="--delay:303ms" x="334" y="118.70" textLength="458" lengthAdjust="spacingAndGlyphs">xX++;%#@:.;:+@*%:X:;*@@X;x:@@x;@@:;.@++;;:+@;.#+:x;:@+**@X+*.:##;x*X:.%;@X%x.++.*x:+.%*#@.;;@+x.*:X.xx##;x.+@%</text>
-      <text class="ink" style="--delay:336ms" x="334" y="125.80" textLength="458" lengthAdjust="spacingAndGlyphs">:*xx#@.;*X+.%*X+...+@;%*@:;.;:X*%;:+x;x+X%%*#X%x;#:*%.X@%x.@X.x.X++.*:@X.x+#X.x+@+;;:@@;*::#.%XX:;%+:X;%X@#*%:</text>
-      <text class="ink" style="--delay:369ms" x="334" y="132.90" textLength="458" lengthAdjust="spacingAndGlyphs">;@:#*.@@#;;X#Xx%@X+%xX+:xx#X@x.#++;x:#+x*::@.x@++%%+@+*%#@@xx+++.%*+#;.x:#%%%XX*..X@..*X+x.x::*.%:#;xx:X;.%##;</text>
-      <text class="ink" style="--delay:402ms" x="334" y="140.00" textLength="458" lengthAdjust="spacingAndGlyphs">+%;%#Xxx*:@%%*+@.x.@@xx.#+*x*#+;%*XX%.;:#x*.:Xx;;@+*%.##%%xX:%%.+#@x;##:x.:#+..X:@.;#:#;x:+:;.##X%;:XX;.X++.;#</text>
-      <text class="ink" style="--delay:435ms" x="334" y="147.10" textLength="458" lengthAdjust="spacingAndGlyphs">%#:+%x:+:.x:#:x;X+#x%+@#%xX:#%.XX@x*X@X;.XX:x%@:Xx*X:@%*+:X;*:+X;..::*.x@X%.;+:*;.:#x*;X+x*.##.**+:%%.::%;xX+;</text>
-      <text class="ink" style="--delay:468ms" x="334" y="154.20" textLength="458" lengthAdjust="spacingAndGlyphs">:x*.@#;*.@+.x*X:.%.X@;x.+@..*::*%;X#;;*@+*..++x..+@%%;+:.%%X:.*;X#@%%X@X.*@+@*.#XX%*@#X;%::@*.##+x%+#+%;X@+*;#</text>
-      <text class="ink" style="--delay:501ms" x="334" y="161.30" textLength="458" lengthAdjust="spacingAndGlyphs">.#XXxx@XXx;:X@;;+@Xx%##@;*+##*x++@*.+##;x@#:%x+X+;*X#:x;:XX*.@@:.%.@@.;*:#.%*@X;%.+:.xxX:.x;X@..*@:.x*+:;;*:@*</text>
-      <text class="ink" style="--delay:534ms" x="334" y="168.40" textLength="458" lengthAdjust="spacingAndGlyphs">Xx.;:@;..##**;:#**x:#%.x:+%%x+X;*%@+%.;+:.*%:+x;xXX;.%++*%;@#x%.+:@;*@X+%%:#+;%#:+x;+#@**:#X;*@#@*.:++*.@@+*;X</text>
-      <text class="ink" style="--delay:567ms" x="334" y="175.50" textLength="458" lengthAdjust="spacingAndGlyphs">*@@@%;X:#x;+#@*;::X;*##@*;@@:;x@X#.;+@:%.X:@%*XX#.x#++*x@@@*.#+Xx*.::x..X:.%*:#.x%X#;.*+X%x%+@.x%:@;.;@#**%##;</text>
-      <text class="ink" style="--delay:600ms" x="334" y="182.60" textLength="458" lengthAdjust="spacingAndGlyphs">;@X#**#:#%x::#xx#+@;x#@+xx#X#*;##X;.#:#xx:+@**+XXx%::X*.:@+;.:X@x%xXX;%;XXx%.@:%**#+*..X#%;*+:%;*+:%;.++%*;@X;</text>
-      <text class="ink" style="--delay:633ms" x="334" y="189.70" textLength="458" lengthAdjust="spacingAndGlyphs">#*x.#:xx;:Xxxx#@%.xX+x;x#+%*x@:x%;XX.x;:+xx%::.*x#@;*x:+..;X@;x%+#@;;+X@.;++X*%X#:*.+:#%.##:*.#@+x*#+X.*#:X;;#</text>
-      <text class="ink" style="--delay:666ms" x="334" y="196.80" textLength="458" lengthAdjust="spacingAndGlyphs">%:::%;::X*x###.x+@X.*+@:x;::+%%#:#..#X:*;@+@.;+##x;#@+.;#++*;XX+xx.++*;*++%;*XX;%;+Xx.*:X..;+@;*;:Xx;*X#xx;+#x</text>
-      <text class="ink" style="--delay:699ms" x="334" y="203.90" textLength="458" lengthAdjust="spacingAndGlyphs">+;%;:+;x%#:%*%XX%*%:+;.*+#*x%:+%%x@:;x;XX.;*::x%;XX*%.++x.xX:%.%@#@%;+:#;xX+#;*:X+**X++.%XX:.;X:@%%::#xx+#@.;:</text>
-      <text class="ink" style="--delay:732ms" x="334" y="211.00" textLength="458" lengthAdjust="spacingAndGlyphs">;@@:xx@#+*%@X:.;+:+%%:X+..#X:x*:##;*X::.x#+@xxX++*x::+%.X::*%+++*%.#:.**X@..x+:x;.+:**.:+xx;@#%*;+Xx.;@+.x*@#;</text>
-      <text class="ink" style="--delay:765ms" x="334" y="218.10" textLength="458" lengthAdjust="spacingAndGlyphs">:x;;+Xx..X:%%%::x.%:+%;%::*.;#:%%;##;x.##*%.#@;;x@@x;*XX**.:X.*.+##%x@@:%%XXX%%X##;%@#+x;XX:..#X:*.##:;;+##.*X</text>
-      <text class="ink" style="--delay:798ms" x="334" y="225.20" textLength="458" lengthAdjust="spacingAndGlyphs">x:@:x%+#@.*#@@;x:X@..++#xx:X:*.X::*;@X+;x::@x%+::*x@:#%%#X#.%++@%;;:X.;%@@;*;++.%x#@;*x:#%x%:#x;x#@.x;:@x;%@@;</text>
-      <text class="ink" style="--delay:831ms" x="334" y="232.30" textLength="458" lengthAdjust="spacingAndGlyphs">+*x%@#x*.@X*.;@X%**::**.:@x%.:@*;.:@***##;%x#+%;%X@x%;X+;%.+X*;xX##.*@#:x*XXX;*#@@%;@:X.%#:+%x@:+;%#+@*;#@@.%+</text>
-      <text class="ink" style="--delay:864ms" x="334" y="239.40" textLength="458" lengthAdjust="spacingAndGlyphs">x:++**X@:x*:@#x%@@@%%+##;.+@:xx#XXx.#X@x*:+X.;:++%.X@@%;@@X%.+#:*x*#:;%.#:x.x@#...@+.*.#Xxx*X@%*;@@.x.::x*%#Xx</text>
-      <text class="ink" style="--delay:897ms" x="334" y="246.50" textLength="458" lengthAdjust="spacingAndGlyphs">+x*.#+*.;X#;.x@:%xx#@*.*##*x;:#*xx++x*.:@;%%XX..*:X***+:.%x+:x%*XX#.;@+:*;@@:%x#+X.%X#Xx.:+:..@::**@XX*.++#x;+</text>
-      <text class="ink" style="--delay:930ms" x="334" y="253.60" textLength="458" lengthAdjust="spacingAndGlyphs">x++:;*+:#%;#@@*.#@:x;+:+;.@X@*%++:.%XX+;x@+#**:##;%##:.%:+#.*#++.%x#X;;.X+.x.XX*.*+#...#+;x*##.%x+@%%*XX.*%X#.</text>
-      <text class="ink" style="--delay:963ms" x="334" y="260.70" textLength="458" lengthAdjust="spacingAndGlyphs">.X#+xxX@+x%@@X;x#+X**@:X;.XX+.%@::;x++Xx%@#+;*:@:x*:@+.%X##*;#++...:@;..@:;.%+:*xx#@*;;:+.%*##%;%:+*x;+X..;::;</text>
-      <text class="ink" style="--delay:996ms" x="334" y="267.80" textLength="458" lengthAdjust="spacingAndGlyphs">:.;;X@*%.@X.;%X:%.*+#;;;X:.*%#X%x.+#*xx#X%%x+:*%*:#%.%XX*.x+Xx.*:#:.%XX:x%@X#.;X++.;+#+*.@#@x%::+.x#+#;.X::.*X</text>
-      <text class="ink" style="--delay:1029ms" x="334" y="274.90" textLength="458" lengthAdjust="spacingAndGlyphs">*++:%xX##x.XX+x*+#+xxX@#.%@@+;.:@X;*+@:;.#@X..:##;*:@+.x+@X*%XXX;x*#Xx;.::*%x@+x%*+:%x;#:;*%#X%;*#+x;x@+*x*@#;</text>
-      <text class="ink" style="--delay:1062ms" x="334" y="282.00" textLength="458" lengthAdjust="spacingAndGlyphs">X.;.@:xx%#+%;.@@***+#.%;X:;*.#+%%.#@.;x+@**;+@x*%:+*;;:+.**#@...:#:x;@++.%+@X.;+#+x.@@X%;#:+;;@#+;;+#+%%##X%*X</text>
-      <text class="ink" style="--delay:1095ms" x="334" y="289.10" textLength="458" lengthAdjust="spacingAndGlyphs">.:::x;+##;.+@+%.:#+.x:#+;.::@xx+:X%*XX:%%X##..#@XxxX+:**#+#.%X:X***+@xx;#:%*xXX.x%X@x.*:+***@:*;*:@%.%++.*x+X;</text>
-      <text class="ink" style="--delay:1128ms" x="334" y="296.20" textLength="458" lengthAdjust="spacingAndGlyphs">:x%xX@xx%#+;;*:X%%*X:;**+X*x*:@xx.++%;x::..%+#*x.#X*%x#X..%+:%.;+@@x*:@:.;+XX.*+@:%;@::;%:@+%.+++.*:++x*@@+*.X</text>
-      <text class="ink" style="--delay:1161ms" x="334" y="303.30" textLength="458" lengthAdjust="spacingAndGlyphs">%+:#%;+X:xx:@Xx.::+*.@#X;.+#X.;::#x.@#@%;+X+;%+XX%;+#@*.@@:.;@++x%;+#%..++%..XX.*%@#*;x##*;;#+%..+:;*.:Xx%.@@.</text>
-      <text class="ink" style="--delay:1194ms" x="334" y="310.40" textLength="458" lengthAdjust="spacingAndGlyphs">#.%*++%%%XX;x%+#.%%@#**.@+.%x#+x*;X:%%*#@%*.#@x;.X#*%*@:;.%X+;.;::+;x:++x%#X#;%@XX;x##@%x#@@.%X:+%*+@#*;++#*;:</text>
-      <text class="ink" style="--delay:1227ms" x="334" y="317.50" textLength="458" lengthAdjust="spacingAndGlyphs">*@+@%*:@X.%XX+.%+@#*x##@*%X#@;;::+x*@X:*x+++.%#:X*;:X+%;:#Xx.X:@%*.@X*;*::%;%#+.*%#@*xx#@x*;+@.x*##x*x@@x%*X@*</text>
-      <text class="ink" style="--delay:1260ms" x="334" y="324.60" textLength="458" lengthAdjust="spacingAndGlyphs">#;x*XX*%x@@%%.#:%x.X:x**:X;%.@:**x@:*x;+#*%;::.x.#+%*x+Xx%.XXx.x@X@*.+X@**@+X.x:X+%.:@+xx#@@x%#+#*%@@X;x#+:xx:</text>
-      <text class="ink" style="--delay:1293ms" x="334" y="331.70" textLength="458" lengthAdjust="spacingAndGlyphs">@;x.@X*;*:@%;*X:;;.:@xxx+:;.x@@%.*:#%;%@Xx%;#:x*%X@.%;X#*%.:X..xX:X*.@:+;;:X+.x#@X..XX+x%#++;.#@+%*#:#*x+:+;*#</text>
-      <text class="ink" style="--delay:1326ms" x="334" y="338.80" textLength="458" lengthAdjust="spacingAndGlyphs">;:+@%;+@#*x:#@%%X@:*.+X+%.@@:.x+:#;%:X:*;+#Xxx@@:%*:::*xX@@*%@X@%*;X:..;@@.*x+#*.xXX.x.#@x%*#Xx;*:X;*x@#*..@#x</text>
-      <text class="ink" style="--delay:1359ms" x="334" y="345.90" textLength="458" lengthAdjust="spacingAndGlyphs">X%x*+@x%;+:x;x@+%%.#X;**@:%.%XX..*+X;;%#:x*;:#.;.XX.**#:%xxX:.%%@##*x@##;.#:@%xX+#%*::X;*:+:;x:+X%x+#X%.X@+;x+</text>
-      <text class="ink" style="--delay:1392ms" x="334" y="353.00" textLength="458" lengthAdjust="spacingAndGlyphs">%@@#.xX@#..@X@;.:@X;;+:@x.@##.%:#X;%@X+%*@:+x.###x*++X%.+@+*%@@@.;x:X;.*:+x%*:@**.:Xx*%@:;xx::x.;X+;*.:@;x.#@x</text>
-      <text class="ink" style="--delay:1425ms" x="334" y="360.10" textLength="458" lengthAdjust="spacingAndGlyphs">:**%+X%*x@+*x*++;x*:X.x;X#x*x#:%..+X...#:x;.@:x%x:@xx%+#%;;+@;;xX:+xx+#@;*:#:%;#++*x:@+;%@:+x;###..@::xxX+@*;:</text>
-      <text class="ink" style="--delay:1458ms" x="334" y="367.20" textLength="458" lengthAdjust="spacingAndGlyphs">.XX#;%#@Xx;@+X*.+#X.*@X+**#+X*xX+#%.+X#;;#@:x%#:+%%++@;;@XXx%@+:x%.@#*%;@#..;XX;.;X#..%@:%%%::%;%X:*;%+@;**XX.</text>
-      <text class="ink" style="--delay:1491ms" x="334" y="374.30" textLength="458" lengthAdjust="spacingAndGlyphs">#;*xXX;%*#@.*%X@%x;X#x%x#@;;*+:*;*+:x.*:+**%##**xX#;x*+Xx%;@X%;.#+#*%#X#x*:@@*x@::;*+::.;X+#;%@#@;.X++.*+@#%*:</text>
-      <text class="ink" style="--delay:1524ms" x="334" y="381.40" textLength="458" lengthAdjust="spacingAndGlyphs">*#@#..#:#.xX@@%x:X+x%++#%%+@:%%###;;:@:;x:#+%*X#@*.:+X*.+:#%%+##*x;+X...++x..+@%.*X+*;xX#%.%#@*;;@:.;*#@xx%#X%</text>
-      <text class="ink" style="--delay:1557ms" x="334" y="388.50" textLength="458" lengthAdjust="spacingAndGlyphs">+%x;@+x.xXX;%x@:x*;@X%;x@@.*;+:**.+@x;*X#**;X#*;%@:x..XX*;%#:;%*+XX%x::+x.#++%;@:+..#X+*%X@#%;:@@;;#X:%.+++.;#</text>
-      <text class="ink" style="--delay:1590ms" x="334" y="395.60" textLength="458" lengthAdjust="spacingAndGlyphs">*+XX;*#::*.X:X.%#X:x*@#@*x##@%.@+:**X:+.*:XX*.X+#.xXX+;;##:%.@::..x:#*%x+@%;;@+**;@+.;x++.*;+X**x#@.%*X:%%;@:.</text>
-      <text class="ink" style="--delay:1623ms" x="334" y="402.70" textLength="458" lengthAdjust="spacingAndGlyphs">%+++%*:##%;X::%x:##x;#@+*;#X#*;XX:x.+##*;X#X%*:+@x;@+#;.#@:x*:@+*;*+X;.;#@.x%@:*x.#+x;;@:xx%@#x.*#X%.x@+%xx#@x</text>
-      <text class="ink" style="--delay:1656ms" x="334" y="409.80" textLength="458" lengthAdjust="spacingAndGlyphs">X*xxX:**%#@;.%@@;x;@#*%x@+%**:@.%;#X**x++;..+:;x.X@.;%@#%;x@@*;*+X@;.@:X*;XX@%.@::;x@++.%#X@%x@@X*.#::%%@:+;;#</text>
-      <text class="ink" style="--delay:1689ms" x="334" y="416.90" textLength="458" lengthAdjust="spacingAndGlyphs">x:@#;%:@@x.:#+*;X#:x*XX#x*@:@.xXX#x.#@@%.+:+;;@X:x%@@:;;+#X*%X++..;X+*x%:X.%.X#xxxX+%.x+@*%%#@*x%@X*%*@+%.;:#x</text>
-      <text class="ink" style="--delay:1722ms" x="334" y="424.00" textLength="458" lengthAdjust="spacingAndGlyphs">#%;;@:;*.#@%;.XX*%;@+**x:#.;.+:;x;:#;;x@@*;*++x;%:+;;%#@;x*@Xx;xX#:;.@#@%%X::.xX#X.%+::x.@:X;x@:#x*+@:**@X+.;@</text>
-      <text class="ink" style="--delay:1755ms" x="334" y="431.10" textLength="458" lengthAdjust="spacingAndGlyphs">%X#:;*:@+*.:X:%;+X+*x@+:;;:+X*%@##%*@X+.;#+@%*X@#;;+@:%*@@+x%+:@;;x+:xxxXXx.;:+%xx:X.x%#@.x*#:**.#@;*.@:%%*@#*</text>
-      <text class="ink" style="--delay:1788ms" x="334" y="438.20" textLength="458" lengthAdjust="spacingAndGlyphs">@..*@:*;%+:xx;:#%x.XX***+@;**X+%*x##%.*+:;x.+@.*;@#*x.++.;*@@..x++@*;+:+x.@@@%x@@@x*@@Xxx:#+.;#+@%%@X:%x@::x;+</text>
-      <text class="ink" style="--delay:1821ms" x="334" y="445.30" textLength="458" lengthAdjust="spacingAndGlyphs">;#@+;x@X+%x@+:.*@+X.x:X:;.@XX;%:+@.%X+@;*+##;;#X:xx@:+*%:@X;x+:Xx;.#:..;#:**.:@;%%@@%x%#:x.*XX;.;@@;;x:+.;%+:x</text>
-      <text class="ink" style="--delay:1854ms" x="334" y="452.40" textLength="458" lengthAdjust="spacingAndGlyphs">X.%*XX.%%X@x%*#X*.*:#%x*@:;;.:#**%X+*;x++;.*#:.%*+@.*.@+;%;++*xxX+@%%@+Xx.#:@;%X@Xxx@::;;++:.;+##*.+#+%.#@#%%+</text>
-      <text class="ink" style="--delay:1887ms" x="334" y="459.50" textLength="458" lengthAdjust="spacingAndGlyphs">;#+#.x+X:*x#@:%x+@X*.#X+.;#X:xx:++*x@:Xx*#XX;*::+x*X#:%*@@X.;XX:x*x#:%*%##%x%:#*x;@@x;*@+**x+#*%.#+*;*++x;%#+;</text>
-      <text class="ink" style="--delay:1920ms" x="334" y="466.60" textLength="458" lengthAdjust="spacingAndGlyphs">X.x%#:**xX@..;:@...##.%x##x;x:+x;;X+.*%X:%;;##.*xXX*%xXX.;%X+.xx#X+x%:+:*.+#+.x+@#*x#@@*x#:@x;#:Xx.:#:*%X:@%*@</text>
-      <text class="ink" style="--delay:1953ms" x="334" y="473.70" textLength="458" lengthAdjust="spacingAndGlyphs">x@X:%x#++.x+XX;.X#X**+XX.%XX:%%@::x;@@@..X::*;++#;*+++x;::@.;##@%%;@X..%#+.;*#+.*%@+%x*+:;%xX@%;x#X*xx@:**.++;</text>
-      <text class="ink" style="--delay:1986ms" x="334" y="480.80" textLength="458" lengthAdjust="spacingAndGlyphs">xX:@x%XX@*%:@#*;XX#*x++X**#X@%.::@;*+@@x;:@#.;:@Xx%:+#**+XX.*:X+*x*::xx*:+%%%X#;%*+Xx%*#+.%%#X%%*X:.x%#X%;.@+x</text>
-      <text class="ink" style="--delay:2019ms" x="334" y="487.90" textLength="458" lengthAdjust="spacingAndGlyphs">X**.+:xx*@@*.x#X.%*:@x*;X@x%;X:;%xX:*%*+X;%x@+;%.##x;*#:.x*#:%*.::@xxXX#%;#@+**#::*%@@X;;+:@xx@:@*;X@:x.X+X%*#</text>
-      <text class="ink" style="--delay:2052ms" x="334" y="495.00" textLength="458" lengthAdjust="spacingAndGlyphs">x+X@%%@XXx.#@@**:+X%;X#+;x+##;%+@X.;+X+.*X@#%;@X#x*XX#*x@@:.%+@X.;x#+*;;#X**x#+x;;@#%;x##*..X#.;%#X%%;X#;x%+@%</text>
-      <text class="ink" style="--delay:2085ms" x="334" y="502.10" textLength="458" lengthAdjust="spacingAndGlyphs">+*%*++x*x::%.;@@%%.+@;.x##.x%##x;%#@.%%X@x.%X@x;x@+%x;#X;%*XX..%@#X.;+#@x;++X%x##X.*#:#.x#+Xxx@@#*;:+#*%@##%*+</text>
+      <text x="334" y="69.00" textLength="458" lengthAdjust="spacingAndGlyphs"><tspan class="ink" style="--delay:86ms">;:+@*;+:@x*+@+*;#+@..X</tspan><tspan class="ink" style="--delay:125ms">@Xx;#+X;.@XX.*X#:;x:+#</tspan><tspan class="ink" style="--delay:164ms">;*@X+.x#+:x;++X.x:#:x.</tspan><tspan class="ink" style="--delay:203ms">.#:%x*++.%%+:x;%+@..x#</tspan><tspan class="ink" style="--delay:242ms">@**x@@x;%++.*.#+;.%:+*</tspan></text>
+      <text x="334" y="76.10" textLength="458" lengthAdjust="spacingAndGlyphs"><tspan class="ink" style="--delay:116ms">:*;;X:%.xX+*.x::.**::%</tspan><tspan class="ink" style="--delay:155ms">;;:@%%.##*%.+:%.*+#;;x</tspan><tspan class="ink" style="--delay:194ms">:@;.*@+*.%::%;.++.;x@X</tspan><tspan class="ink" style="--delay:233ms">@%*XX:*x+X+**+X#*;+@+;</tspan><tspan class="ink" style="--delay:272ms">%+X@.*X:#x.+@#xx#@+;.X</tspan></text>
+      <text x="334" y="83.20" textLength="458" lengthAdjust="spacingAndGlyphs"><tspan class="ink" style="--delay:146ms">.+:#%%#@+*%#+@..+@:%.@</tspan><tspan class="ink" style="--delay:185ms">:Xxx+X:*%X++;x:@#.*@X:</tspan><tspan class="ink" style="--delay:224ms">..++X*.:@Xxx#:+%;#X@%;</tspan><tspan class="ink" style="--delay:263ms">x@+;x.#X;*%@:%%;X:*x;#</tspan><tspan class="ink" style="--delay:302ms">+.%*++;%%@@..;#X.%x#X%</tspan></text>
+      <text x="334" y="90.30" textLength="458" lengthAdjust="spacingAndGlyphs"><tspan class="ink" style="--delay:176ms">Xx;x@+;;.+:x;%X:x*;X#*</tspan><tspan class="ink" style="--delay:215ms">**+Xx%x#+*..#+**.:@*%*</tspan><tspan class="ink" style="--delay:254ms">++.;;+Xx;%X#;*.@X*%.#+</tspan><tspan class="ink" style="--delay:293ms">@x*##:.*X@@x.:#:.xXXX;</tspan><tspan class="ink" style="--delay:332ms">x#X+*;#@#x;#:X;%X#@*.#</tspan></text>
+      <text x="334" y="97.40" textLength="458" lengthAdjust="spacingAndGlyphs"><tspan class="ink" style="--delay:206ms">;#::%;::@%.::+;.XX+;%+</tspan><tspan class="ink" style="--delay:245ms">+X%%##@x*XX@%x#+#x.@@X</tspan><tspan class="ink" style="--delay:284ms">;;X##**:+:.;#:@x.++:*x</tspan><tspan class="ink" style="--delay:323ms">*X+.;*+@*;*:+.;%@#;x;+</tspan><tspan class="ink" style="--delay:362ms">@;**::;x.#:;*;++;**+@;</tspan></text>
+      <text x="334" y="104.50" textLength="458" lengthAdjust="spacingAndGlyphs"><tspan class="ink" style="--delay:236ms">@xx;++%.x#X%x.#:;..XX%</tspan><tspan class="ink" style="--delay:275ms">x;#:%**@+;..#:;%%#:..;</tspan><tspan class="ink" style="--delay:314ms">#:.%*@@%x.X@%x;#:.;.@+</tspan><tspan class="ink" style="--delay:353ms">:x.@+:%.+#X*;#XXx;@+@.</tspan><tspan class="ink" style="--delay:392ms">x:X:;x@##%%@#X%%X##;xX</tspan></text>
+      <text x="334" y="111.60" textLength="458" lengthAdjust="spacingAndGlyphs"><tspan class="ink" style="--delay:266ms">#%x.@#%xxX+%x;X+xx*:#x</tspan><tspan class="ink" style="--delay:305ms">;*@+.;%+@*x*@@%;x+#...</tspan><tspan class="ink" style="--delay:344ms">++%..XX%;%##;.%@#*..X:</tspan><tspan class="ink" style="--delay:383ms">:*;XX@;*X#X;%+X#%%#@X*</tspan><tspan class="ink" style="--delay:422ms">;:##%*#X@*;:X+.x+X@;%+</tspan></text>
+      <text x="334" y="118.70" textLength="458" lengthAdjust="spacingAndGlyphs"><tspan class="ink" style="--delay:296ms">xX++;%#@:.;:+@*%:X:;*@</tspan><tspan class="ink" style="--delay:335ms">@X;x:@@x;@@:;.@++;;:+@</tspan><tspan class="ink" style="--delay:374ms">;.#+:x;:@+**@X+*.:##;x</tspan><tspan class="ink" style="--delay:413ms">*X:.%;@X%x.++.*x:+.%*#</tspan><tspan class="ink" style="--delay:452ms">@.;;@+x.*:X.xx##;x.+@%</tspan></text>
+      <text x="334" y="125.80" textLength="458" lengthAdjust="spacingAndGlyphs"><tspan class="ink" style="--delay:326ms">:*xx#@.;*X+.%*X+...+@;</tspan><tspan class="ink" style="--delay:365ms">%*@:;.;:X*%;:+x;x+X%%*</tspan><tspan class="ink" style="--delay:404ms">#X%x;#:*%.X@%x.@X.x.X+</tspan><tspan class="ink" style="--delay:443ms">+.*:@X.x+#X.x+@+;;:@@;</tspan><tspan class="ink" style="--delay:482ms">*::#.%XX:;%+:X;%X@#*%:</tspan></text>
+      <text x="334" y="132.90" textLength="458" lengthAdjust="spacingAndGlyphs"><tspan class="ink" style="--delay:356ms">;@:#*.@@#;;X#Xx%@X+%xX</tspan><tspan class="ink" style="--delay:395ms">+:xx#X@x.#++;x:#+x*::@</tspan><tspan class="ink" style="--delay:434ms">.x@++%%+@+*%#@@xx+++.%</tspan><tspan class="ink" style="--delay:473ms">*+#;.x:#%%%XX*..X@..*X</tspan><tspan class="ink" style="--delay:512ms">+x.x::*.%:#;xx:X;.%##;</tspan></text>
+      <text x="334" y="140.00" textLength="458" lengthAdjust="spacingAndGlyphs"><tspan class="ink" style="--delay:386ms">+%;%#Xxx*:@%%*+@.x.@@x</tspan><tspan class="ink" style="--delay:425ms">x.#+*x*#+;%*XX%.;:#x*.</tspan><tspan class="ink" style="--delay:464ms">:Xx;;@+*%.##%%xX:%%.+#</tspan><tspan class="ink" style="--delay:503ms">@x;##:x.:#+..X:@.;#:#;</tspan><tspan class="ink" style="--delay:542ms">x:+:;.##X%;:XX;.X++.;#</tspan></text>
+      <text x="334" y="147.10" textLength="458" lengthAdjust="spacingAndGlyphs"><tspan class="ink" style="--delay:416ms">%#:+%x:+:.x:#:x;X+#x%+</tspan><tspan class="ink" style="--delay:455ms">@#%xX:#%.XX@x*X@X;.XX:</tspan><tspan class="ink" style="--delay:494ms">x%@:Xx*X:@%*+:X;*:+X;.</tspan><tspan class="ink" style="--delay:533ms">.::*.x@X%.;+:*;.:#x*;X</tspan><tspan class="ink" style="--delay:572ms">+x*.##.**+:%%.::%;xX+;</tspan></text>
+      <text x="334" y="154.20" textLength="458" lengthAdjust="spacingAndGlyphs"><tspan class="ink" style="--delay:446ms">:x*.@#;*.@+.x*X:.%.X@;</tspan><tspan class="ink" style="--delay:485ms">x.+@..*::*%;X#;;*@+*..</tspan><tspan class="ink" style="--delay:524ms">++x..+@%%;+:.%%X:.*;X#</tspan><tspan class="ink" style="--delay:563ms">@%%X@X.*@+@*.#XX%*@#X;</tspan><tspan class="ink" style="--delay:602ms">%::@*.##+x%+#+%;X@+*;#</tspan></text>
+      <text x="334" y="161.30" textLength="458" lengthAdjust="spacingAndGlyphs"><tspan class="ink" style="--delay:476ms">.#XXxx@XXx;:X@;;+@Xx%#</tspan><tspan class="ink" style="--delay:515ms">#@;*+##*x++@*.+##;x@#:</tspan><tspan class="ink" style="--delay:554ms">%x+X+;*X#:x;:XX*.@@:.%</tspan><tspan class="ink" style="--delay:593ms">.@@.;*:#.%*@X;%.+:.xxX</tspan><tspan class="ink" style="--delay:632ms">:.x;X@..*@:.x*+:;;*:@*</tspan></text>
+      <text x="334" y="168.40" textLength="458" lengthAdjust="spacingAndGlyphs"><tspan class="ink" style="--delay:506ms">Xx.;:@;..##**;:#**x:#%</tspan><tspan class="ink" style="--delay:545ms">.x:+%%x+X;*%@+%.;+:.*%</tspan><tspan class="ink" style="--delay:584ms">:+x;xXX;.%++*%;@#x%.+:</tspan><tspan class="ink" style="--delay:623ms">@;*@X+%%:#+;%#:+x;+#@*</tspan><tspan class="ink" style="--delay:662ms">*:#X;*@#@*.:++*.@@+*;X</tspan></text>
+      <text x="334" y="175.50" textLength="458" lengthAdjust="spacingAndGlyphs"><tspan class="ink" style="--delay:536ms">*@@@%;X:#x;+#@*;::X;*#</tspan><tspan class="ink" style="--delay:575ms">#@*;@@:;x@X#.;+@:%.X:@</tspan><tspan class="ink" style="--delay:614ms">%*XX#.x#++*x@@@*.#+Xx*</tspan><tspan class="ink" style="--delay:653ms">.::x..X:.%*:#.x%X#;.*+</tspan><tspan class="ink" style="--delay:692ms">X%x%+@.x%:@;.;@#**%##;</tspan></text>
+      <text x="334" y="182.60" textLength="458" lengthAdjust="spacingAndGlyphs"><tspan class="ink" style="--delay:566ms">;@X#**#:#%x::#xx#+@;x#</tspan><tspan class="ink" style="--delay:605ms">@+xx#X#*;##X;.#:#xx:+@</tspan><tspan class="ink" style="--delay:644ms">**+XXx%::X*.:@+;.:X@x%</tspan><tspan class="ink" style="--delay:683ms">xXX;%;XXx%.@:%**#+*..X</tspan><tspan class="ink" style="--delay:722ms">#%;*+:%;*+:%;.++%*;@X;</tspan></text>
+      <text x="334" y="189.70" textLength="458" lengthAdjust="spacingAndGlyphs"><tspan class="ink" style="--delay:596ms">#*x.#:xx;:Xxxx#@%.xX+x</tspan><tspan class="ink" style="--delay:635ms">;x#+%*x@:x%;XX.x;:+xx%</tspan><tspan class="ink" style="--delay:674ms">::.*x#@;*x:+..;X@;x%+#</tspan><tspan class="ink" style="--delay:713ms">@;;+X@.;++X*%X#:*.+:#%</tspan><tspan class="ink" style="--delay:752ms">.##:*.#@+x*#+X.*#:X;;#</tspan></text>
+      <text x="334" y="196.80" textLength="458" lengthAdjust="spacingAndGlyphs"><tspan class="ink" style="--delay:626ms">%:::%;::X*x###.x+@X.*+</tspan><tspan class="ink" style="--delay:665ms">@:x;::+%%#:#..#X:*;@+@</tspan><tspan class="ink" style="--delay:704ms">.;+##x;#@+.;#++*;XX+xx</tspan><tspan class="ink" style="--delay:743ms">.++*;*++%;*XX;%;+Xx.*:</tspan><tspan class="ink" style="--delay:782ms">X..;+@;*;:Xx;*X#xx;+#x</tspan></text>
+      <text x="334" y="203.90" textLength="458" lengthAdjust="spacingAndGlyphs"><tspan class="ink" style="--delay:656ms">+;%;:+;x%#:%*%XX%*%:+;</tspan><tspan class="ink" style="--delay:695ms">.*+#*x%:+%%x@:;x;XX.;*</tspan><tspan class="ink" style="--delay:734ms">::x%;XX*%.++x.xX:%.%@#</tspan><tspan class="ink" style="--delay:773ms">@%;+:#;xX+#;*:X+**X++.</tspan><tspan class="ink" style="--delay:812ms">%XX:.;X:@%%::#xx+#@.;:</tspan></text>
+      <text x="334" y="211.00" textLength="458" lengthAdjust="spacingAndGlyphs"><tspan class="ink" style="--delay:686ms">;@@:xx@#+*%@X:.;+:+%%:</tspan><tspan class="ink" style="--delay:725ms">X+..#X:x*:##;*X::.x#+@</tspan><tspan class="ink" style="--delay:764ms">xxX++*x::+%.X::*%+++*%</tspan><tspan class="ink" style="--delay:803ms">.#:.**X@..x+:x;.+:**.:</tspan><tspan class="ink" style="--delay:842ms">+xx;@#%*;+Xx.;@+.x*@#;</tspan></text>
+      <text x="334" y="218.10" textLength="458" lengthAdjust="spacingAndGlyphs"><tspan class="ink" style="--delay:716ms">:x;;+Xx..X:%%%::x.%:+%</tspan><tspan class="ink" style="--delay:755ms">;%::*.;#:%%;##;x.##*%.</tspan><tspan class="ink" style="--delay:794ms">#@;;x@@x;*XX**.:X.*.+#</tspan><tspan class="ink" style="--delay:833ms">#%x@@:%%XXX%%X##;%@#+x</tspan><tspan class="ink" style="--delay:872ms">;XX:..#X:*.##:;;+##.*X</tspan></text>
+      <text x="334" y="225.20" textLength="458" lengthAdjust="spacingAndGlyphs"><tspan class="ink" style="--delay:746ms">x:@:x%+#@.*#@@;x:X@..+</tspan><tspan class="ink" style="--delay:785ms">+#xx:X:*.X::*;@X+;x::@</tspan><tspan class="ink" style="--delay:824ms">x%+::*x@:#%%#X#.%++@%;</tspan><tspan class="ink" style="--delay:863ms">;:X.;%@@;*;++.%x#@;*x:</tspan><tspan class="ink" style="--delay:902ms">#%x%:#x;x#@.x;:@x;%@@;</tspan></text>
+      <text x="334" y="232.30" textLength="458" lengthAdjust="spacingAndGlyphs"><tspan class="ink" style="--delay:776ms">+*x%@#x*.@X*.;@X%**::*</tspan><tspan class="ink" style="--delay:815ms">*.:@x%.:@*;.:@***##;%x</tspan><tspan class="ink" style="--delay:854ms">#+%;%X@x%;X+;%.+X*;xX#</tspan><tspan class="ink" style="--delay:893ms">#.*@#:x*XXX;*#@@%;@:X.</tspan><tspan class="ink" style="--delay:932ms">%#:+%x@:+;%#+@*;#@@.%+</tspan></text>
+      <text x="334" y="239.40" textLength="458" lengthAdjust="spacingAndGlyphs"><tspan class="ink" style="--delay:806ms">x:++**X@:x*:@#x%@@@%%+</tspan><tspan class="ink" style="--delay:845ms">##;.+@:xx#XXx.#X@x*:+X</tspan><tspan class="ink" style="--delay:884ms">.;:++%.X@@%;@@X%.+#:*x</tspan><tspan class="ink" style="--delay:923ms">*#:;%.#:x.x@#...@+.*.#</tspan><tspan class="ink" style="--delay:962ms">Xxx*X@%*;@@.x.::x*%#Xx</tspan></text>
+      <text x="334" y="246.50" textLength="458" lengthAdjust="spacingAndGlyphs"><tspan class="ink" style="--delay:836ms">+x*.#+*.;X#;.x@:%xx#@*</tspan><tspan class="ink" style="--delay:875ms">.*##*x;:#*xx++x*.:@;%%</tspan><tspan class="ink" style="--delay:914ms">XX..*:X***+:.%x+:x%*XX</tspan><tspan class="ink" style="--delay:953ms">#.;@+:*;@@:%x#+X.%X#Xx</tspan><tspan class="ink" style="--delay:992ms">.:+:..@::**@XX*.++#x;+</tspan></text>
+      <text x="334" y="253.60" textLength="458" lengthAdjust="spacingAndGlyphs"><tspan class="ink" style="--delay:866ms">x++:;*+:#%;#@@*.#@:x;+</tspan><tspan class="ink" style="--delay:905ms">:+;.@X@*%++:.%XX+;x@+#</tspan><tspan class="ink" style="--delay:944ms">**:##;%##:.%:+#.*#++.%</tspan><tspan class="ink" style="--delay:983ms">x#X;;.X+.x.XX*.*+#...#</tspan><tspan class="ink" style="--delay:1022ms">+;x*##.%x+@%%*XX.*%X#.</tspan></text>
+      <text x="334" y="260.70" textLength="458" lengthAdjust="spacingAndGlyphs"><tspan class="ink" style="--delay:896ms">.X#+xxX@+x%@@X;x#+X**@</tspan><tspan class="ink" style="--delay:935ms">:X;.XX+.%@::;x++Xx%@#+</tspan><tspan class="ink" style="--delay:974ms">;*:@:x*:@+.%X##*;#++..</tspan><tspan class="ink" style="--delay:1013ms">.:@;..@:;.%+:*xx#@*;;:</tspan><tspan class="ink" style="--delay:1052ms">+.%*##%;%:+*x;+X..;::;</tspan></text>
+      <text x="334" y="267.80" textLength="458" lengthAdjust="spacingAndGlyphs"><tspan class="ink" style="--delay:926ms">:.;;X@*%.@X.;%X:%.*+#;</tspan><tspan class="ink" style="--delay:965ms">;;X:.*%#X%x.+#*xx#X%%x</tspan><tspan class="ink" style="--delay:1004ms">+:*%*:#%.%XX*.x+Xx.*:#</tspan><tspan class="ink" style="--delay:1043ms">:.%XX:x%@X#.;X++.;+#+*</tspan><tspan class="ink" style="--delay:1082ms">.@#@x%::+.x#+#;.X::.*X</tspan></text>
+      <text x="334" y="274.90" textLength="458" lengthAdjust="spacingAndGlyphs"><tspan class="ink" style="--delay:956ms">*++:%xX##x.XX+x*+#+xxX</tspan><tspan class="ink" style="--delay:995ms">@#.%@@+;.:@X;*+@:;.#@X</tspan><tspan class="ink" style="--delay:1034ms">..:##;*:@+.x+@X*%XXX;x</tspan><tspan class="ink" style="--delay:1073ms">*#Xx;.::*%x@+x%*+:%x;#</tspan><tspan class="ink" style="--delay:1112ms">:;*%#X%;*#+x;x@+*x*@#;</tspan></text>
+      <text x="334" y="282.00" textLength="458" lengthAdjust="spacingAndGlyphs"><tspan class="ink" style="--delay:986ms">X.;.@:xx%#+%;.@@***+#.</tspan><tspan class="ink" style="--delay:1025ms">%;X:;*.#+%%.#@.;x+@**;</tspan><tspan class="ink" style="--delay:1064ms">+@x*%:+*;;:+.**#@...:#</tspan><tspan class="ink" style="--delay:1103ms">:x;@++.%+@X.;+#+x.@@X%</tspan><tspan class="ink" style="--delay:1142ms">;#:+;;@#+;;+#+%%##X%*X</tspan></text>
+      <text x="334" y="289.10" textLength="458" lengthAdjust="spacingAndGlyphs"><tspan class="ink" style="--delay:1016ms">.:::x;+##;.+@+%.:#+.x:</tspan><tspan class="ink" style="--delay:1055ms">#+;.::@xx+:X%*XX:%%X##</tspan><tspan class="ink" style="--delay:1094ms">..#@XxxX+:**#+#.%X:X**</tspan><tspan class="ink" style="--delay:1133ms">*+@xx;#:%*xXX.x%X@x.*:</tspan><tspan class="ink" style="--delay:1172ms">+***@:*;*:@%.%++.*x+X;</tspan></text>
+      <text x="334" y="296.20" textLength="458" lengthAdjust="spacingAndGlyphs"><tspan class="ink" style="--delay:1046ms">:x%xX@xx%#+;;*:X%%*X:;</tspan><tspan class="ink" style="--delay:1085ms">**+X*x*:@xx.++%;x::..%</tspan><tspan class="ink" style="--delay:1124ms">+#*x.#X*%x#X..%+:%.;+@</tspan><tspan class="ink" style="--delay:1163ms">@x*:@:.;+XX.*+@:%;@::;</tspan><tspan class="ink" style="--delay:1202ms">%:@+%.+++.*:++x*@@+*.X</tspan></text>
+      <text x="334" y="303.30" textLength="458" lengthAdjust="spacingAndGlyphs"><tspan class="ink" style="--delay:1076ms">%+:#%;+X:xx:@Xx.::+*.@</tspan><tspan class="ink" style="--delay:1115ms">#X;.+#X.;::#x.@#@%;+X+</tspan><tspan class="ink" style="--delay:1154ms">;%+XX%;+#@*.@@:.;@++x%</tspan><tspan class="ink" style="--delay:1193ms">;+#%..++%..XX.*%@#*;x#</tspan><tspan class="ink" style="--delay:1232ms">#*;;#+%..+:;*.:Xx%.@@.</tspan></text>
+      <text x="334" y="310.40" textLength="458" lengthAdjust="spacingAndGlyphs"><tspan class="ink" style="--delay:1106ms">#.%*++%%%XX;x%+#.%%@#*</tspan><tspan class="ink" style="--delay:1145ms">*.@+.%x#+x*;X:%%*#@%*.</tspan><tspan class="ink" style="--delay:1184ms">#@x;.X#*%*@:;.%X+;.;::</tspan><tspan class="ink" style="--delay:1223ms">+;x:++x%#X#;%@XX;x##@%</tspan><tspan class="ink" style="--delay:1262ms">x#@@.%X:+%*+@#*;++#*;:</tspan></text>
+      <text x="334" y="317.50" textLength="458" lengthAdjust="spacingAndGlyphs"><tspan class="ink" style="--delay:1136ms">*@+@%*:@X.%XX+.%+@#*x#</tspan><tspan class="ink" style="--delay:1175ms">#@*%X#@;;::+x*@X:*x+++</tspan><tspan class="ink" style="--delay:1214ms">.%#:X*;:X+%;:#Xx.X:@%*</tspan><tspan class="ink" style="--delay:1253ms">.@X*;*::%;%#+.*%#@*xx#</tspan><tspan class="ink" style="--delay:1292ms">@x*;+@.x*##x*x@@x%*X@*</tspan></text>
+      <text x="334" y="324.60" textLength="458" lengthAdjust="spacingAndGlyphs"><tspan class="ink" style="--delay:1166ms">#;x*XX*%x@@%%.#:%x.X:x</tspan><tspan class="ink" style="--delay:1205ms">**:X;%.@:**x@:*x;+#*%;</tspan><tspan class="ink" style="--delay:1244ms">::.x.#+%*x+Xx%.XXx.x@X</tspan><tspan class="ink" style="--delay:1283ms">@*.+X@**@+X.x:X+%.:@+x</tspan><tspan class="ink" style="--delay:1322ms">x#@@x%#+#*%@@X;x#+:xx:</tspan></text>
+      <text x="334" y="331.70" textLength="458" lengthAdjust="spacingAndGlyphs"><tspan class="ink" style="--delay:1196ms">@;x.@X*;*:@%;*X:;;.:@x</tspan><tspan class="ink" style="--delay:1235ms">xx+:;.x@@%.*:#%;%@Xx%;</tspan><tspan class="ink" style="--delay:1274ms">#:x*%X@.%;X#*%.:X..xX:</tspan><tspan class="ink" style="--delay:1313ms">X*.@:+;;:X+.x#@X..XX+x</tspan><tspan class="ink" style="--delay:1352ms">%#++;.#@+%*#:#*x+:+;*#</tspan></text>
+      <text x="334" y="338.80" textLength="458" lengthAdjust="spacingAndGlyphs"><tspan class="ink" style="--delay:1226ms">;:+@%;+@#*x:#@%%X@:*.+</tspan><tspan class="ink" style="--delay:1265ms">X+%.@@:.x+:#;%:X:*;+#X</tspan><tspan class="ink" style="--delay:1304ms">xx@@:%*:::*xX@@*%@X@%*</tspan><tspan class="ink" style="--delay:1343ms">;X:..;@@.*x+#*.xXX.x.#</tspan><tspan class="ink" style="--delay:1382ms">@x%*#Xx;*:X;*x@#*..@#x</tspan></text>
+      <text x="334" y="345.90" textLength="458" lengthAdjust="spacingAndGlyphs"><tspan class="ink" style="--delay:1256ms">X%x*+@x%;+:x;x@+%%.#X;</tspan><tspan class="ink" style="--delay:1295ms">**@:%.%XX..*+X;;%#:x*;</tspan><tspan class="ink" style="--delay:1334ms">:#.;.XX.**#:%xxX:.%%@#</tspan><tspan class="ink" style="--delay:1373ms">#*x@##;.#:@%xX+#%*::X;</tspan><tspan class="ink" style="--delay:1412ms">*:+:;x:+X%x+#X%.X@+;x+</tspan></text>
+      <text x="334" y="353.00" textLength="458" lengthAdjust="spacingAndGlyphs"><tspan class="ink" style="--delay:1286ms">%@@#.xX@#..@X@;.:@X;;+</tspan><tspan class="ink" style="--delay:1325ms">:@x.@##.%:#X;%@X+%*@:+</tspan><tspan class="ink" style="--delay:1364ms">x.###x*++X%.+@+*%@@@.;</tspan><tspan class="ink" style="--delay:1403ms">x:X;.*:+x%*:@**.:Xx*%@</tspan><tspan class="ink" style="--delay:1442ms">:;xx::x.;X+;*.:@;x.#@x</tspan></text>
+      <text x="334" y="360.10" textLength="458" lengthAdjust="spacingAndGlyphs"><tspan class="ink" style="--delay:1316ms">:**%+X%*x@+*x*++;x*:X.</tspan><tspan class="ink" style="--delay:1355ms">x;X#x*x#:%..+X...#:x;.</tspan><tspan class="ink" style="--delay:1394ms">@:x%x:@xx%+#%;;+@;;xX:</tspan><tspan class="ink" style="--delay:1433ms">+xx+#@;*:#:%;#++*x:@+;</tspan><tspan class="ink" style="--delay:1472ms">%@:+x;###..@::xxX+@*;:</tspan></text>
+      <text x="334" y="367.20" textLength="458" lengthAdjust="spacingAndGlyphs"><tspan class="ink" style="--delay:1346ms">.XX#;%#@Xx;@+X*.+#X.*@</tspan><tspan class="ink" style="--delay:1385ms">X+**#+X*xX+#%.+X#;;#@:</tspan><tspan class="ink" style="--delay:1424ms">x%#:+%%++@;;@XXx%@+:x%</tspan><tspan class="ink" style="--delay:1463ms">.@#*%;@#..;XX;.;X#..%@</tspan><tspan class="ink" style="--delay:1502ms">:%%%::%;%X:*;%+@;**XX.</tspan></text>
+      <text x="334" y="374.30" textLength="458" lengthAdjust="spacingAndGlyphs"><tspan class="ink" style="--delay:1376ms">#;*xXX;%*#@.*%X@%x;X#x</tspan><tspan class="ink" style="--delay:1415ms">%x#@;;*+:*;*+:x.*:+**%</tspan><tspan class="ink" style="--delay:1454ms">##**xX#;x*+Xx%;@X%;.#+</tspan><tspan class="ink" style="--delay:1493ms">#*%#X#x*:@@*x@::;*+::.</tspan><tspan class="ink" style="--delay:1532ms">;X+#;%@#@;.X++.*+@#%*:</tspan></text>
+      <text x="334" y="381.40" textLength="458" lengthAdjust="spacingAndGlyphs"><tspan class="ink" style="--delay:1406ms">*#@#..#:#.xX@@%x:X+x%+</tspan><tspan class="ink" style="--delay:1445ms">+#%%+@:%%###;;:@:;x:#+</tspan><tspan class="ink" style="--delay:1484ms">%*X#@*.:+X*.+:#%%+##*x</tspan><tspan class="ink" style="--delay:1523ms">;+X...++x..+@%.*X+*;xX</tspan><tspan class="ink" style="--delay:1562ms">#%.%#@*;;@:.;*#@xx%#X%</tspan></text>
+      <text x="334" y="388.50" textLength="458" lengthAdjust="spacingAndGlyphs"><tspan class="ink" style="--delay:1436ms">+%x;@+x.xXX;%x@:x*;@X%</tspan><tspan class="ink" style="--delay:1475ms">;x@@.*;+:**.+@x;*X#**;</tspan><tspan class="ink" style="--delay:1514ms">X#*;%@:x..XX*;%#:;%*+X</tspan><tspan class="ink" style="--delay:1553ms">X%x::+x.#++%;@:+..#X+*</tspan><tspan class="ink" style="--delay:1592ms">%X@#%;:@@;;#X:%.+++.;#</tspan></text>
+      <text x="334" y="395.60" textLength="458" lengthAdjust="spacingAndGlyphs"><tspan class="ink" style="--delay:1466ms">*+XX;*#::*.X:X.%#X:x*@</tspan><tspan class="ink" style="--delay:1505ms">#@*x##@%.@+:**X:+.*:XX</tspan><tspan class="ink" style="--delay:1544ms">*.X+#.xXX+;;##:%.@::..</tspan><tspan class="ink" style="--delay:1583ms">x:#*%x+@%;;@+**;@+.;x+</tspan><tspan class="ink" style="--delay:1622ms">+.*;+X**x#@.%*X:%%;@:.</tspan></text>
+      <text x="334" y="402.70" textLength="458" lengthAdjust="spacingAndGlyphs"><tspan class="ink" style="--delay:1496ms">%+++%*:##%;X::%x:##x;#</tspan><tspan class="ink" style="--delay:1535ms">@+*;#X#*;XX:x.+##*;X#X</tspan><tspan class="ink" style="--delay:1574ms">%*:+@x;@+#;.#@:x*:@+*;</tspan><tspan class="ink" style="--delay:1613ms">*+X;.;#@.x%@:*x.#+x;;@</tspan><tspan class="ink" style="--delay:1652ms">:xx%@#x.*#X%.x@+%xx#@x</tspan></text>
+      <text x="334" y="409.80" textLength="458" lengthAdjust="spacingAndGlyphs"><tspan class="ink" style="--delay:1526ms">X*xxX:**%#@;.%@@;x;@#*</tspan><tspan class="ink" style="--delay:1565ms">%x@+%**:@.%;#X**x++;..</tspan><tspan class="ink" style="--delay:1604ms">+:;x.X@.;%@#%;x@@*;*+X</tspan><tspan class="ink" style="--delay:1643ms">@;.@:X*;XX@%.@::;x@++.</tspan><tspan class="ink" style="--delay:1682ms">%#X@%x@@X*.#::%%@:+;;#</tspan></text>
+      <text x="334" y="416.90" textLength="458" lengthAdjust="spacingAndGlyphs"><tspan class="ink" style="--delay:1556ms">x:@#;%:@@x.:#+*;X#:x*X</tspan><tspan class="ink" style="--delay:1595ms">X#x*@:@.xXX#x.#@@%.+:+</tspan><tspan class="ink" style="--delay:1634ms">;;@X:x%@@:;;+#X*%X++..</tspan><tspan class="ink" style="--delay:1673ms">;X+*x%:X.%.X#xxxX+%.x+</tspan><tspan class="ink" style="--delay:1712ms">@*%%#@*x%@X*%*@+%.;:#x</tspan></text>
+      <text x="334" y="424.00" textLength="458" lengthAdjust="spacingAndGlyphs"><tspan class="ink" style="--delay:1586ms">#%;;@:;*.#@%;.XX*%;@+*</tspan><tspan class="ink" style="--delay:1625ms">*x:#.;.+:;x;:#;;x@@*;*</tspan><tspan class="ink" style="--delay:1664ms">++x;%:+;;%#@;x*@Xx;xX#</tspan><tspan class="ink" style="--delay:1703ms">:;.@#@%%X::.xX#X.%+::x</tspan><tspan class="ink" style="--delay:1742ms">.@:X;x@:#x*+@:**@X+.;@</tspan></text>
+      <text x="334" y="431.10" textLength="458" lengthAdjust="spacingAndGlyphs"><tspan class="ink" style="--delay:1616ms">%X#:;*:@+*.:X:%;+X+*x@</tspan><tspan class="ink" style="--delay:1655ms">+:;;:+X*%@##%*@X+.;#+@</tspan><tspan class="ink" style="--delay:1694ms">%*X@#;;+@:%*@@+x%+:@;;</tspan><tspan class="ink" style="--delay:1733ms">x+:xxxXXx.;:+%xx:X.x%#</tspan><tspan class="ink" style="--delay:1772ms">@.x*#:**.#@;*.@:%%*@#*</tspan></text>
+      <text x="334" y="438.20" textLength="458" lengthAdjust="spacingAndGlyphs"><tspan class="ink" style="--delay:1646ms">@..*@:*;%+:xx;:#%x.XX*</tspan><tspan class="ink" style="--delay:1685ms">**+@;**X+%*x##%.*+:;x.</tspan><tspan class="ink" style="--delay:1724ms">+@.*;@#*x.++.;*@@..x++</tspan><tspan class="ink" style="--delay:1763ms">@*;+:+x.@@@%x@@@x*@@Xx</tspan><tspan class="ink" style="--delay:1802ms">x:#+.;#+@%%@X:%x@::x;+</tspan></text>
+      <text x="334" y="445.30" textLength="458" lengthAdjust="spacingAndGlyphs"><tspan class="ink" style="--delay:1676ms">;#@+;x@X+%x@+:.*@+X.x:</tspan><tspan class="ink" style="--delay:1715ms">X:;.@XX;%:+@.%X+@;*+##</tspan><tspan class="ink" style="--delay:1754ms">;;#X:xx@:+*%:@X;x+:Xx;</tspan><tspan class="ink" style="--delay:1793ms">.#:..;#:**.:@;%%@@%x%#</tspan><tspan class="ink" style="--delay:1832ms">:x.*XX;.;@@;;x:+.;%+:x</tspan></text>
+      <text x="334" y="452.40" textLength="458" lengthAdjust="spacingAndGlyphs"><tspan class="ink" style="--delay:1706ms">X.%*XX.%%X@x%*#X*.*:#%</tspan><tspan class="ink" style="--delay:1745ms">x*@:;;.:#**%X+*;x++;.*</tspan><tspan class="ink" style="--delay:1784ms">#:.%*+@.*.@+;%;++*xxX+</tspan><tspan class="ink" style="--delay:1823ms">@%%@+Xx.#:@;%X@Xxx@::;</tspan><tspan class="ink" style="--delay:1862ms">;++:.;+##*.+#+%.#@#%%+</tspan></text>
+      <text x="334" y="459.50" textLength="458" lengthAdjust="spacingAndGlyphs"><tspan class="ink" style="--delay:1736ms">;#+#.x+X:*x#@:%x+@X*.#</tspan><tspan class="ink" style="--delay:1775ms">X+.;#X:xx:++*x@:Xx*#XX</tspan><tspan class="ink" style="--delay:1814ms">;*::+x*X#:%*@@X.;XX:x*</tspan><tspan class="ink" style="--delay:1853ms">x#:%*%##%x%:#*x;@@x;*@</tspan><tspan class="ink" style="--delay:1892ms">+**x+#*%.#+*;*++x;%#+;</tspan></text>
+      <text x="334" y="466.60" textLength="458" lengthAdjust="spacingAndGlyphs"><tspan class="ink" style="--delay:1766ms">X.x%#:**xX@..;:@...##.</tspan><tspan class="ink" style="--delay:1805ms">%x##x;x:+x;;X+.*%X:%;;</tspan><tspan class="ink" style="--delay:1844ms">##.*xXX*%xXX.;%X+.xx#X</tspan><tspan class="ink" style="--delay:1883ms">+x%:+:*.+#+.x+@#*x#@@*</tspan><tspan class="ink" style="--delay:1922ms">x#:@x;#:Xx.:#:*%X:@%*@</tspan></text>
+      <text x="334" y="473.70" textLength="458" lengthAdjust="spacingAndGlyphs"><tspan class="ink" style="--delay:1796ms">x@X:%x#++.x+XX;.X#X**+</tspan><tspan class="ink" style="--delay:1835ms">XX.%XX:%%@::x;@@@..X::</tspan><tspan class="ink" style="--delay:1874ms">*;++#;*+++x;::@.;##@%%</tspan><tspan class="ink" style="--delay:1913ms">;@X..%#+.;*#+.*%@+%x*+</tspan><tspan class="ink" style="--delay:1952ms">:;%xX@%;x#X*xx@:**.++;</tspan></text>
+      <text x="334" y="480.80" textLength="458" lengthAdjust="spacingAndGlyphs"><tspan class="ink" style="--delay:1826ms">xX:@x%XX@*%:@#*;XX#*x+</tspan><tspan class="ink" style="--delay:1865ms">+X**#X@%.::@;*+@@x;:@#</tspan><tspan class="ink" style="--delay:1904ms">.;:@Xx%:+#**+XX.*:X+*x</tspan><tspan class="ink" style="--delay:1943ms">*::xx*:+%%%X#;%*+Xx%*#</tspan><tspan class="ink" style="--delay:1982ms">+.%%#X%%*X:.x%#X%;.@+x</tspan></text>
+      <text x="334" y="487.90" textLength="458" lengthAdjust="spacingAndGlyphs"><tspan class="ink" style="--delay:1856ms">X**.+:xx*@@*.x#X.%*:@x</tspan><tspan class="ink" style="--delay:1895ms">*;X@x%;X:;%xX:*%*+X;%x</tspan><tspan class="ink" style="--delay:1934ms">@+;%.##x;*#:.x*#:%*.::</tspan><tspan class="ink" style="--delay:1973ms">@xxXX#%;#@+**#::*%@@X;</tspan><tspan class="ink" style="--delay:2012ms">;+:@xx@:@*;X@:x.X+X%*#</tspan></text>
+      <text x="334" y="495.00" textLength="458" lengthAdjust="spacingAndGlyphs"><tspan class="ink" style="--delay:1886ms">x+X@%%@XXx.#@@**:+X%;X</tspan><tspan class="ink" style="--delay:1925ms">#+;x+##;%+@X.;+X+.*X@#</tspan><tspan class="ink" style="--delay:1964ms">%;@X#x*XX#*x@@:.%+@X.;</tspan><tspan class="ink" style="--delay:2003ms">x#+*;;#X**x#+x;;@#%;x#</tspan><tspan class="ink" style="--delay:2042ms">#*..X#.;%#X%%;X#;x%+@%</tspan></text>
+      <text x="334" y="502.10" textLength="458" lengthAdjust="spacingAndGlyphs"><tspan class="ink" style="--delay:1916ms">+*%*++x*x::%.;@@%%.+@;</tspan><tspan class="ink" style="--delay:1955ms">.x##.x%##x;%#@.%%X@x.%</tspan><tspan class="ink" style="--delay:1994ms">X@x;x@+%x;#X;%*XX..%@#</tspan><tspan class="ink" style="--delay:2033ms">X.;+#@x;++X%x##X.*#:#.</tspan><tspan class="ink" style="--delay:2072ms">x#+Xxx@@#*;:+#*%@##%*+</tspan></text>
       </g>
     </mask>
     <clipPath id="character">
@@ -289,7 +295,7 @@
       .source { filter: url(#monochrome); }
       @media (prefers-color-scheme: light) { .source { filter: url(#monochrome-light); } }
       @media (prefers-reduced-motion: no-preference) {
-        .ink { animation: ink-in 130ms var(--delay) both; }
+        .ink { animation: ink-in 120ms var(--delay) steps(3, end) both; }
       }
       @keyframes ink-in { from { opacity: 0; } to { opacity: 1; } }
     </style>
@@ -301,412 +307,416 @@
   </g>
 </svg>
   <g id="calendar">
-    <rect class="calendar-frame" x=".5" y="493.5" width="761" height="157" rx="7"/>
-    <g class="calendar-label"><text x="42.25" y="514">Dec</text><text x="94.25" y="514">Jan</text><text x="159.25" y="514">Feb</text><text x="211.25" y="514">Mar</text><text x="263.25" y="514">Apr</text><text x="315.25" y="514">May</text><text x="380.25" y="514">Jun</text><text x="432.25" y="514">Jul</text><text x="484.25" y="514">Aug</text><text x="549.25" y="514">Sep</text><text x="601.25" y="514">Oct</text><text x="666.25" y="514">Nov</text><text x="718.25" y="514">Dec</text><text x="12" y="545.2">Mon</text><text x="12" y="571.2">Wed</text><text x="12" y="597.2">Fri</text></g>
-    <rect class="empty" x="42.25" y="524.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
+    <rect class="calendar-frame" x=".5" y="493.5" width="761" height="157" rx="7" pathLength="1"/>
+    <g class="calendar-label calendar-key"><text x="42.25" y="514">Dec</text><text x="94.25" y="514">Jan</text><text x="159.25" y="514">Feb</text><text x="211.25" y="514">Mar</text><text x="263.25" y="514">Apr</text><text x="315.25" y="514">May</text><text x="380.25" y="514">Jun</text><text x="432.25" y="514">Jul</text><text x="484.25" y="514">Aug</text><text x="549.25" y="514">Sep</text><text x="601.25" y="514">Oct</text><text x="666.25" y="514">Nov</text><text x="718.25" y="514">Dec</text><text x="12" y="545.2">Mon</text><text x="12" y="571.2">Wed</text><text x="12" y="597.2">Fri</text></g>
+    <g class="calendar-column" style="--paint-delay:450ms"><rect class="empty" x="42.25" y="524.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="42.25" y="537.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="42.25" y="550.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="42.25" y="563.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="42.25" y="576.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="42.25" y="589.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
-    <rect class="empty" x="42.25" y="602.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
-    <rect class="empty" x="55.25" y="524.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
+    <rect class="empty" x="42.25" y="602.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/></g>
+    <g class="calendar-column" style="--paint-delay:474ms"><rect class="empty" x="55.25" y="524.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="55.25" y="537.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="55.25" y="550.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="55.25" y="563.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="55.25" y="576.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="55.25" y="589.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
-    <rect class="empty" x="55.25" y="602.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
-    <rect class="empty" x="68.25" y="524.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
+    <rect class="empty" x="55.25" y="602.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/></g>
+    <g class="calendar-column" style="--paint-delay:498ms"><rect class="empty" x="68.25" y="524.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="68.25" y="537.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="68.25" y="550.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="68.25" y="563.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="68.25" y="576.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="68.25" y="589.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
-    <rect class="empty" x="68.25" y="602.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
-    <rect class="empty" x="81.25" y="524.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
+    <rect class="empty" x="68.25" y="602.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/></g>
+    <g class="calendar-column" style="--paint-delay:522ms"><rect class="empty" x="81.25" y="524.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="81.25" y="537.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="81.25" y="550.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="81.25" y="563.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="81.25" y="576.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="81.25" y="589.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
-    <rect class="empty" x="81.25" y="602.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
-    <rect class="empty" x="94.25" y="524.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
+    <rect class="empty" x="81.25" y="602.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/></g>
+    <g class="calendar-column" style="--paint-delay:546ms"><rect class="empty" x="94.25" y="524.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="94.25" y="537.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="94.25" y="550.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="94.25" y="563.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="94.25" y="576.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="94.25" y="589.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
-    <rect class="empty" x="94.25" y="602.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
-    <rect class="empty" x="107.25" y="524.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
+    <rect class="empty" x="94.25" y="602.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/></g>
+    <g class="calendar-column" style="--paint-delay:570ms"><rect class="empty" x="107.25" y="524.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="107.25" y="537.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="107.25" y="550.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="107.25" y="563.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="107.25" y="576.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="107.25" y="589.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
-    <rect class="empty" x="107.25" y="602.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
-    <rect class="empty" x="120.25" y="524.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
+    <rect class="empty" x="107.25" y="602.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/></g>
+    <g class="calendar-column" style="--paint-delay:594ms"><rect class="empty" x="120.25" y="524.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="120.25" y="537.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="120.25" y="550.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="120.25" y="563.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="120.25" y="576.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="120.25" y="589.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
-    <rect class="empty" x="120.25" y="602.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
-    <rect class="empty" x="133.25" y="524.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
+    <rect class="empty" x="120.25" y="602.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/></g>
+    <g class="calendar-column" style="--paint-delay:618ms"><rect class="empty" x="133.25" y="524.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="133.25" y="537.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="133.25" y="550.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="133.25" y="563.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="133.25" y="576.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="133.25" y="589.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
-    <rect class="empty" x="133.25" y="602.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
-    <rect class="empty" x="146.25" y="524.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
+    <rect class="empty" x="133.25" y="602.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/></g>
+    <g class="calendar-column" style="--paint-delay:642ms"><rect class="empty" x="146.25" y="524.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="146.25" y="537.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="146.25" y="550.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="146.25" y="563.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="146.25" y="576.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="146.25" y="589.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
-    <rect class="empty" x="146.25" y="602.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
-    <rect class="empty" x="159.25" y="524.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
+    <rect class="empty" x="146.25" y="602.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/></g>
+    <g class="calendar-column" style="--paint-delay:666ms"><rect class="empty" x="159.25" y="524.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="159.25" y="537.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="159.25" y="550.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="159.25" y="563.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="159.25" y="576.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="159.25" y="589.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
-    <rect class="empty" x="159.25" y="602.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
-    <rect class="empty" x="172.25" y="524.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
+    <rect class="empty" x="159.25" y="602.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/></g>
+    <g class="calendar-column" style="--paint-delay:690ms"><rect class="empty" x="172.25" y="524.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="172.25" y="537.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="172.25" y="550.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="172.25" y="563.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="172.25" y="576.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="172.25" y="589.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
-    <rect class="empty" x="172.25" y="602.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
-    <rect class="empty" x="185.25" y="524.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
+    <rect class="empty" x="172.25" y="602.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/></g>
+    <g class="calendar-column" style="--paint-delay:714ms"><rect class="empty" x="185.25" y="524.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="185.25" y="537.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="185.25" y="550.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="185.25" y="563.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="185.25" y="576.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="185.25" y="589.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
-    <rect class="empty" x="185.25" y="602.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
-    <rect class="empty" x="198.25" y="524.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
+    <rect class="empty" x="185.25" y="602.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/></g>
+    <g class="calendar-column" style="--paint-delay:738ms"><rect class="empty" x="198.25" y="524.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="198.25" y="537.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="198.25" y="550.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="198.25" y="563.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="198.25" y="576.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="198.25" y="589.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
-    <rect class="empty" x="198.25" y="602.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
-    <rect class="empty" x="211.25" y="524.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
+    <rect class="empty" x="198.25" y="602.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/></g>
+    <g class="calendar-column" style="--paint-delay:762ms"><rect class="empty" x="211.25" y="524.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="211.25" y="537.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="211.25" y="550.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="211.25" y="563.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="211.25" y="576.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="211.25" y="589.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
-    <rect class="empty" x="211.25" y="602.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
-    <rect class="empty" x="224.25" y="524.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
+    <rect class="empty" x="211.25" y="602.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/></g>
+    <g class="calendar-column" style="--paint-delay:786ms"><rect class="empty" x="224.25" y="524.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="224.25" y="537.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="224.25" y="550.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="224.25" y="563.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="224.25" y="576.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="224.25" y="589.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
-    <rect class="empty" x="224.25" y="602.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
-    <rect class="empty" x="237.25" y="524.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
+    <rect class="empty" x="224.25" y="602.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/></g>
+    <g class="calendar-column" style="--paint-delay:810ms"><rect class="empty" x="237.25" y="524.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="237.25" y="537.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="237.25" y="550.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="237.25" y="563.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="237.25" y="576.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="237.25" y="589.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
-    <rect class="empty" x="237.25" y="602.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
-    <rect class="empty" x="250.25" y="524.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
+    <rect class="empty" x="237.25" y="602.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/></g>
+    <g class="calendar-column" style="--paint-delay:834ms"><rect class="empty" x="250.25" y="524.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="250.25" y="537.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="250.25" y="550.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="250.25" y="563.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="250.25" y="576.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="250.25" y="589.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
-    <rect class="empty" x="250.25" y="602.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
-    <rect class="empty" x="263.25" y="524.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
+    <rect class="empty" x="250.25" y="602.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/></g>
+    <g class="calendar-column" style="--paint-delay:858ms"><rect class="empty" x="263.25" y="524.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="263.25" y="537.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="263.25" y="550.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="263.25" y="563.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="263.25" y="576.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="263.25" y="589.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
-    <rect class="empty" x="263.25" y="602.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
-    <rect class="empty" x="276.25" y="524.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
+    <rect class="empty" x="263.25" y="602.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/></g>
+    <g class="calendar-column" style="--paint-delay:882ms"><rect class="empty" x="276.25" y="524.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="276.25" y="537.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="276.25" y="550.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="276.25" y="563.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="276.25" y="576.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="276.25" y="589.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
-    <rect class="empty" x="276.25" y="602.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
-    <rect class="empty" x="289.25" y="524.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
+    <rect class="empty" x="276.25" y="602.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/></g>
+    <g class="calendar-column" style="--paint-delay:906ms"><rect class="empty" x="289.25" y="524.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="289.25" y="537.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="289.25" y="550.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="289.25" y="563.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="289.25" y="576.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="289.25" y="589.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
-    <rect class="empty" x="289.25" y="602.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
-    <rect class="empty" x="302.25" y="524.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
+    <rect class="empty" x="289.25" y="602.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/></g>
+    <g class="calendar-column" style="--paint-delay:930ms"><rect class="empty" x="302.25" y="524.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="302.25" y="537.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="302.25" y="550.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="302.25" y="563.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="302.25" y="576.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="302.25" y="589.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
-    <rect class="empty" x="302.25" y="602.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
-    <rect class="empty" x="315.25" y="524.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
+    <rect class="empty" x="302.25" y="602.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/></g>
+    <g class="calendar-column" style="--paint-delay:954ms"><rect class="empty" x="315.25" y="524.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="315.25" y="537.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="315.25" y="550.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="315.25" y="563.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="315.25" y="576.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="315.25" y="589.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
-    <rect class="empty" x="315.25" y="602.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
-    <rect class="empty" x="328.25" y="524.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
+    <rect class="empty" x="315.25" y="602.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/></g>
+    <g class="calendar-column" style="--paint-delay:978ms"><rect class="empty" x="328.25" y="524.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="328.25" y="537.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="328.25" y="550.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="328.25" y="563.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="328.25" y="576.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="328.25" y="589.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
-    <rect class="empty" x="328.25" y="602.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
-    <rect class="empty" x="341.25" y="524.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
+    <rect class="empty" x="328.25" y="602.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/></g>
+    <g class="calendar-column" style="--paint-delay:1002ms"><rect class="empty" x="341.25" y="524.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="341.25" y="537.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="341.25" y="550.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="341.25" y="563.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="341.25" y="576.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="341.25" y="589.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
-    <rect class="empty" x="341.25" y="602.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
-    <rect class="empty" x="354.25" y="524.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
+    <rect class="empty" x="341.25" y="602.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/></g>
+    <g class="calendar-column" style="--paint-delay:1026ms"><rect class="empty" x="354.25" y="524.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="354.25" y="537.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="354.25" y="550.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="354.25" y="563.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="354.25" y="576.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="354.25" y="589.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
-    <rect class="empty" x="354.25" y="602.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
-    <rect class="empty" x="367.25" y="524.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
+    <rect class="empty" x="354.25" y="602.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/></g>
+    <g class="calendar-column" style="--paint-delay:1050ms"><rect class="empty" x="367.25" y="524.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="367.25" y="537.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="367.25" y="550.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="367.25" y="563.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="367.25" y="576.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="367.25" y="589.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
-    <rect class="empty" x="367.25" y="602.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
-    <rect class="empty" x="380.25" y="524.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
+    <rect class="empty" x="367.25" y="602.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/></g>
+    <g class="calendar-column" style="--paint-delay:1074ms"><rect class="empty" x="380.25" y="524.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="380.25" y="537.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="380.25" y="550.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="380.25" y="563.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="380.25" y="576.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="380.25" y="589.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
-    <rect class="empty" x="380.25" y="602.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
-    <rect class="empty" x="393.25" y="524.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
+    <rect class="empty" x="380.25" y="602.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/></g>
+    <g class="calendar-column" style="--paint-delay:1098ms"><rect class="empty" x="393.25" y="524.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="393.25" y="537.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="393.25" y="550.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="393.25" y="563.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="393.25" y="576.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="393.25" y="589.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
-    <rect class="empty" x="393.25" y="602.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
-    <rect class="empty" x="406.25" y="524.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
+    <rect class="empty" x="393.25" y="602.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/></g>
+    <g class="calendar-column" style="--paint-delay:1122ms"><rect class="empty" x="406.25" y="524.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="406.25" y="537.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="406.25" y="550.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="406.25" y="563.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="406.25" y="576.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="406.25" y="589.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
-    <rect class="empty" x="406.25" y="602.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
-    <rect class="empty" x="419.25" y="524.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
+    <rect class="empty" x="406.25" y="602.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/></g>
+    <g class="calendar-column" style="--paint-delay:1146ms"><rect class="empty" x="419.25" y="524.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="419.25" y="537.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="419.25" y="550.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="419.25" y="563.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="419.25" y="576.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="419.25" y="589.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
-    <rect class="empty" x="419.25" y="602.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
-    <rect class="empty" x="432.25" y="524.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
+    <rect class="empty" x="419.25" y="602.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/></g>
+    <g class="calendar-column" style="--paint-delay:1170ms"><rect class="empty" x="432.25" y="524.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="432.25" y="537.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="432.25" y="550.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="432.25" y="563.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="432.25" y="576.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="432.25" y="589.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
-    <rect class="empty" x="432.25" y="602.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
-    <rect class="empty" x="445.25" y="524.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
+    <rect class="empty" x="432.25" y="602.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/></g>
+    <g class="calendar-column" style="--paint-delay:1194ms"><rect class="empty" x="445.25" y="524.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="445.25" y="537.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="445.25" y="550.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="445.25" y="563.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="445.25" y="576.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="445.25" y="589.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
-    <rect class="empty" x="445.25" y="602.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
-    <rect class="empty" x="458.25" y="524.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
+    <rect class="empty" x="445.25" y="602.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/></g>
+    <g class="calendar-column" style="--paint-delay:1218ms"><rect class="empty" x="458.25" y="524.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="458.25" y="537.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="458.25" y="550.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="458.25" y="563.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="458.25" y="576.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="458.25" y="589.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
-    <rect class="empty" x="458.25" y="602.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
-    <rect class="empty" x="471.25" y="524.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
+    <rect class="empty" x="458.25" y="602.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/></g>
+    <g class="calendar-column" style="--paint-delay:1242ms"><rect class="empty" x="471.25" y="524.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="471.25" y="537.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="471.25" y="550.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="471.25" y="563.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="471.25" y="576.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="471.25" y="589.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
-    <rect class="empty" x="471.25" y="602.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
-    <rect class="empty" x="484.25" y="524.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
+    <rect class="empty" x="471.25" y="602.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/></g>
+    <g class="calendar-column" style="--paint-delay:1266ms"><rect class="empty" x="484.25" y="524.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="484.25" y="537.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="484.25" y="550.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="484.25" y="563.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="484.25" y="576.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="484.25" y="589.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
-    <rect class="empty" x="484.25" y="602.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
-    <rect class="empty" x="497.25" y="524.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
+    <rect class="empty" x="484.25" y="602.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/></g>
+    <g class="calendar-column" style="--paint-delay:1290ms"><rect class="empty" x="497.25" y="524.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="497.25" y="537.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="497.25" y="550.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="497.25" y="563.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="497.25" y="576.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="497.25" y="589.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
-    <rect class="empty" x="497.25" y="602.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
-    <rect class="empty" x="510.25" y="524.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
+    <rect class="empty" x="497.25" y="602.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/></g>
+    <g class="calendar-column" style="--paint-delay:1314ms"><rect class="empty" x="510.25" y="524.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="510.25" y="537.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="510.25" y="550.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="510.25" y="563.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="510.25" y="576.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="510.25" y="589.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
-    <rect class="empty" x="510.25" y="602.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
-    <rect class="empty" x="523.25" y="524.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
+    <rect class="empty" x="510.25" y="602.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/></g>
+    <g class="calendar-column" style="--paint-delay:1338ms"><rect class="empty" x="523.25" y="524.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="523.25" y="537.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="523.25" y="550.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="523.25" y="563.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="523.25" y="576.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="523.25" y="589.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
-    <rect class="empty" x="523.25" y="602.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
-    <rect class="empty" x="536.25" y="524.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
+    <rect class="empty" x="523.25" y="602.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/></g>
+    <g class="calendar-column" style="--paint-delay:1362ms"><rect class="empty" x="536.25" y="524.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="536.25" y="537.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="536.25" y="550.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="536.25" y="563.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="536.25" y="576.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="536.25" y="589.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
-    <rect class="empty" x="536.25" y="602.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
-    <rect class="empty" x="549.25" y="524.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
+    <rect class="empty" x="536.25" y="602.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/></g>
+    <g class="calendar-column" style="--paint-delay:1386ms"><rect class="empty" x="549.25" y="524.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="549.25" y="537.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="549.25" y="550.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="549.25" y="563.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="549.25" y="576.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="549.25" y="589.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
-    <rect class="empty" x="549.25" y="602.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
-    <rect class="empty" x="562.25" y="524.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
+    <rect class="empty" x="549.25" y="602.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/></g>
+    <g class="calendar-column" style="--paint-delay:1410ms"><rect class="empty" x="562.25" y="524.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="562.25" y="537.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="562.25" y="550.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="562.25" y="563.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="562.25" y="576.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="562.25" y="589.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
-    <rect class="empty" x="562.25" y="602.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
-    <rect class="empty" x="575.25" y="524.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
+    <rect class="empty" x="562.25" y="602.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/></g>
+    <g class="calendar-column" style="--paint-delay:1434ms"><rect class="empty" x="575.25" y="524.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="575.25" y="537.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="575.25" y="550.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="575.25" y="563.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="575.25" y="576.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="575.25" y="589.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
-    <rect class="empty" x="575.25" y="602.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
-    <rect class="empty" x="588.25" y="524.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
+    <rect class="empty" x="575.25" y="602.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/></g>
+    <g class="calendar-column" style="--paint-delay:1458ms"><rect class="empty" x="588.25" y="524.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="588.25" y="537.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="588.25" y="550.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="588.25" y="563.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="588.25" y="576.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="588.25" y="589.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
-    <rect class="empty" x="588.25" y="602.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
-    <rect class="empty" x="601.25" y="524.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
+    <rect class="empty" x="588.25" y="602.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/></g>
+    <g class="calendar-column" style="--paint-delay:1482ms"><rect class="empty" x="601.25" y="524.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="601.25" y="537.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="601.25" y="550.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="601.25" y="563.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="601.25" y="576.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="601.25" y="589.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
-    <rect class="empty" x="601.25" y="602.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
-    <rect class="empty" x="614.25" y="524.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
+    <rect class="empty" x="601.25" y="602.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/></g>
+    <g class="calendar-column" style="--paint-delay:1506ms"><rect class="empty" x="614.25" y="524.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="614.25" y="537.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="614.25" y="550.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="614.25" y="563.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="614.25" y="576.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="614.25" y="589.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
-    <rect class="empty" x="614.25" y="602.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
-    <rect class="empty" x="627.25" y="524.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
+    <rect class="empty" x="614.25" y="602.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/></g>
+    <g class="calendar-column" style="--paint-delay:1530ms"><rect class="empty" x="627.25" y="524.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="627.25" y="537.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="627.25" y="550.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="627.25" y="563.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="627.25" y="576.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="627.25" y="589.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
-    <rect class="empty" x="627.25" y="602.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
-    <rect class="empty" x="640.25" y="524.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
+    <rect class="empty" x="627.25" y="602.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/></g>
+    <g class="calendar-column" style="--paint-delay:1554ms"><rect class="empty" x="640.25" y="524.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="640.25" y="537.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="640.25" y="550.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="640.25" y="563.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="640.25" y="576.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="640.25" y="589.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
-    <rect class="empty" x="640.25" y="602.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
-    <rect class="empty" x="653.25" y="524.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
+    <rect class="empty" x="640.25" y="602.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/></g>
+    <g class="calendar-column" style="--paint-delay:1578ms"><rect class="empty" x="653.25" y="524.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="653.25" y="537.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="653.25" y="550.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="653.25" y="563.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="653.25" y="576.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="653.25" y="589.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
-    <rect class="empty" x="653.25" y="602.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
-    <rect class="empty" x="666.25" y="524.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
+    <rect class="empty" x="653.25" y="602.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/></g>
+    <g class="calendar-column" style="--paint-delay:1602ms"><rect class="empty" x="666.25" y="524.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="666.25" y="537.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="666.25" y="550.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="666.25" y="563.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="666.25" y="576.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="666.25" y="589.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
-    <rect class="empty" x="666.25" y="602.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
-    <rect class="empty" x="679.25" y="524.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
+    <rect class="empty" x="666.25" y="602.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/></g>
+    <g class="calendar-column" style="--paint-delay:1626ms"><rect class="empty" x="679.25" y="524.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="679.25" y="537.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="679.25" y="550.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="679.25" y="563.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="679.25" y="576.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="679.25" y="589.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
-    <rect class="empty" x="679.25" y="602.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
-    <rect class="empty" x="692.25" y="524.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
+    <rect class="empty" x="679.25" y="602.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/></g>
+    <g class="calendar-column" style="--paint-delay:1650ms"><rect class="empty" x="692.25" y="524.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="692.25" y="537.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="692.25" y="550.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="692.25" y="563.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="692.25" y="576.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="692.25" y="589.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
-    <rect class="empty" x="692.25" y="602.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
-    <rect class="empty" x="705.25" y="524.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
+    <rect class="empty" x="692.25" y="602.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/></g>
+    <g class="calendar-column" style="--paint-delay:1674ms"><rect class="empty" x="705.25" y="524.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="705.25" y="537.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="705.25" y="550.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="705.25" y="563.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="705.25" y="576.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="705.25" y="589.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <g id="day-2026-11-28">
-    <rect x="705.25" y="602.25" width="9.5" height="9.5" rx="2.1" fill="#68b8ff"/>
+    <rect class="empty" x="705.25" y="602.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
+    <rect class="still" x="705.25" y="602.25" width="9.5" height="9.5" rx="2.1" fill="#68b8ff"/>
     <g class="animated">
-      <rect x="705.25" y="602.25" width="9.5" height="9.5" rx="2.1" fill="#68b8ff">
-        <animate attributeName="fill" values="#68b8ff;#68b8ff;#d6f4ff;#68b8ff;#68b8ff" keyTimes="0;0.778;0.78307;0.80741;1" dur="14.79209s" repeatCount="indefinite"/>
+      <rect class="contribution-ink" x="705.25" y="602.25" width="9.5" height="9.5" rx="2.1" fill="#68b8ff">
+        <animate attributeName="fill" values="#68b8ff;#68b8ff;#d6f4ff;#d6f4ff" keyTimes="0;0.778;0.78307;1" dur="14.79209s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.78307;0.79456;1" dur="14.79209s" repeatCount="indefinite"/>
       </rect>
       <circle cx="710" cy="607" r="5" fill="none" stroke="#a8e8f4" opacity="0">
         <animate attributeName="opacity" values="0;0;0.92;0;0" keyTimes="0;0.778;0.78307;0.80741;1" dur="14.79209s" repeatCount="indefinite"/>
         <animate attributeName="r" values="5;5;5;13;13" keyTimes="0;0.778;0.78307;0.80741;1" dur="14.79209s" repeatCount="indefinite"/>
       </circle>
     </g>
-  </g>
-    <rect class="empty" x="718.25" y="524.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
+  </g></g>
+    <g class="calendar-column" style="--paint-delay:1698ms"><rect class="empty" x="718.25" y="524.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="718.25" y="537.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="718.25" y="550.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="718.25" y="563.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="718.25" y="576.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="718.25" y="589.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <g id="day-2026-12-05">
-    <rect x="718.25" y="602.25" width="9.5" height="9.5" rx="2.1" fill="#68b8ff"/>
+    <rect class="empty" x="718.25" y="602.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
+    <rect class="still" x="718.25" y="602.25" width="9.5" height="9.5" rx="2.1" fill="#68b8ff"/>
     <g class="animated">
-      <rect x="718.25" y="602.25" width="9.5" height="9.5" rx="2.1" fill="#68b8ff">
-        <animate attributeName="fill" values="#68b8ff;#68b8ff;#d6f4ff;#68b8ff;#68b8ff" keyTimes="0;0.81333;0.81841;0.84274;1" dur="14.79209s" repeatCount="indefinite"/>
+      <rect class="contribution-ink" x="718.25" y="602.25" width="9.5" height="9.5" rx="2.1" fill="#68b8ff">
+        <animate attributeName="fill" values="#68b8ff;#68b8ff;#d6f4ff;#d6f4ff" keyTimes="0;0.81333;0.81841;1" dur="14.79209s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.81841;0.8299;1" dur="14.79209s" repeatCount="indefinite"/>
       </rect>
       <circle cx="723" cy="607" r="5" fill="none" stroke="#a8e8f4" opacity="0">
         <animate attributeName="opacity" values="0;0;0.92;0;0" keyTimes="0;0.81333;0.81841;0.84274;1" dur="14.79209s" repeatCount="indefinite"/>
         <animate attributeName="r" values="5;5;5;13;13" keyTimes="0;0.81333;0.81841;0.84274;1" dur="14.79209s" repeatCount="indefinite"/>
       </circle>
     </g>
-  </g>
-    <g id="activity-legend">
+  </g></g>
+    <g id="activity-legend" class="calendar-key">
     <text class="calendar-label" x="606" y="636">Less</text>
     <rect class="empty" x="636" y="628" width="9.5" height="9.5" rx="2.1" fill="#191f27"/><rect class="level" x="649" y="628" width="9.5" height="9.5" rx="2.1" fill="#132f48"/><rect class="level" x="662" y="628" width="9.5" height="9.5" rx="2.1" fill="#1d5485"/><rect class="level" x="675" y="628" width="9.5" height="9.5" rx="2.1" fill="#2b7cca"/><rect class="level" x="688" y="628" width="9.5" height="9.5" rx="2.1" fill="#68b8ff"/>
     <text class="calendar-label" x="704" y="636">More</text>
   </g>
     <g id="calendar-notes">
-    <text class="calendar-note still" x="42.25" y="636">Отель «Крат» · ночной журнал</text>
-    <text id="note-hotel" class="calendar-note animated" x="42.25" y="636" opacity="1">Отель «Крат» · ночной журнал
+    <text class="calendar-note still" x="42.25" y="636">Stargazer</text>
+    <text id="note-stargazer" class="calendar-note animated" x="42.25" y="636" opacity="1">Stargazer
     <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.28529;0.2934;1" dur="14.79209s" repeatCount="indefinite"/>
   </text>
-    <text id="note-stargazer" class="calendar-note animated" x="42.25" y="636" opacity="0">Stargazer
+    <text id="note-hotel" class="calendar-note animated" x="42.25" y="636" opacity="0">Отель «Крат» · ночной журнал
     <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.2934;0.30151;0.77496;0.78307;1" dur="14.79209s" repeatCount="indefinite"/>
   </text>
     <text id="note-ergo" class="calendar-note animated" x="42.25" y="636" opacity="0">Бабочка нашла эрго
