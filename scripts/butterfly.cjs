@@ -291,10 +291,11 @@ function footnotes(flight) {
   const firstLanding = [...flight.landings.values()][0];
   const musicAt = flight.departure + 0.04;
   const ergoAt = firstLanding === undefined ? musicAt : Math.max(flight.gridAt + 1, firstLanding);
+  const intro = 'Отель «Крат» · ночной журнал';
   return `<g id="calendar-notes">
-    <text class="calendar-note still" x="${GRID_X - CELL / 2}" y="${HEIGHT - 15}">Stargazer</text>
-    ${caption(flight, 'stargazer', 'Stargazer', 0, flight.gridAt)}
-    ${caption(flight, 'hotel', 'Отель «Крат» · ночной журнал', flight.gridAt, ergoAt)}
+    <text class="calendar-note still" x="${GRID_X - CELL / 2}" y="${HEIGHT - 15}">${intro}</text>
+    ${caption(flight, 'hotel', intro, 0, flight.gridAt)}
+    ${caption(flight, 'stargazer', 'Stargazer зажжён', flight.gridAt, ergoAt)}
     ${firstLanding === undefined ? '' : caption(flight, 'ergo', 'Бабочка нашла эрго', ergoAt, musicAt)}
     ${caption(flight, 'record', 'На граммофоне: Feel', musicAt, flight.seconds)}
   </g>`;

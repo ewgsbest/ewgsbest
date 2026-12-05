@@ -712,11 +712,11 @@
     <text class="calendar-label" x="704" y="636">More</text>
   </g>
     <g id="calendar-notes">
-    <text class="calendar-note still" x="42.25" y="636">Stargazer</text>
-    <text id="note-stargazer" class="calendar-note animated" x="42.25" y="636" opacity="1">Stargazer
+    <text class="calendar-note still" x="42.25" y="636">Отель «Крат» · ночной журнал</text>
+    <text id="note-hotel" class="calendar-note animated" x="42.25" y="636" opacity="1">Отель «Крат» · ночной журнал
     <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.28529;0.2934;1" dur="14.79209s" repeatCount="indefinite"/>
   </text>
-    <text id="note-hotel" class="calendar-note animated" x="42.25" y="636" opacity="0">Отель «Крат» · ночной журнал
+    <text id="note-stargazer" class="calendar-note animated" x="42.25" y="636" opacity="0">Stargazer зажжён
     <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.2934;0.30151;0.77496;0.78307;1" dur="14.79209s" repeatCount="indefinite"/>
   </text>
     <text id="note-ergo" class="calendar-note animated" x="42.25" y="636" opacity="0">Бабочка нашла эрго
