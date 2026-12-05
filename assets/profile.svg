@@ -553,10 +553,10 @@
     <rect class="empty" x="705.25" y="576.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <rect class="empty" x="705.25" y="589.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
     <g id="day-2026-11-28">
-    <rect x="705.25" y="602.25" width="9.5" height="9.5" rx="2.1" fill="#1d5485"/>
+    <rect x="705.25" y="602.25" width="9.5" height="9.5" rx="2.1" fill="#132f48"/>
     <g class="animated">
-      <rect x="705.25" y="602.25" width="9.5" height="9.5" rx="2.1" fill="#1d5485">
-        <animate attributeName="fill" values="#1d5485;#1d5485;#d6f4ff;#1d5485;#1d5485" keyTimes="0;0.778;0.78307;0.80741;1" dur="14.79209s" repeatCount="indefinite"/>
+      <rect x="705.25" y="602.25" width="9.5" height="9.5" rx="2.1" fill="#132f48">
+        <animate attributeName="fill" values="#132f48;#132f48;#d6f4ff;#132f48;#132f48" keyTimes="0;0.778;0.78307;0.80741;1" dur="14.79209s" repeatCount="indefinite"/>
       </rect>
       <circle cx="710" cy="607" r="5" fill="none" stroke="#a8e8f4" opacity="0">
         <animate attributeName="opacity" values="0;0;0.92;0;0" keyTimes="0;0.778;0.78307;0.80741;1" dur="14.79209s" repeatCount="indefinite"/>
