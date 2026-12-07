@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="762" height="651" viewBox="0 0 762 651" role="img" aria-labelledby="name description">
   <title id="name">Пи из Lies of P и голубая бабочка</title>
-  <desc id="description">Занавес и силуэт Пи проявляются из символов, следом рисуется календарь. Бабочка вылетает из силуэта и собирает синие клетки в публичном календаре GitHub с 2025-12-07 по 2026-12-06. Активных дней: 2. Под календарём сменяются заметки из Крата.</desc>
+  <desc id="description">Занавес и силуэт Пи проявляются из символов, следом рисуется календарь. Бабочка вылетает из силуэта и собирает синие клетки в публичном календаре GitHub с 2025-12-07 по 2026-12-07. Активных дней: 2. Под календарём сменяются заметки из Крата.</desc>
   <defs>
     <linearGradient id="velvet" gradientUnits="userSpaceOnUse" x1="25" x2="172" y1="0" y2="0">
       <stop stop-color="#484848"/>
@@ -689,7 +689,8 @@
       </rect>
     </g>
   </g></g>
-    <g class="calendar-column" style="--paint-delay:1698ms"><rect class="empty" x="718.25" y="524.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/></g>
+    <g class="calendar-column" style="--paint-delay:1698ms"><rect class="empty" x="718.25" y="524.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/>
+    <rect class="empty" x="718.25" y="537.25" width="9.5" height="9.5" rx="2.1" fill="#191f27"/></g>
     <g id="activity-legend" class="calendar-key">
     <text class="calendar-label" x="606" y="636">Less</text>
     <rect class="empty" x="636" y="628" width="9.5" height="9.5" rx="2.1" fill="#191f27"/><rect class="level" x="649" y="628" width="9.5" height="9.5" rx="2.1" fill="#132f48"/><rect class="level" x="662" y="628" width="9.5" height="9.5" rx="2.1" fill="#1d5485"/><rect class="level" x="675" y="628" width="9.5" height="9.5" rx="2.1" fill="#2b7cca"/><rect class="level" x="688" y="628" width="9.5" height="9.5" rx="2.1" fill="#68b8ff"/>
